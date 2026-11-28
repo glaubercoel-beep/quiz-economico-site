@@ -3,25 +3,127 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quiz Econômico | Quiz Econômico</title>
+<title>Quiz Econômico: aprenda economia jogando</title>
+<meta name="description" content="Jogo grátis de perguntas sobre economia, finanças e atualidades. Desafie seus amigos, leve seu político de vereador a Presidente e aprenda jogando.">
+<meta property="og:title" content="Quiz Econômico: aprenda economia jogando">
+<meta property="og:description" content="Desafie seus amigos no quiz de economia e finanças. Grátis no Google Play.">
+<meta property="og:image" content="https://quizeconomico.com.br/img/capa.jpg">
+<meta property="og:url" content="https://quizeconomico.com.br/">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#EAF4FF; --card:#FFFFFF; --text:#0F1B2D; --soft:#4A5B73; --blue:#1F5FD1; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0E1726; --card:#16233A; --text:#EAF1FB; --soft:#A9B8CF; --blue:#7FB0FF; } }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:760px; margin:24px auto; padding:24px 20px; background:var(--card); border-radius:20px; }
-  @media (max-width:800px) { main { margin:0; border-radius:0; } }
-  h1 { font-size:1.7rem; line-height:1.25; margin-top:0; }
-  h2 { font-size:1.15rem; margin-top:1.8em; }
-  a { color:var(--blue); overflow-wrap:anywhere; }
-  nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:16px; font-weight:600; }
-  footer { color:var(--soft); font-size:.9rem; margin-top:32px; }
+  :root { --bg:#EAF4FF; --card:#FFFFFF; --text:#0F1B2D; --soft:#52627A; --blue:#1F5FD1; --sky1:#6BB0FF; --sky2:#2A66DB;
+          --green:#1FC06F; --greenDark:#0E8F4F; --gold:#FFC93C; --border:#DCE6F5; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0E1726; --card:#16233A; --text:#EAF1FB; --soft:#A9B8CF; --blue:#7FB0FF; --border:#24324A; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:var(--blue); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 16px; }
+  header.hero { background:linear-gradient(180deg,var(--sky1),var(--sky2)); color:#fff; padding:28px 0 56px; overflow:hidden; }
+  .brand { display:flex; align-items:center; gap:12px; font:700 1.35rem Fredoka,sans-serif; }
+  .brand img { width:48px; height:48px; border-radius:12px; }
+  .hero-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center; margin-top:36px; }
+  h1 { font:700 clamp(2.1rem,5.5vw,3.4rem)/1.08 Fredoka,sans-serif; margin:0 0 14px; text-shadow:0 3px 0 rgba(10,40,120,.35); }
+  .lead { font-size:1.15rem; opacity:.95; max-width:34em; margin:0 0 26px; }
+  .cta { display:inline-flex; align-items:center; gap:10px; background:var(--green); color:#fff; text-decoration:none;
+         font:700 1.15rem Fredoka,sans-serif; padding:15px 26px; border-radius:18px; box-shadow:0 6px 0 var(--greenDark); }
+  .cta:active { transform:translateY(3px); box-shadow:0 3px 0 var(--greenDark); }
+  .free { display:block; margin-top:12px; font-size:.95rem; opacity:.9; }
+  .phones { display:flex; justify-content:center; gap:14px; }
+  .phone { width:min(46%,230px); border-radius:28px; border:8px solid #0F1B2D; background:#0F1B2D; box-shadow:0 18px 40px rgba(0,20,70,.35); }
+  .phone:nth-child(2) { margin-top:42px; }
+  section { padding:56px 0 8px; }
+  h2 { font:700 clamp(1.6rem,3.5vw,2.2rem)/1.15 Fredoka,sans-serif; margin:0 0 22px; text-align:center; }
+  .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .card { background:var(--card); border:2px solid var(--border); border-radius:22px; padding:20px; }
+  .card .ico { font-size:2rem; line-height:1; }
+  .card h3 { font:700 1.2rem Fredoka,sans-serif; margin:10px 0 6px; }
+  .card p { margin:0; color:var(--soft); }
+  .shots { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+  .shots figure { margin:0; width:min(100%,230px); text-align:center; }
+  .shots img { width:100%; border-radius:22px; border:6px solid #0F1B2D; background:#0F1B2D; }
+  .shots figcaption { font-weight:800; margin-top:8px; }
+  .social { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .social a { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:#fff; font:700 1.05rem Fredoka,sans-serif;
+              padding:12px 22px; border-radius:16px; }
+  .yt { background:#E62117; } .tt { background:#111; }
+  .social svg { width:22px; height:22px; fill:currentColor; }
+  .final { text-align:center; padding:56px 0; }
+  footer { border-top:2px solid var(--border); padding:22px 0 36px; color:var(--soft); font-size:.92rem; }
+  footer nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:10px; font-weight:700; }
+  @media (max-width:820px) {
+    .hero-grid { grid-template-columns:1fr; text-align:center; }
+    .lead { margin-left:auto; margin-right:auto; }
+    .cards { grid-template-columns:1fr; }
+  }
 </style>
 </head>
 <body>
-<main>
-<nav><a href="index.html">Quiz Econômico</a><a href="como-funciona.html">Como funciona</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></nav>
-<h1>Quiz Econômico</h1><p>Jogo de perguntas sobre economia, dinheiro e atualidades, para aprender jogando.</p><ul><li><a href="como-funciona.html">Como funciona (rankings e regras)</a></li><li><a href="privacidade.html">Política de Privacidade</a></li><li><a href="termos.html">Termos de Uso</a></li></ul><p>Contato: <a href="mailto:quiz.economico@gmail.com">quiz.economico@gmail.com</a></p>
-<footer>Quiz Econômico · Glauber Souza Coelho · <a href="mailto:quiz.economico@gmail.com">quiz.economico@gmail.com</a></footer>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><img src="img/icone.png" alt="">Quiz Econômico</div>
+    <div class="hero-grid">
+      <div>
+        <h1>Aprenda economia jogando</h1>
+        <p class="lead">Perguntas sobre dinheiro, investimentos, história e as notícias da semana. Desafie seus amigos e leve o seu político de estimação de vereador a Presidente.</p>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.quizeconomico.app">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2Zm11 11.4 2.5 2.5-11.7 6.7 9.2-9.2Zm3.8-3.7 2.9 1.7c.9.5.9 1.9 0 2.4l-2.9 1.7-2.8-2.8 2.8-3ZM5.4 1.6l11.7 6.7-2.5 2.5-9.2-9.2Z"/></svg>
+          Baixar no Google Play
+        </a>
+        <span class="free">Grátis · Android</span>
+      </div>
+      <div class="phones">
+        <img class="phone" src="img/duelo.webp" alt="Tela de vitória num duelo entre amigos" width="270" height="480">
+        <img class="phone" src="img/ranking.webp" alt="Ranking com os melhores jogadores" width="270" height="480">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Por que jogar</h2>
+    <div class="cards">
+      <div class="card"><div class="ico">⚔️</div><h3>Desafie seus amigos</h3><p>Mande um duelo pelo WhatsApp e descubra quem sabe mais de dinheiro.</p></div>
+      <div class="card"><div class="ico">🏛️</div><h3>De vereador a Presidente</h3><p>Seu político de estimação sobe de cargo a cada acerto.</p></div>
+      <div class="card"><div class="ico">📰</div><h3>A notícia vira pergunta</h3><p>No Em Alta, o que saiu no jornal vira quiz toda semana.</p></div>
+      <div class="card"><div class="ico">💡</div><h3>Aprenda de verdade</h3><p>Cada resposta vem com explicação simples, exemplo e fonte.</p></div>
+      <div class="card"><div class="ico">⏳</div><h3>Máquina do Tempo</h3><p>Viaje da Mesopotâmia ao Pix pela história do dinheiro.</p></div>
+      <div class="card"><div class="ico">🏆</div><h3>Ranking e eventos</h3><p>Suba no ranking e ganhe prêmios nos eventos da semana.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Veja o jogo</h2>
+    <div class="shots">
+      <figure><img src="img/desafio.webp" alt="Convite de duelo" loading="lazy" width="270" height="480"><figcaption>Duelo entre amigos</figcaption></figure>
+      <figure><img src="img/em-alta.webp" alt="Perguntas das notícias da semana" loading="lazy" width="270" height="480"><figcaption>Em Alta</figcaption></figure>
+      <figure><img src="img/ranking.webp" alt="Ranking" loading="lazy" width="270" height="480"><figcaption>Ranking</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Siga o Quiz Econômico</h2>
+    <div class="social">
+      <a class="yt" href="https://youtube.com/@quiz.economico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>YouTube</a>
+      <a class="tt" href="https://www.tiktok.com/@quiz.economico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2-2.8V9.2a6.3 6.3 0 1 0 5.4 6.2V8.6a7.9 7.9 0 0 0 4.6 1.5V6.7a4.6 4.6 0 0 1-4.6-4.7Z"/></svg>TikTok</a>
+    </div>
+  </section>
+
+  <div class="final">
+    <h2>Pronto para o desafio?</h2>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.quizeconomico.app">Baixar grátis</a>
+  </div>
 </main>
+
+<footer>
+  <div class="wrap">
+    <nav><a href="como-funciona.html">Como funciona</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a><a href="excluir-conta.html">Excluir conta</a></nav>
+    Quiz Econômico · Conteúdo educativo, não é recomendação de investimento. Personagens e cargos são fictícios. ·
+    <a href="mailto:quiz.economico@gmail.com">quiz.economico@gmail.com</a>
+  </div>
+</footer>
 </body>
 </html>
