@@ -31,9 +31,6 @@
          font:700 1.15rem Fredoka,sans-serif; padding:15px 26px; border-radius:18px; box-shadow:0 6px 0 var(--greenDark); }
   .cta:active { transform:translateY(3px); box-shadow:0 3px 0 var(--greenDark); }
   .free { display:block; margin-top:12px; font-size:.95rem; opacity:.9; }
-  .phones { display:flex; justify-content:center; gap:14px; }
-  .phone { width:min(46%,230px); border-radius:28px; border:8px solid #0F1B2D; background:#0F1B2D; box-shadow:0 18px 40px rgba(0,20,70,.35); }
-  .phone:nth-child(2) { margin-top:42px; }
   section { padding:56px 0 8px; }
   h2 { font:700 clamp(1.6rem,3.5vw,2.2rem)/1.15 Fredoka,sans-serif; margin:0 0 22px; text-align:center; }
   .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
@@ -41,10 +38,6 @@
   .card .ico { font-size:2rem; line-height:1; }
   .card h3 { font:700 1.2rem Fredoka,sans-serif; margin:10px 0 6px; }
   .card p { margin:0; color:var(--soft); }
-  .shots { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
-  .shots figure { margin:0; width:min(100%,230px); text-align:center; }
-  .shots img { width:100%; border-radius:22px; border:6px solid #0F1B2D; background:#0F1B2D; }
-  .shots figcaption { font-weight:800; margin-top:8px; }
   .social { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
   .social a { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:#fff; font:700 1.05rem Fredoka,sans-serif;
               padding:12px 22px; border-radius:16px; }
@@ -53,6 +46,56 @@
   .final { text-align:center; padding:56px 0; }
   footer { border-top:2px solid var(--border); padding:22px 0 36px; color:var(--soft); font-size:.92rem; }
   footer nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:10px; font-weight:700; }
+
+  /* Fundo animado: moedas e cifrões subindo devagar (dono, 28/11/26) */
+  header.hero { position:relative; }
+  .bg { position:absolute; inset:0; overflow:hidden; pointer-events:none;
+        background:repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 26px, transparent 26px 52px); }
+  .bg span { position:absolute; bottom:-60px; font:700 28px Fredoka,sans-serif; color:rgba(255,255,255,.22);
+             animation:subir linear infinite; }
+  .bg span.c { width:30px; height:30px; border-radius:50%; background:radial-gradient(circle at 35% 35%,#FFE38A,#FFC93C 60%,#D9A000);
+               opacity:.5; font-size:0; }
+  @keyframes subir { from { transform:translateY(0) rotate(0); } to { transform:translateY(-760px) rotate(220deg); } }
+  .hero .wrap { position:relative; }
+  .top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .mini { display:flex; gap:8px; }
+  .mini a { width:42px; height:42px; border-radius:50%; display:grid; place-items:center; color:#fff; background:rgba(255,255,255,.18); }
+  .mini a:hover { background:rgba(255,255,255,.3); }
+  .mini svg { width:20px; height:20px; fill:currentColor; }
+  /* Personagem e perguntas passando */
+  .stage { position:relative; display:flex; align-items:flex-end; justify-content:center; gap:4px; min-height:400px; }
+  .hero-av { width:min(36%,170px); filter:drop-shadow(0 12px 18px rgba(0,20,70,.35)); animation:respira 3.2s ease-in-out infinite;
+             transform-origin:50% 100%; }
+  @keyframes respira { 0%,100% { transform:translateY(0) rotate(-1.5deg) scaleY(1); } 50% { transform:translateY(-10px) rotate(1.5deg) scaleY(1.02); } }
+  .hero-av.pulo { animation:pulo .7s ease-out, respira 3.2s ease-in-out .7s infinite; }
+  @keyframes pulo { 0% { transform:translateY(0); } 35% { transform:translateY(-34px) rotate(-4deg); } 70% { transform:translateY(0) scaleY(.94); } 100% { transform:translateY(0); } }
+  .qcard { width:min(62%,320px); align-self:center; background:#fff; color:#0F1B2D; border-radius:22px; padding:16px;
+           box-shadow:0 14px 34px rgba(0,20,70,.35); text-align:left; }
+  .qcard .tag { display:inline-block; font:800 .78rem Nunito,sans-serif; color:#1F5FD1; background:#EAF2FF; border-radius:999px; padding:3px 10px; }
+  .qcard .q { font:800 1.02rem/1.3 Nunito,sans-serif; margin:10px 0 12px; min-height:3.9em; }
+  .qcard ol { list-style:none; margin:0; padding:0; display:grid; gap:7px; }
+  .qcard li { display:flex; gap:8px; align-items:center; border:2px solid #DCE6F5; border-radius:12px; padding:6px 9px; font:700 .88rem/1.25 Nunito,sans-serif; }
+  .qcard li b { flex:none; width:22px; height:22px; border-radius:50%; display:grid; place-items:center; color:#fff; font-size:.75rem; }
+  .qcard li:nth-child(1) b { background:#3B82F6; } .qcard li:nth-child(2) b { background:#FF9F1C; }
+  .qcard li:nth-child(3) b { background:#8B5CF6; } .qcard li:nth-child(4) b { background:#FF5C6C; }
+  .qcard.entra { animation:entra .55s cubic-bezier(.2,1.3,.4,1) both; }
+  .qcard.balanca { animation:balanca .6s ease-in-out both; }
+  .qcard.sai { animation:sai .5s ease-in both; }
+  @keyframes entra { from { opacity:0; transform:translateX(70px) rotate(6deg) scale(.9); } to { opacity:1; transform:none; } }
+  @keyframes balanca { 0%,100% { transform:rotate(0); } 25% { transform:rotate(-3deg); } 50% { transform:rotate(3deg); } 75% { transform:rotate(-2deg); } }
+  @keyframes sai { to { opacity:0; transform:translate(-40px,-120px) rotate(-14deg) scale(.85); } }
+  /* Carrossel das telas: 3 por vez (1 no celular) */
+  .carousel { position:relative; overflow:hidden; }
+  .track { display:flex; transition:transform .8s cubic-bezier(.6,0,.2,1); }
+  .slide { flex:0 0 33.333%; padding:0 10px; text-align:center; }
+  .slide img { width:100%; max-width:240px; border-radius:22px; border:6px solid #0F1B2D; background:#0F1B2D; }
+  .slide p { font-weight:800; margin:8px 0 0; }
+  .dots { display:flex; justify-content:center; gap:8px; margin-top:14px; }
+  .dots button { width:11px; height:11px; border-radius:50%; border:0; padding:0; background:var(--border); cursor:pointer; }
+  .dots button.on { background:var(--blue); width:28px; border-radius:6px; }
+  @media (max-width:700px) { .slide { flex-basis:100%; } .slide img { max-width:250px; } .stage { min-height:0; margin-top:8px; }
+    .hero-av { width:30%; } .qcard { width:68%; padding:13px; } .qcard .q { font-size:.95rem; } }
+  @media (prefers-reduced-motion: reduce) { .bg span, .hero-av, .qcard { animation:none !important; } .track { transition:none; } }
   @media (max-width:820px) {
     .hero-grid { grid-template-columns:1fr; text-align:center; }
     .lead { margin-left:auto; margin-right:auto; }
@@ -62,8 +105,12 @@
 </head>
 <body>
 <header class="hero">
+  <div class="bg" id="bg"></div>
   <div class="wrap">
-    <div class="brand"><img src="img/icone.png" alt="">Quiz Econômico</div>
+    <div class="top">
+      <div class="brand"><img src="img/icone.png" alt="">Quiz Econômico</div>
+      <nav class="mini"><a href="https://youtube.com/@quiz.economico" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg></a><a href="https://www.tiktok.com/@quiz.economico" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2-2.8V9.2a6.3 6.3 0 1 0 5.4 6.2V8.6a7.9 7.9 0 0 0 4.6 1.5V6.7a4.6 4.6 0 0 1-4.6-4.7Z"/></svg></a></nav>
+    </div>
     <div class="hero-grid">
       <div>
         <h1>Aprenda economia jogando</h1>
@@ -74,9 +121,9 @@
         </a>
         <span class="free">Grátis · Android</span>
       </div>
-      <div class="phones">
-        <img class="phone" src="img/duelo.webp" alt="Tela de vitória num duelo entre amigos" width="270" height="480">
-        <img class="phone" src="img/ranking.webp" alt="Ranking com os melhores jogadores" width="270" height="480">
+      <div class="stage" aria-hidden="true">
+        <img class="hero-av" id="av" src="img/personagem.webp" alt="" width="275" height="520">
+        <div class="qcard" id="qcard"><span class="tag" id="qtag"></span><div class="q" id="qtext"></div><ol id="qopts"></ol></div>
       </div>
     </div>
   </div>
@@ -97,11 +144,20 @@
 
   <section>
     <h2>Veja o jogo</h2>
-    <div class="shots">
-      <figure><img src="img/desafio.webp" alt="Convite de duelo" loading="lazy" width="270" height="480"><figcaption>Duelo entre amigos</figcaption></figure>
-      <figure><img src="img/em-alta.webp" alt="Perguntas das notícias da semana" loading="lazy" width="270" height="480"><figcaption>Em Alta</figcaption></figure>
-      <figure><img src="img/ranking.webp" alt="Ranking" loading="lazy" width="270" height="480"><figcaption>Ranking</figcaption></figure>
+    <div class="carousel">
+      <div class="track" id="track">
+        <div class="slide"><img src="img/duelo.webp" alt="Vença seus amigos" loading="lazy" width="270" height="480"><p>Vença seus amigos</p></div>
+        <div class="slide"><img src="img/presidente.webp" alt="Chegue a Presidente" loading="lazy" width="270" height="480"><p>Chegue a Presidente</p></div>
+        <div class="slide"><img src="img/pergunta.webp" alt="Perguntas com dica" loading="lazy" width="270" height="480"><p>Perguntas com dica</p></div>
+        <div class="slide"><img src="img/ranking.webp" alt="Ranking" loading="lazy" width="270" height="480"><p>Ranking</p></div>
+        <div class="slide"><img src="img/em-alta.webp" alt="Notícias da semana" loading="lazy" width="270" height="480"><p>Notícias da semana</p></div>
+        <div class="slide"><img src="img/eventos.webp" alt="Eventos com prêmio" loading="lazy" width="270" height="480"><p>Eventos com prêmio</p></div>
+        <div class="slide"><img src="img/loja.webp" alt="Vista seu político" loading="lazy" width="270" height="480"><p>Vista seu político</p></div>
+        <div class="slide"><img src="img/formatura.webp" alt="Formatura" loading="lazy" width="270" height="480"><p>Formatura</p></div>
+        <div class="slide"><img src="img/tempo.webp" alt="Máquina do Tempo" loading="lazy" width="270" height="480"><p>Máquina do Tempo</p></div>
+      </div>
     </div>
+    <div class="dots" id="dots"></div>
   </section>
 
   <section>
@@ -125,5 +181,74 @@
     <a href="mailto:quiz.economico@gmail.com">quiz.economico@gmail.com</a>
   </div>
 </footer>
+
+<script>
+// Fundo: moedas e cifrões subindo.
+(function () {
+  var bg = document.getElementById('bg');
+  for (var i = 0; i < 16; i++) {
+    var e = document.createElement('span');
+    if (i % 3 === 0) e.className = 'c'; else e.textContent = i % 2 ? '$' : 'R$';
+    e.style.left = (Math.random() * 100) + '%';
+    e.style.animationDuration = (14 + Math.random() * 14) + 's';
+    e.style.animationDelay = (-Math.random() * 28) + 's';
+    e.style.fontSize = (20 + Math.random() * 18) + 'px';
+    bg.appendChild(e);
+  }
+})();
+// Perguntas do jogo passando (sem resposta: a resposta está no jogo).
+var QS = [
+  ['Mundo', 'Quem viaja para Tóquio precisa trocar reais por qual moeda?', ['Yuan', 'Iene', 'Won', 'Baht']],
+  ['Economia e cotidiano', 'Uma dívida cobra 2% ao mês. Com juros compostos, quanto dá em um ano?', ['Exatamente 24%', 'Cerca de 20%', 'Cerca de 26,8%', 'Cerca de 40%']],
+  ['Comportamento financeiro', 'O que é o golpe da falsa central do banco?', ['Tarifa extra no telefone', 'Criminosos fingem ser do banco', 'Crédito pré-aprovado barato', 'Robô que cancela o cartão']],
+  ['Economia e cotidiano', 'O que é o 13º salário?', ['Bônus só de servidores', 'Abono do INSS', 'Gratificação anual de quem tem carteira', 'Restituição do IR']],
+  ['Investimentos', 'Se o banco do seu CDB quebrar, quem pode devolver o dinheiro?', ['O FGTS', 'O FGC', 'A previdência pública', 'A CVM']],
+  ['Comportamento financeiro', 'Caiu num golpe pelo Pix. Qual mecanismo ajuda a pedir o dinheiro de volta?', ['O MED', 'O DOC', 'O TED', 'O CET']],
+  ['Economia e cotidiano', 'Qual a diferença entre juros simples e compostos?', ['A taxa muda todo mês', 'Nos compostos, juro rende juro', 'Compostos só em financiamento', 'Não há diferença']],
+  ['Mundo', 'Quem vai a Londres precisa de qual moeda?', ['Euro', 'Coroa britânica', 'Libra esterlina', 'Franco inglês']],
+  ['Economia brasileira', 'Quando o Banco Central mexe nos juros, a notícia fala de qual taxa?', ['IPCA', 'Selic', 'IOF', 'Dólar comercial']],
+  ['Comportamento financeiro', 'O que é "phishing"?', ['Investimento em pesca', 'Pix parcelado', 'Mensagem falsa para roubar dados', 'Proteção oficial do banco']]
+];
+(function () {
+  var card = document.getElementById('qcard'), av = document.getElementById('av');
+  var tag = document.getElementById('qtag'), txt = document.getElementById('qtext'), ol = document.getElementById('qopts');
+  var i = 0, quiet = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show() {
+    var q = QS[i % QS.length]; i++;
+    tag.textContent = q[0]; txt.textContent = q[1];
+    ol.innerHTML = q[2].map(function (o, k) { return '<li><b>' + 'ABCD'[k] + '</b>' + o + '</li>'; }).join('');
+    if (quiet) return;
+    card.className = 'qcard entra';
+    av.classList.remove('pulo'); void av.offsetWidth; av.classList.add('pulo');
+    setTimeout(function () { card.className = 'qcard balanca'; }, 2600);
+    setTimeout(function () { card.className = 'qcard sai'; }, 3300);
+  }
+  show(); setInterval(show, 3900);
+})();
+// Carrossel: 3 telas por vez (1 no celular), pula sozinho.
+(function () {
+  var track = document.getElementById('track'), dots = document.getElementById('dots');
+  var n = track.children.length, page = 0, timer;
+  function per() { return window.innerWidth <= 700 ? 1 : 3; }
+  function pages() { return Math.ceil(n / per()); }
+  function go(k) {
+    page = (k + pages()) % pages();
+    track.style.transform = 'translateX(' + (-100 * page) + '%)';
+    [].forEach.call(dots.children, function (d, j) { d.className = j === page ? 'on' : ''; });
+  }
+  function build() {
+    dots.innerHTML = '';
+    for (var j = 0; j < pages(); j++) {
+      var b = document.createElement('button'); b.setAttribute('aria-label', 'Telas ' + (j + 1));
+      b.onclick = (function (j) { return function () { go(j); restart(); }; })(j);
+      dots.appendChild(b);
+    }
+    go(Math.min(page, pages() - 1));
+  }
+  function restart() { clearInterval(timer); timer = setInterval(function () { go(page + 1); }, 4500); }
+  window.addEventListener('resize', build);
+  build(); restart();
+})();
+</script>
 </body>
 </html>
