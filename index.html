@@ -122,7 +122,7 @@
         <span class="free">Grátis · Android</span>
       </div>
       <div class="stage" aria-hidden="true">
-        <img class="hero-av" id="av" src="img/personagem0.webp" alt="" width="275" height="520">
+        <img class="hero-av" id="av" src="img/personagem0.webp?v=3" alt="" width="275" height="520">
         <div class="qcard" id="qcard"><span class="tag" id="qtag"></span><div class="q" id="qtext"></div><ol id="qopts"></ol></div>
       </div>
     </div>
@@ -220,13 +220,13 @@ var QS = [
     if (quiet) return;
     card.className = 'qcard entra';
     // Personagem troca de visual a cada pergunta (roupas comuns e especiais; dono, 28/11/26).
-    av.src = 'img/personagem' + ((i - 1) % 10) + '.webp';
+    av.src = 'img/personagem' + ((i - 1) % 10) + '.webp?v=3';
     av.classList.remove('pulo'); void av.offsetWidth; av.classList.add('pulo');
     // Tempo para ler (dono, 28/11/26): ~7 s na tela.
     setTimeout(function () { card.className = 'qcard balanca'; }, 6400);
     setTimeout(function () { card.className = 'qcard sai'; }, 7100);
   }
-  for (var k = 0; k < 10; k++) new Image().src = 'img/personagem' + k + '.webp';
+  for (var k = 0; k < 10; k++) new Image().src = 'img/personagem' + k + '.webp?v=3';
   show(); setInterval(show, 7700);
 })();
 // Carrossel: 3 telas por vez (1 no celular), pula sozinho.
