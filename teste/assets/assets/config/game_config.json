@@ -1,0 +1,924 @@
+{
+  "schemaVersion": 1,
+  "premiumEnabled": false,
+  "minSupportedBuild": 0,
+  "doubleCoins": {
+    "durationMinutes": 30,
+    "multiplier": 2,
+    "maxPerCycle": 3,
+    "cycleHours": 24,
+    "premiumUnlimited": true,
+    "appliesToMatchCoins": true,
+    "appliesToDailyChest": false
+  },
+  "clock": {
+    "maxDriftMinutes": 2,
+    "networkTimeUrls": [
+      "https://www.google.com",
+      "https://www.cloudflare.com"
+    ]
+  },
+  "ads": {
+    "useTestIds": false,
+    "testAccounts": ["1443cc3722cb4af8cd7a57d56d32ab0b"],
+    "androidRewardedTest": "ca-app-pub-3940256099942544/5224354917",
+    "androidRewardedProd": "ca-app-pub-5520227281573763/7376906998",
+    "loadTimeoutSeconds": 8,
+    "androidBannerTest": "ca-app-pub-3940256099942544/6300978111",
+    "androidBannerProd": "ca-app-pub-5520227281573763/2451883375"
+  },
+  "boosters": {
+    "usesPerCycleFree": 1,
+    "usesPerCyclePremium": 3,
+    "waitMinutes": 60,
+    "videoRefillUses": 1,
+    "videoRefillsPerDayFree": 3,
+    "videoRefillsPerDayPremium": 5,
+    "videosRequiredFree": 1,
+    "videosRequiredPremium": 1,
+    "videoProgressKeepMinutes": 10,
+    "coinCost": {
+      "fifty": 150,
+      "time": 100,
+      "skip": 200,
+      "hint": 120
+    },
+    "coinCostGrowth": 2,
+    "coinCostMax": 1600,
+    "extraSeconds": 15,
+    "nudgeEverySeconds": 25
+  },
+  "missions": {
+    "chestCoins": 60,
+    "chestXp": 50,
+    "tiers": [
+      "daily",
+      "play",
+      "activity",
+      "category"
+    ],
+    "pool": [
+      {
+        "id": "daily",
+        "tier": "daily",
+        "type": "daily",
+        "n": 1,
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "play2",
+        "tier": "play",
+        "type": "matches",
+        "n": 2,
+        "coins": 15,
+        "xp": 20
+      },
+      {
+        "id": "play3",
+        "tier": "play",
+        "type": "matches",
+        "n": 3,
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "correct10",
+        "tier": "play",
+        "type": "correct",
+        "n": 10,
+        "coins": 15,
+        "xp": 20
+      },
+      {
+        "id": "correct20",
+        "tier": "play",
+        "type": "correct",
+        "n": 20,
+        "coins": 25,
+        "xp": 40
+      },
+      {
+        "id": "row5",
+        "tier": "play",
+        "type": "streak",
+        "n": 5,
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "row7",
+        "tier": "play",
+        "type": "streak",
+        "n": 7,
+        "coins": 30,
+        "xp": 40
+      },
+      {
+        "id": "perfect_quick",
+        "tier": "play",
+        "type": "perfect",
+        "n": 1,
+        "mode": "quick",
+        "coins": 30,
+        "xp": 40
+      },
+      {
+        "id": "perfect_mix",
+        "tier": "play",
+        "type": "perfect",
+        "n": 1,
+        "mode": "mix",
+        "coins": 35,
+        "xp": 45
+      },
+      {
+        "id": "perfect_history",
+        "tier": "play",
+        "type": "perfect",
+        "n": 1,
+        "mode": "history",
+        "coins": 40,
+        "xp": 50
+      },
+      {
+        "id": "perfect_duel",
+        "tier": "activity",
+        "type": "perfect",
+        "n": 1,
+        "mode": "duel",
+        "coins": 40,
+        "xp": 50
+      },
+      {
+        "id": "mix2",
+        "tier": "play",
+        "type": "mode",
+        "n": 2,
+        "mode": "mix",
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "mix3",
+        "tier": "play",
+        "type": "mode",
+        "n": 3,
+        "mode": "mix",
+        "coins": 25,
+        "xp": 40
+      },
+      {
+        "id": "history1",
+        "tier": "play",
+        "type": "mode",
+        "n": 1,
+        "mode": "history",
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "history2",
+        "tier": "play",
+        "type": "mode",
+        "n": 2,
+        "mode": "history",
+        "coins": 25,
+        "xp": 40
+      },
+      {
+        "id": "quick2",
+        "tier": "play",
+        "type": "mode",
+        "n": 2,
+        "mode": "quick",
+        "coins": 15,
+        "xp": 20
+      },
+      {
+        "id": "duel1",
+        "tier": "activity",
+        "type": "duelPlay",
+        "n": 1,
+        "coins": 15,
+        "xp": 20
+      },
+      {
+        "id": "duel3",
+        "tier": "activity",
+        "type": "duelPlay",
+        "n": 3,
+        "coins": 25,
+        "xp": 40
+      },
+      {
+        "id": "duelwin1",
+        "tier": "activity",
+        "type": "duelWin",
+        "n": 1,
+        "coins": 25,
+        "xp": 40
+      },
+      {
+        "id": "duelwin2",
+        "tier": "activity",
+        "type": "duelWin",
+        "n": 2,
+        "coins": 35,
+        "xp": 50
+      },
+      {
+        "id": "buy1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "buy",
+        "coins": 15,
+        "xp": 20
+      },
+      {
+        "id": "equip1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "equip",
+        "coins": 10,
+        "xp": 20
+      },
+      {
+        "id": "share1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "share",
+        "coins": 15,
+        "xp": 20
+      },
+      {
+        "id": "booster1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "booster",
+        "coins": 10,
+        "xp": 20
+      },
+      {
+        "id": "booster3",
+        "tier": "activity",
+        "type": "event",
+        "n": 3,
+        "mode": "booster",
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "cat4",
+        "tier": "category",
+        "type": "correctCat",
+        "n": 4,
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "cat6",
+        "tier": "category",
+        "type": "correctCat",
+        "n": 6,
+        "coins": 25,
+        "xp": 40
+      },
+      {
+        "id": "cat8",
+        "tier": "category",
+        "type": "correctCat",
+        "n": 8,
+        "coins": 30,
+        "xp": 50
+      },
+      {
+        "id": "trail2",
+        "tier": "play",
+        "type": "trailPlay",
+        "n": 2,
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "trailpass2",
+        "tier": "play",
+        "type": "trailPass",
+        "n": 2,
+        "coins": 25,
+        "xp": 40
+      },
+      {
+        "id": "trailcat2",
+        "tier": "category",
+        "type": "trailCat",
+        "n": 2,
+        "coins": 25,
+        "xp": 40
+      },
+      {
+        "id": "traillevel",
+        "tier": "category",
+        "type": "trailLevel",
+        "n": 2,
+        "coins": 35,
+        "xp": 50
+      },
+      {
+        "id": "traillevel2cats",
+        "tier": "category",
+        "type": "trailLevelCats",
+        "n": 2,
+        "coins": 40,
+        "xp": 60
+      },
+      {
+        "id": "w_play8",
+        "tier": "play",
+        "type": "matches",
+        "n": 8,
+        "coins": 70,
+        "xp": 90,
+        "every": "week"
+      },
+      {
+        "id": "w_correct40",
+        "tier": "play",
+        "type": "correct",
+        "n": 40,
+        "coins": 70,
+        "xp": 90,
+        "every": "week"
+      },
+      {
+        "id": "w_trailpass4",
+        "tier": "play",
+        "type": "trailPass",
+        "n": 4,
+        "coins": 80,
+        "xp": 100,
+        "every": "week"
+      },
+      {
+        "id": "w_duelwin3",
+        "tier": "activity",
+        "type": "duelWin",
+        "n": 3,
+        "coins": 80,
+        "xp": 100,
+        "every": "week"
+      },
+      {
+        "id": "w_cat15",
+        "tier": "category",
+        "type": "correctCat",
+        "n": 15,
+        "coins": 70,
+        "xp": 90,
+        "every": "week"
+      },
+      {
+        "id": "m_play15",
+        "tier": "play",
+        "type": "matches",
+        "n": 15,
+        "coins": 150,
+        "xp": 180,
+        "every": "month"
+      },
+      {
+        "id": "m_row12",
+        "tier": "play",
+        "type": "streak",
+        "n": 12,
+        "coins": 150,
+        "xp": 180,
+        "every": "month"
+      },
+      {
+        "id": "m_duelwin5",
+        "tier": "activity",
+        "type": "duelWin",
+        "n": 5,
+        "coins": 180,
+        "xp": 200,
+        "every": "month"
+      },
+      {
+        "id": "m_cat25",
+        "tier": "category",
+        "type": "correctCat",
+        "n": 25,
+        "coins": 150,
+        "xp": 180,
+        "every": "month"
+      }
+    ]
+  },
+  "reminder": {
+    "defaultHour": 19,
+    "defaultMinute": 0,
+    "quietStartHour": 22,
+    "quietEndHour": 8,
+    "daysBeforeSilence": 3
+  },
+  "economy": {
+    "coinsPerCorrect": 3,
+    "matchBonus": 10,
+    "dailyChest": 60,
+    "duelWinBase": 30,
+    "duelWinPerCargo": 3,
+    "premiumCoinBonus": 0.5,
+    "xpLossRatio": 0.4,
+    "inviteRewardCoins": 3000,
+    "returnChestCoins": 300,
+    "freeCoinsVideo": 50,
+    "freeCoinsPerDayFree": 3,
+    "freeCoinsPerDayPremium": 5
+  },
+  "lives": {
+    "refillsPerDayFree": 3,
+    "refillsPerDayPremium": 5,
+    "coinCost": 200,
+    "coinCostGrowth": 2,
+    "coinCostMax": 1600
+  },
+  "store": {
+    "premiumMonthly": "premium_mensal",
+    "premiumYearly": "premium_anual",
+    "monthlyFallbackPrice": "R$ 14,99",
+    "yearlyFallbackPrice": "R$ 99,00",
+    "trialOfferId": "teste-7-dias",
+    "trialDays": 7,
+    "coinPacks": [
+      {"id": "moedas_1000", "coins": 1000, "fallbackPrice": "R$ 4,99"},
+      {"id": "moedas_2500", "coins": 2500, "fallbackPrice": "R$ 9,99"},
+      {"id": "moedas_6000", "coins": 6000, "fallbackPrice": "R$ 19,99"}
+    ]
+  },
+  "rental": {
+    "days": 15,
+    "cooldownDays": 30,
+    "videosFree": 1,
+    "videosPremium": 1
+  },
+  "dailyGifts": [15, 20, 25, 35, 45, 60, 150],
+  "welcomeGifts": [100, 150, 250],
+  "inviteActiveCoins": 200,
+  "invitedWelcomeCoins": 100,
+  "thermoCoins": 15,
+  "trailStepCoins": 25,
+  "events": [
+    {"id": "black-friday-2026", "title": "Semana da Black Friday", "body": "Desconto de verdade ou maquiagem de preço? Jogue Comportamento financeiro e ganhe +25% de moedas.", "start": "2026-11-23", "end": "2026-11-29", "cat": "comport", "coinBonus": 0.25, "item": "sacola_black_friday", "goal": 5},
+    {"id": "decimo-terceiro-2026", "title": "Semana do 13º salário", "body": "Chegou a segunda parcela do 13º! Jogue Economia e cotidiano e ganhe +25% de moedas.", "start": "2026-12-14", "end": "2026-12-20", "cat": "basico", "coinBonus": 0.25, "item": "envelope_13", "goal": 5},
+    {"id": "ano-novo-2027", "title": "Metas para 2027", "body": "Ano novo, bolso novo: jogue Investimentos e ganhe +25% de moedas.", "start": "2026-12-28", "end": "2027-01-03", "cat": "invest", "coinBonus": 0.25, "item": "agenda_metas", "goal": 5},
+    {"id": "carnaval-2027", "title": "Economia do Carnaval", "body": "Quanto a folia movimenta o país? Jogue Economia brasileira e ganhe +25% de moedas.", "start": "2027-02-05", "end": "2027-02-10", "cat": "brasil", "coinBonus": 0.25, "item": "pandeiro_carnaval", "goal": 5},
+    {"id": "imposto-renda-2027", "title": "Temporada do Imposto de Renda", "body": "Começou a declaração do IR! Jogue Política econômica e ganhe +25% de moedas.", "start": "2027-03-15", "end": "2027-03-21", "cat": "politica", "coinBonus": 0.25, "item": "leao_pelucia", "goal": 5},
+    {"id": "trabalhador-2027", "title": "Semana do Trabalhador", "body": "Salário, carteira e direitos: jogue Economia e cotidiano e ganhe +25% de moedas.", "start": "2027-04-26", "end": "2027-05-02", "cat": "basico", "coinBonus": 0.25, "item": "carteira_trabalho", "goal": 5},
+    {"id": "black-friday-2027", "title": "Semana da Black Friday", "body": "Desconto de verdade ou maquiagem de preço? Jogue Comportamento financeiro e ganhe +25% de moedas.", "start": "2027-11-22", "end": "2027-11-28", "cat": "comport", "coinBonus": 0.25, "item": "sacola_black_friday", "goal": 5},
+    {"id": "decimo-terceiro-2027", "title": "Semana do 13º salário", "body": "Chegou a segunda parcela do 13º! Jogue Economia e cotidiano e ganhe +25% de moedas.", "start": "2027-12-13", "end": "2027-12-19", "cat": "basico", "coinBonus": 0.25, "item": "envelope_13", "goal": 5},
+    {"id": "ano-novo-2028", "title": "Metas para 2028", "body": "Ano novo, bolso novo: jogue Investimentos e ganhe +25% de moedas.", "start": "2027-12-27", "end": "2028-01-02", "cat": "invest", "coinBonus": 0.25, "item": "agenda_metas", "goal": 5},
+    {"id": "carnaval-2028", "title": "Economia do Carnaval", "body": "Quanto a folia movimenta o país? Jogue Economia brasileira e ganhe +25% de moedas.", "start": "2028-02-25", "end": "2028-03-01", "cat": "brasil", "coinBonus": 0.25, "item": "pandeiro_carnaval", "goal": 5},
+    {"id": "imposto-renda-2028", "title": "Temporada do Imposto de Renda", "body": "Começou a declaração do IR! Jogue Política econômica e ganhe +25% de moedas.", "start": "2028-03-13", "end": "2028-03-19", "cat": "politica", "coinBonus": 0.25, "item": "leao_pelucia", "goal": 5},
+    {"id": "trabalhador-2028", "title": "Semana do Trabalhador", "body": "Salário, carteira e direitos: jogue Economia e cotidiano e ganhe +25% de moedas.", "start": "2028-04-25", "end": "2028-05-01", "cat": "basico", "coinBonus": 0.25, "item": "carteira_trabalho", "goal": 5},
+    {"id": "black-friday-2028", "title": "Semana da Black Friday", "body": "Desconto de verdade ou maquiagem de preço? Jogue Comportamento financeiro e ganhe +25% de moedas.", "start": "2028-11-20", "end": "2028-11-26", "cat": "comport", "coinBonus": 0.25, "item": "sacola_black_friday", "goal": 5},
+    {"id": "decimo-terceiro-2028", "title": "Semana do 13º salário", "body": "Chegou a segunda parcela do 13º! Jogue Economia e cotidiano e ganhe +25% de moedas.", "start": "2028-12-11", "end": "2028-12-17", "cat": "basico", "coinBonus": 0.25, "item": "envelope_13", "goal": 5},
+    {"id": "ano-novo-2029", "title": "Metas para 2029", "body": "Ano novo, bolso novo: jogue Investimentos e ganhe +25% de moedas.", "start": "2028-12-26", "end": "2029-01-01", "cat": "invest", "coinBonus": 0.25, "item": "agenda_metas", "goal": 5},
+    {"id": "carnaval-2029", "title": "Economia do Carnaval", "body": "Quanto a folia movimenta o país? Jogue Economia brasileira e ganhe +25% de moedas.", "start": "2029-02-09", "end": "2029-02-14", "cat": "brasil", "coinBonus": 0.25, "item": "pandeiro_carnaval", "goal": 5},
+    {"id": "imposto-renda-2029", "title": "Temporada do Imposto de Renda", "body": "Começou a declaração do IR! Jogue Política econômica e ganhe +25% de moedas.", "start": "2029-03-12", "end": "2029-03-18", "cat": "politica", "coinBonus": 0.25, "item": "leao_pelucia", "goal": 5},
+    {"id": "trabalhador-2029", "title": "Semana do Trabalhador", "body": "Salário, carteira e direitos: jogue Economia e cotidiano e ganhe +25% de moedas.", "start": "2029-04-26", "end": "2029-05-02", "cat": "basico", "coinBonus": 0.25, "item": "carteira_trabalho", "goal": 5},
+    {"id": "black-friday-2029", "title": "Semana da Black Friday", "body": "Desconto de verdade ou maquiagem de preço? Jogue Comportamento financeiro e ganhe +25% de moedas.", "start": "2029-11-19", "end": "2029-11-25", "cat": "comport", "coinBonus": 0.25, "item": "sacola_black_friday", "goal": 5},
+    {"id": "decimo-terceiro-2029", "title": "Semana do 13º salário", "body": "Chegou a segunda parcela do 13º! Jogue Economia e cotidiano e ganhe +25% de moedas.", "start": "2029-12-10", "end": "2029-12-16", "cat": "basico", "coinBonus": 0.25, "item": "envelope_13", "goal": 5},
+    {"id": "ano-novo-2030", "title": "Metas para 2030", "body": "Ano novo, bolso novo: jogue Investimentos e ganhe +25% de moedas.", "start": "2029-12-26", "end": "2030-01-01", "cat": "invest", "coinBonus": 0.25, "item": "agenda_metas", "goal": 5}
+  ],
+  "seasonalItems": [
+    {
+      "id": "gorro_noel",
+      "slot": "hat",
+      "name": "Gorro de Papai Noel",
+      "price": 900,
+      "shape": "santaHat",
+      "color": "E5404F",
+      "color2": "FFFFFF",
+      "theme": "Natal",
+      "windows": [
+        [
+          "2026-12-01",
+          "2026-12-26"
+        ],
+        [
+          "2027-12-01",
+          "2027-12-26"
+        ],
+        [
+          "2028-12-01",
+          "2028-12-26"
+        ],
+        [
+          "2029-12-01",
+          "2029-12-26"
+        ]
+      ],
+      "nameF": "Gorro de Mamãe Noel",
+      "svg": "<path d=\"M165 132Q175 22 290 14Q385 10 430 70Q448 96 452 118L415 132Z\" fill=\"%%hat%%\"/><path d=\"M300 20Q380 18 425 72\" stroke=\"%%hatShade%%\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"452\" cy=\"124\" r=\"24\" fill=\"#FFFFFF\"/><rect x=\"150\" y=\"108\" width=\"282\" height=\"40\" rx=\"20\" fill=\"#FFFFFF\"/>"
+    },
+    {
+      "id": "chifre_rena",
+      "slot": "hat",
+      "name": "Tiara de rena",
+      "price": 700,
+      "shape": "antlers",
+      "color": "E5404F",
+      "color2": "FFFFFF",
+      "theme": "Natal",
+      "windows": [
+        [
+          "2026-12-01",
+          "2026-12-26"
+        ],
+        [
+          "2027-12-01",
+          "2027-12-26"
+        ],
+        [
+          "2028-12-01",
+          "2028-12-26"
+        ],
+        [
+          "2029-12-01",
+          "2029-12-26"
+        ]
+      ],
+      "svg": "<path d=\"M235 62L205 -20M215 8L170 -4M205 -20L180 -52M205 -20L230 -54M345 62L375 -20M365 8L410 -4M375 -20L400 -52M375 -20L350 -54\" stroke=\"#9A6A3A\" stroke-width=\"16\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M170 98Q290 -6 410 98\" stroke=\"%%hat%%\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "id": "bengala_doce",
+      "slot": "extra",
+      "name": "Bengala doce de Natal",
+      "price": 600,
+      "shape": "candyCane",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Natal",
+      "windows": [
+        [
+          "2026-12-01",
+          "2026-12-26"
+        ],
+        [
+          "2027-12-01",
+          "2027-12-26"
+        ],
+        [
+          "2028-12-01",
+          "2028-12-26"
+        ],
+        [
+          "2029-12-01",
+          "2029-12-26"
+        ]
+      ],
+      "svg": "<path d=\"M470 662L470 565Q470 530 500 530Q530 530 530 560\" stroke=\"#D9DEE7\" stroke-width=\"26\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M470 662L470 565Q470 530 500 530Q530 530 530 560\" stroke=\"#FFFFFF\" stroke-width=\"20\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M461 656L479 644M461 631L479 619M461 606L479 594M461 581L479 569M476 540L490 528M506 524L512 540M522 542L536 548\" stroke=\"#E5404F\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "id": "gravata_natal",
+      "slot": "tie",
+      "name": "Gravata listrada natalina",
+      "price": 500,
+      "shape": "tieStriped",
+      "color": "E5404F",
+      "color2": "1FA35B",
+      "theme": "Natal",
+      "windows": [
+        [
+          "2026-12-01",
+          "2026-12-26"
+        ],
+        [
+          "2027-12-01",
+          "2027-12-26"
+        ],
+        [
+          "2028-12-01",
+          "2028-12-26"
+        ],
+        [
+          "2029-12-01",
+          "2029-12-26"
+        ]
+      ]
+    },
+    {
+      "id": "chapeu_virada",
+      "slot": "hat",
+      "name": "Chapéu dourado da virada",
+      "price": 600,
+      "shape": "partyHat",
+      "color": "FFC93C",
+      "color2": "FFFFFF",
+      "theme": "Ano-novo",
+      "windows": [
+        [
+          "2026-12-26",
+          "2027-01-07"
+        ],
+        [
+          "2027-12-26",
+          "2028-01-07"
+        ],
+        [
+          "2028-12-26",
+          "2029-01-07"
+        ],
+        [
+          "2029-12-26",
+          "2030-01-07"
+        ]
+      ]
+    },
+    {
+      "id": "oculos_estrela",
+      "slot": "glasses",
+      "name": "Óculos de estrela da virada",
+      "price": 1200,
+      "shape": "starGlasses",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Ano-novo",
+      "windows": [
+        [
+          "2026-12-26",
+          "2027-01-07"
+        ],
+        [
+          "2027-12-26",
+          "2028-01-07"
+        ],
+        [
+          "2028-12-26",
+          "2029-01-07"
+        ],
+        [
+          "2029-12-26",
+          "2030-01-07"
+        ]
+      ],
+      "svg": "<path d=\"M332.0 213.0L340.8 234.9L364.3 236.5L346.3 251.6L352.0 274.5L332.0 262.0L312.0 274.5L317.7 251.6L299.7 236.5L323.2 234.9Z\" fill=\"#FFC93C\" fill-opacity=\".9\" stroke=\"#E0A100\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M412.0 213.0L420.8 234.9L444.3 236.5L426.3 251.6L432.0 274.5L412.0 262.0L392.0 274.5L397.7 251.6L379.7 236.5L403.2 234.9Z\" fill=\"#FFC93C\" fill-opacity=\".9\" stroke=\"#E0A100\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M362 240Q372 232 382 240\" stroke=\"#E0A100\" stroke-width=\"6\" fill=\"none\"/>",
+      "own": true
+    },
+    {
+      "id": "estrelinha",
+      "slot": "extra",
+      "name": "Estrelinha de fogos",
+      "price": 800,
+      "shape": "sparkler",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Ano-novo",
+      "windows": [
+        [
+          "2026-12-26",
+          "2027-01-07"
+        ],
+        [
+          "2027-12-26",
+          "2028-01-07"
+        ],
+        [
+          "2028-12-26",
+          "2029-01-07"
+        ],
+        [
+          "2029-12-26",
+          "2030-01-07"
+        ]
+      ],
+      "svg": "<path d=\"M468 662L500 542\" stroke=\"#8A93A6\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M516.0 528.0L542.0 528.0\" stroke=\"#FFC93C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M514.4 522.0L536.9 509.0\" stroke=\"#FF8A1C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M510.0 517.6L523.0 495.1\" stroke=\"#FFC93C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M504.0 516.0L504.0 490.0\" stroke=\"#FF8A1C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M498.0 517.6L485.0 495.1\" stroke=\"#FFC93C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M493.6 522.0L471.1 509.0\" stroke=\"#FF8A1C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M492.0 528.0L466.0 528.0\" stroke=\"#FFC93C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M493.6 534.0L471.1 547.0\" stroke=\"#FF8A1C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M498.0 538.4L485.0 560.9\" stroke=\"#FFC93C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M504.0 540.0L504.0 566.0\" stroke=\"#FF8A1C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M510.0 538.4L523.0 560.9\" stroke=\"#FFC93C\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M514.4 534.0L536.9 547.0\" stroke=\"#FF8A1C\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"504\" cy=\"528\" r=\"11\" fill=\"#FFF6C2\"/>"
+    },
+    {
+      "id": "mascara_carnaval",
+      "slot": "glasses",
+      "name": "Máscara de Carnaval",
+      "price": 1200,
+      "shape": "carnivalMask",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Carnaval",
+      "windows": [
+        [
+          "2027-01-30",
+          "2027-02-12"
+        ],
+        [
+          "2028-02-19",
+          "2028-03-03"
+        ],
+        [
+          "2029-02-03",
+          "2029-02-16"
+        ]
+      ],
+      "svg": "<ellipse cx=\"292\" cy=\"200\" rx=\"10\" ry=\"34\" fill=\"#FF5C9A\" transform=\"rotate(-30 292 200)\"/><ellipse cx=\"306\" cy=\"190\" rx=\"9\" ry=\"30\" fill=\"#1FD18B\" transform=\"rotate(-10 306 190)\"/><ellipse cx=\"280\" cy=\"214\" rx=\"9\" ry=\"28\" fill=\"#FFC93C\" transform=\"rotate(-52 280 214)\"/><path fill-rule=\"evenodd\" d=\"M292 248Q296 214 338 218Q366 222 372 236Q378 222 406 218Q448 214 452 248Q448 282 406 276Q384 272 372 258Q360 272 338 276Q296 282 292 248ZM312 248a22 14 0 1 0 44 0a22 14 0 1 0 -44 0ZM388 248a22 14 0 1 0 44 0a22 14 0 1 0 -44 0Z\" fill=\"#8B5CF6\" stroke=\"#FFC93C\" stroke-width=\"4\"/><circle cx=\"372\" cy=\"226\" r=\"5\" fill=\"#FFC93C\"/><circle cx=\"318\" cy=\"224\" r=\"4\" fill=\"#FFC93C\"/><circle cx=\"426\" cy=\"224\" r=\"4\" fill=\"#FFC93C\"/>",
+      "own": true
+    },
+    {
+      "id": "sombrinha_frevo",
+      "slot": "extra",
+      "name": "Sombrinha de frevo",
+      "price": 900,
+      "shape": "frevoUmbrella",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Carnaval",
+      "windows": [
+        [
+          "2027-01-30",
+          "2027-02-12"
+        ],
+        [
+          "2028-02-19",
+          "2028-03-03"
+        ],
+        [
+          "2029-02-03",
+          "2029-02-16"
+        ]
+      ],
+      "svg": "<path d=\"M478 500L478 642\" stroke=\"#2A2A33\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M478 500L414.0 500.0A64 64 0 0 1 432.7 454.7Z\" fill=\"#E5404F\"/><path d=\"M478 500L432.7 454.7A64 64 0 0 1 478.0 436.0Z\" fill=\"#FFC93C\"/><path d=\"M478 500L478.0 436.0A64 64 0 0 1 523.3 454.7Z\" fill=\"#1FD18B\"/><path d=\"M478 500L523.3 454.7A64 64 0 0 1 542.0 500.0Z\" fill=\"#3B82F6\"/><circle cx=\"478\" cy=\"434\" r=\"6\" fill=\"#2A2A33\"/>"
+    },
+    {
+      "id": "colar_carnaval",
+      "slot": "tie",
+      "name": "Colar de Carnaval",
+      "price": 500,
+      "shape": "beads",
+      "color": "FF5C9A",
+      "color2": "FFC93C",
+      "theme": "Carnaval",
+      "windows": [
+        [
+          "2027-01-30",
+          "2027-02-12"
+        ],
+        [
+          "2028-02-19",
+          "2028-03-03"
+        ],
+        [
+          "2029-02-03",
+          "2029-02-16"
+        ]
+      ]
+    },
+    {
+      "id": "orelhas_coelho",
+      "slot": "hat",
+      "name": "Orelhas de coelho da Páscoa",
+      "price": 900,
+      "shape": "bunnyEars",
+      "color": "FF9EC0",
+      "color2": "FFFFFF",
+      "theme": "Páscoa",
+      "windows": [
+        [
+          "2027-03-14",
+          "2027-03-29"
+        ],
+        [
+          "2028-04-02",
+          "2028-04-17"
+        ],
+        [
+          "2029-03-18",
+          "2029-04-02"
+        ]
+      ],
+      "svg": "<g transform=\"rotate(-12 245 -10)\"><ellipse cx=\"245\" cy=\"-10\" rx=\"32\" ry=\"85\" fill=\"#FFFFFF\" stroke=\"#D9DEE7\" stroke-width=\"5\"/><ellipse cx=\"245\" cy=\"2\" rx=\"15\" ry=\"60\" fill=\"#FFB3C7\"/></g><g transform=\"rotate(12 335 -10)\"><ellipse cx=\"335\" cy=\"-10\" rx=\"32\" ry=\"85\" fill=\"#FFFFFF\" stroke=\"#D9DEE7\" stroke-width=\"5\"/><ellipse cx=\"335\" cy=\"2\" rx=\"15\" ry=\"60\" fill=\"#FFB3C7\"/></g><path d=\"M170 98Q290 -6 410 98\" stroke=\"%%hat%%\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "id": "ovo_chocolate",
+      "slot": "extra",
+      "name": "Ovo de chocolate",
+      "price": 700,
+      "shape": "easterEgg",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Páscoa",
+      "windows": [
+        [
+          "2027-03-14",
+          "2027-03-29"
+        ],
+        [
+          "2028-04-02",
+          "2028-04-17"
+        ],
+        [
+          "2029-03-18",
+          "2029-04-02"
+        ]
+      ],
+      "svg": "<ellipse cx=\"468\" cy=\"600\" rx=\"36\" ry=\"46\" fill=\"#7A4A2A\"/><path d=\"M433 592Q468 598 503 592L504 608Q468 614 432 608Z\" fill=\"#FF5C9A\"/><circle cx=\"456\" cy=\"588\" r=\"9\" fill=\"#FF5C9A\"/><circle cx=\"480\" cy=\"588\" r=\"9\" fill=\"#FF5C9A\"/><circle cx=\"468\" cy=\"592\" r=\"6\" fill=\"#D63B79\"/><ellipse cx=\"452\" cy=\"572\" rx=\"7\" ry=\"13\" fill=\"#FFFFFF\" fill-opacity=\".25\"/>"
+    },
+    {
+      "id": "gravata_cenoura",
+      "slot": "tie",
+      "name": "Gravata-borboleta cenoura",
+      "price": 400,
+      "shape": "bowtie",
+      "color": "FF8A1C",
+      "color2": "FFFFFF",
+      "theme": "Páscoa",
+      "windows": [
+        [
+          "2027-03-14",
+          "2027-03-29"
+        ],
+        [
+          "2028-04-02",
+          "2028-04-17"
+        ],
+        [
+          "2029-03-18",
+          "2029-04-02"
+        ]
+      ]
+    },
+    {
+      "id": "sacola_black_friday",
+      "slot": "extra",
+      "name": "Sacola da Black Friday",
+      "price": 2500,
+      "shape": "bfBag",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Prêmio de evento",
+      "windows": [],
+      "svg": "<path d=\"M448 566Q448 538 470 538Q492 538 492 566\" stroke=\"#2A2A33\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M430 562L510 562L516 646L424 646Z\" fill=\"#1E1F26\"/><path d=\"M430 562L510 562L511 574L429 574Z\" fill=\"#33353F\"/><path d=\"M452 590L490 590L494 622L470 634L448 622Z\" fill=\"#FFC93C\"/><circle cx=\"462\" cy=\"602\" r=\"5\" fill=\"#1E1F26\"/><circle cx=\"480\" cy=\"618\" r=\"5\" fill=\"#1E1F26\"/><path d=\"M482 598L460 622\" stroke=\"#1E1F26\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M500 568L512 568L514 594\" stroke=\"#E5404F\" stroke-width=\"3\" fill=\"none\"/><rect x=\"506\" y=\"590\" width=\"16\" height=\"11\" rx=\"3\" fill=\"#E5404F\"/>"
+    },
+    {
+      "id": "envelope_13",
+      "slot": "extra",
+      "name": "Envelope do 13º",
+      "price": 2500,
+      "shape": "envelope13",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Prêmio de evento",
+      "windows": [],
+      "svg": "<rect x=\"424\" y=\"568\" width=\"92\" height=\"62\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#D9C9A0\" stroke-width=\"3\"/><path d=\"M426 572L470 606L514 572\" stroke=\"#D9C9A0\" stroke-width=\"3\" fill=\"none\" stroke-linejoin=\"round\"/><circle cx=\"470\" cy=\"606\" r=\"15\" fill=\"#1FA96B\"/><path d=\"M463 600L467 597L467 614M473 598L481 598L475 605Q482 605 482 610Q482 615 475 615\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"440\" y=\"552\" width=\"30\" height=\"20\" rx=\"3\" fill=\"#8BD9A9\" transform=\"rotate(-12 455 562)\"/><rect x=\"462\" y=\"548\" width=\"30\" height=\"20\" rx=\"3\" fill=\"#6CCB8F\" transform=\"rotate(8 477 558)\"/>"
+    },
+    {
+      "id": "agenda_metas",
+      "slot": "extra",
+      "name": "Agenda das metas",
+      "price": 2500,
+      "shape": "goalPlanner",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Prêmio de evento",
+      "windows": [],
+      "svg": "<rect x=\"434\" y=\"552\" width=\"72\" height=\"92\" rx=\"7\" fill=\"#3B6FE0\"/><rect x=\"442\" y=\"552\" width=\"64\" height=\"92\" rx=\"6\" fill=\"#4F86F7\"/><path d=\"M436 566h12M436 584h12M436 602h12M436 620h12\" stroke=\"#D9DEE7\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"456\" y=\"572\" width=\"38\" height=\"44\" rx=\"4\" fill=\"#FFFFFF\"/><path d=\"M464 594L472 602L488 582\" stroke=\"#1FA96B\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"490\" y=\"548\" width=\"8\" height=\"26\" rx=\"2\" fill=\"#FFC93C\"/>"
+    },
+    {
+      "id": "pandeiro_carnaval",
+      "slot": "extra",
+      "name": "Pandeiro do Carnaval",
+      "price": 2500,
+      "shape": "tambourine",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Prêmio de evento",
+      "windows": [],
+      "svg": "<circle cx=\"470\" cy=\"598\" r=\"40\" fill=\"#F4E6C8\" stroke=\"#B7742F\" stroke-width=\"9\"/><circle cx=\"470\" cy=\"598\" r=\"22\" fill=\"none\" stroke=\"#E9D3A6\" stroke-width=\"3\"/><ellipse cx=\"510.0\" cy=\"598.0\" rx=\"7\" ry=\"5\" fill=\"#FFC93C\" stroke=\"#C99A1E\" stroke-width=\"2\"/><ellipse cx=\"490.0\" cy=\"632.6\" rx=\"7\" ry=\"5\" fill=\"#FFC93C\" stroke=\"#C99A1E\" stroke-width=\"2\"/><ellipse cx=\"450.0\" cy=\"632.6\" rx=\"7\" ry=\"5\" fill=\"#FFC93C\" stroke=\"#C99A1E\" stroke-width=\"2\"/><ellipse cx=\"430.0\" cy=\"598.0\" rx=\"7\" ry=\"5\" fill=\"#FFC93C\" stroke=\"#C99A1E\" stroke-width=\"2\"/><ellipse cx=\"450.0\" cy=\"563.4\" rx=\"7\" ry=\"5\" fill=\"#FFC93C\" stroke=\"#C99A1E\" stroke-width=\"2\"/><ellipse cx=\"490.0\" cy=\"563.4\" rx=\"7\" ry=\"5\" fill=\"#FFC93C\" stroke=\"#C99A1E\" stroke-width=\"2\"/><path d=\"M450 572Q470 560 492 574\" stroke=\"#E5404F\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M452 626Q472 636 490 622\" stroke=\"#1FD18B\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "id": "leao_pelucia",
+      "slot": "extra",
+      "name": "Leãozinho de pelúcia",
+      "price": 2500,
+      "shape": "plushLion",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Prêmio de evento",
+      "windows": [],
+      "svg": "<circle cx=\"470\" cy=\"586\" r=\"38\" fill=\"#D9822B\"/><circle cx=\"506.0\" cy=\"586.0\" r=\"11\" fill=\"#C46E1E\"/><circle cx=\"495.5\" cy=\"611.5\" r=\"11\" fill=\"#C46E1E\"/><circle cx=\"470.0\" cy=\"622.0\" r=\"11\" fill=\"#C46E1E\"/><circle cx=\"444.5\" cy=\"611.5\" r=\"11\" fill=\"#C46E1E\"/><circle cx=\"434.0\" cy=\"586.0\" r=\"11\" fill=\"#C46E1E\"/><circle cx=\"444.5\" cy=\"560.5\" r=\"11\" fill=\"#C46E1E\"/><circle cx=\"470.0\" cy=\"550.0\" r=\"11\" fill=\"#C46E1E\"/><circle cx=\"495.5\" cy=\"560.5\" r=\"11\" fill=\"#C46E1E\"/><circle cx=\"470\" cy=\"588\" r=\"27\" fill=\"#F4C26B\"/><circle cx=\"450\" cy=\"566\" r=\"7\" fill=\"#F4C26B\"/><circle cx=\"490\" cy=\"566\" r=\"7\" fill=\"#F4C26B\"/><circle cx=\"460\" cy=\"584\" r=\"4\" fill=\"#2A2A33\"/><circle cx=\"480\" cy=\"584\" r=\"4\" fill=\"#2A2A33\"/><ellipse cx=\"470\" cy=\"598\" rx=\"9\" ry=\"7\" fill=\"#FFF1D6\"/><path d=\"M466 594L474 594L470 599Z\" fill=\"#2A2A33\"/><path d=\"M470 600Q466 606 461 603M470 600Q474 606 479 603\" stroke=\"#2A2A33\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"452\" cy=\"596\" r=\"4\" fill=\"#FF9AA8\" fill-opacity=\".6\"/><circle cx=\"488\" cy=\"596\" r=\"4\" fill=\"#FF9AA8\" fill-opacity=\".6\"/><ellipse cx=\"452\" cy=\"636\" rx=\"13\" ry=\"9\" fill=\"#F4C26B\"/><ellipse cx=\"488\" cy=\"636\" rx=\"13\" ry=\"9\" fill=\"#F4C26B\"/>"
+    },
+    {
+      "id": "carteira_trabalho",
+      "slot": "extra",
+      "name": "Carteira de trabalho",
+      "price": 2500,
+      "shape": "workBooklet",
+      "color": "FFFFFF",
+      "color2": "FFFFFF",
+      "theme": "Prêmio de evento",
+      "windows": [],
+      "svg": "<rect x=\"438\" y=\"556\" width=\"64\" height=\"88\" rx=\"6\" fill=\"#1F4FA8\"/><rect x=\"438\" y=\"556\" width=\"10\" height=\"88\" rx=\"3\" fill=\"#173E86\"/><circle cx=\"474\" cy=\"590\" r=\"14\" fill=\"none\" stroke=\"#FFC93C\" stroke-width=\"3\"/><path d=\"M474 580L477 587L485 588L479 593L481 601L474 597L467 601L469 593L463 588L471 587Z\" fill=\"#FFC93C\"/><rect x=\"458\" y=\"614\" width=\"32\" height=\"4\" rx=\"2\" fill=\"#FFC93C\"/><rect x=\"462\" y=\"622\" width=\"24\" height=\"3\" rx=\"1.5\" fill=\"#FFC93C\" fill-opacity=\".7\"/>"
+    }
+  ]
+}
