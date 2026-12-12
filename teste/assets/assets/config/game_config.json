@@ -187,6 +187,14 @@
         "xp": 40
       },
       {
+        "id": "timepass1",
+        "tier": "play",
+        "type": "timePass",
+        "n": 1,
+        "coins": 25,
+        "xp": 40
+      },
+      {
         "id": "quick2",
         "tier": "play",
         "type": "mode",
@@ -228,6 +236,14 @@
         "xp": 50
       },
       {
+        "id": "timepass2",
+        "tier": "activity",
+        "type": "timePass",
+        "n": 2,
+        "coins": 40,
+        "xp": 60
+      },
+      {
         "id": "buy1",
         "tier": "activity",
         "type": "event",
@@ -244,6 +260,89 @@
         "mode": "equip",
         "coins": 10,
         "xp": 20
+      },
+      {
+        "id": "pvponline3",
+        "tier": "activity",
+        "type": "event",
+        "n": 3,
+        "mode": "pvpOnline",
+        "coins": 30,
+        "xp": 45
+      },
+      {
+        "id": "pvpshare1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "pvpShare",
+        "coins": 25,
+        "xp": 40
+      },
+      {
+        "id": "thermo1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "thermo",
+        "coins": 15,
+        "xp": 20
+      },
+      {
+        "id": "tictac1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "tictac",
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "ranking1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "ranking",
+        "coins": 10,
+        "xp": 20
+      },
+      {
+        "id": "invite1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "invite",
+        "coins": 20,
+        "xp": 30
+      },
+      {
+        "id": "zen1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "zen",
+        "coins": 10,
+        "xp": 20
+      },
+      {
+        "id": "pvpfriend1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "pvpFriend",
+        "coins": 25,
+        "xp": 40,
+        "every": "swap"
+      },
+      {
+        "id": "pvprematch1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "pvpRematch",
+        "coins": 25,
+        "xp": 40,
+        "every": "swap"
       },
       {
         "id": "share1",
@@ -271,6 +370,16 @@
         "mode": "booster",
         "coins": 20,
         "xp": 30
+      },
+      {
+        "id": "w_video1",
+        "tier": "activity",
+        "type": "event",
+        "n": 1,
+        "mode": "video",
+        "coins": 20,
+        "xp": 20,
+        "every": "video"
       },
       {
         "id": "cat4",
@@ -359,6 +468,15 @@
         "tier": "play",
         "type": "trailPass",
         "n": 4,
+        "coins": 80,
+        "xp": 100,
+        "every": "week"
+      },
+      {
+        "id": "w_timepass3",
+        "tier": "activity",
+        "type": "timePass",
+        "n": 3,
         "coins": 80,
         "xp": 100,
         "every": "week"

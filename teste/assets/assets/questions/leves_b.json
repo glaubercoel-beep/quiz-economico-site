@@ -1,0 +1,738 @@
+[
+ {
+  "id": "lv_e2s1_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O sólido, moeda de ouro bizantina, era aceito por mercadores de muitos povos. Qual era o segredo da fama dele?",
+  "o": [
+   "Tinha sempre o mesmo tanto de ouro",
+   "Era a moeda mais leve do mundo",
+   "Tinha um furo para usar no colar",
+   "Só valia dentro do palácio"
+  ],
+  "a": 0,
+  "e": "O segredo é que o sólido **tinha sempre o mesmo tanto de ouro**.\n• **Confiança:** por uns 700 anos, o peso e a pureza quase não mudaram.\n• **Aceito longe:** mercadores do Mediterrâneo à Ásia recebiam a moeda sem medo de levar prejuízo.\n• **Lição:** dinheiro bom é dinheiro que não perde valor de uma hora para outra.",
+  "s": "Encyclopaedia Britannica, verbete solidus",
+  "h": "Pense no que faz alguém confiar numa moeda.",
+  "era": 2,
+  "st": "e2s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s1_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: a palavra 'soldado' tem a ver com o sólido, a moeda de ouro, porque era com ela que se pagava quem servia no exército.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** 'Soldado' vem de 'soldo', o pagamento do militar, palavra ligada ao sólido.\n• **Pagamento:** o soldo era o valor recebido por quem servia; com o tempo, quem recebia soldo virou 'soldado'.\n• **Origem:** o nome vem do latim solidus, a moeda de ouro romana e bizantina.\n• **Curiosidade:** o 'soldo' italiano e o 'sou' francês também nasceram do sólido.",
+  "s": "Dicionário Houaiss da Língua Portuguesa, verbetes soldado e soldo",
+  "h": "Pense no nome do pagamento de quem serve no exército.",
+  "era": 2,
+  "st": "e2s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s1_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Nas moedas de ouro do Império Bizantino, o rosto de quem costumava aparecer?",
+  "o": [
+   "Do imperador",
+   "Do mercador mais rico",
+   "De um campeão de corrida",
+   "Do padeiro da cidade"
+  ],
+  "a": 0,
+  "e": "Aparecia o rosto **do imperador**.\n• **Propaganda:** a moeda passava de mão em mão e mostrava a todos quem mandava.\n• **Garantia:** o rosto do governante dizia que o império garantia aquele ouro.\n• **No Brasil:** as notas de real trazem a efígie da República, também um símbolo do país.",
+  "s": "Encyclopaedia Britannica, verbete Byzantine coinage",
+  "h": "Quem mandava no império gostava de aparecer em tudo.",
+  "era": 2,
+  "st": "e2s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s1_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em Constantinopla, o povo lotava o Hipódromo e torcia por equipes chamadas Azuis e Verdes, quase como no futebol. O que se via lá?",
+  "o": [
+   "Corridas de bigas",
+   "Jogos de futebol",
+   "Lutas de boxe",
+   "Corridas de bicicleta"
+  ],
+  "a": 0,
+  "e": "No Hipódromo havia **corridas de bigas**, carrinhos puxados por cavalos.\n• **Torcida:** Azuis e Verdes eram como times, com torcidas que brigavam entre si.\n• **Política:** as torcidas tinham tanta força que, em 532, uma revolta começou ali.\n• **Comparação:** era o maior espetáculo da cidade, como um clássico de futebol num estádio lotado.",
+  "s": "Encyclopaedia Britannica, verbete Hippodrome of Constantinople",
+  "h": "Pense em cavalos correndo numa pista.",
+  "era": 2,
+  "st": "e2s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s1_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: Constantinopla, a capital bizantina, continua com esse mesmo nome em 2026.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Desde a conquista otomana, a cidade passou a ser chamada de **Istambul**, na Turquia.\n• **Nome oficial:** a Turquia adotou oficialmente o nome Istambul em 1930.\n• **Ponte entre continentes:** a cidade fica parte na Europa e parte na Ásia.\n• **Comércio:** por séculos foi parada obrigatória de quem levava mercadorias entre o Oriente e o Ocidente.",
+  "s": "Encyclopaedia Britannica, verbete Istanbul",
+  "h": "Lembre de uma grande cidade da Turquia.",
+  "era": 2,
+  "st": "e2s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s2_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O castelo do senhor feudal muitas vezes era cercado por um fosso cheio de água. Para que ele servia?",
+  "o": [
+   "Dificultar a chegada de inimigos",
+   "Criar peixes para vender",
+   "Lavar a roupa do senhor",
+   "Regar a plantação de trigo"
+  ],
+  "a": 0,
+  "e": "O fosso servia para **dificultar a chegada de inimigos**.\n• **Defesa:** atravessar água funda carregando armas e escadas era muito difícil.\n• **Ponte levadiça:** a entrada era uma ponte que se erguia na hora do perigo.\n• **Proteção:** era essa segurança que o senhor oferecia aos camponeses do feudo.",
+  "s": "Encyclopaedia Britannica, verbete castle",
+  "h": "Pense em quem queria entrar no castelo sem ser convidado.",
+  "era": 2,
+  "st": "e2s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s2_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: no feudo, quase tudo o que se comia era comprado de outras regiões.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O feudo produzia **quase tudo o que consumia**.\n• **Autossuficiência:** trigo, legumes, carne, lã e lenha vinham das próprias terras.\n• **Pouco comércio:** comprava-se de fora só o que faltava, como sal e ferro.\n• **Em 2026:** é o contrário: quase tudo no supermercado vem de longe.",
+  "s": "Encyclopaedia Britannica, verbete manorialism",
+  "h": "Pense em como era difícil viajar e transportar coisas na época.",
+  "era": 2,
+  "st": "e2s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s2_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No feudalismo, o que mais dava riqueza e poder a uma pessoa?",
+  "o": [
+   "Ter muitas terras",
+   "Ter muitos livros",
+   "Ter um navio veloz",
+   "Ter joias de vidro"
+  ],
+  "a": 0,
+  "e": "O que mais valia era **ter muitas terras**.\n• **Base de tudo:** a terra dava comida, renda e gente trabalhando para o senhor.\n• **Troca:** o rei e os nobres davam terras em troca de lealdade e de soldados.\n• **Comparação:** era como ter fazendas e o aluguel de todas as casas de uma cidade.",
+  "s": "Encyclopaedia Britannica, verbete feudalism",
+  "h": "A palavra feudo já dá uma pista do que era entregue ao vassalo.",
+  "era": 2,
+  "st": "e2s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s2_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quem lutava a cavalo e de armadura pelo senhor, em troca de terras e proteção?",
+  "o": [
+   "O cavaleiro",
+   "O bobo da corte",
+   "O ferreiro",
+   "O monge"
+  ],
+  "a": 0,
+  "e": "Quem fazia isso era **o cavaleiro**.\n• **Caro:** cavalo, armadura e armas custavam uma fortuna; por isso ele recebia terras.\n• **Serviço:** em troca, devia lutar pelo senhor quando fosse chamado.\n• **Ordem:** nobres guerreiros eram 'os que lutam' na divisão da sociedade medieval.",
+  "s": "Encyclopaedia Britannica, verbete knight",
+  "h": "A pista está no animal que ele montava.",
+  "era": 2,
+  "st": "e2s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s2_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O camponês medieval entregava à Igreja um décimo da colheita, o dízimo. Se ele colhesse 100 sacos de trigo, quantos iriam para a Igreja?",
+  "o": [
+   "10 sacos",
+   "50 sacos",
+   "1 saco",
+   "100 sacos"
+  ],
+  "a": 0,
+  "e": "Iriam **10 sacos**, um décimo de 100.\n• **Dízimo:** a palavra vem de 'décimo': 10% do que se produzia.\n• **Mais contas:** o camponês ainda pagava ao senhor e trabalhava de graça nas terras dele.\n• **Comparação:** é como se, de cada R$ 100 ganhos, R$ 10 fossem direto para uma taxa.",
+  "s": "Encyclopaedia Britannica, verbete tithe",
+  "h": "Um décimo é dividir por 10.",
+  "era": 2,
+  "st": "e2s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s3_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Mercadores árabes cruzavam o deserto em longas filas de camelos carregados. Como se chama esse grupo de viajantes?",
+  "o": [
+   "Caravana",
+   "Esquadra",
+   "Boiada",
+   "Procissão"
+  ],
+  "a": 0,
+  "e": "Esse grupo se chama **caravana**.\n• **Segurança:** viajar em grupo protegia contra ladrões e ajudava em caso de problema.\n• **Paradas:** no caminho havia hospedarias para os viajantes e os animais descansarem.\n• **Na nossa língua:** em 2026 ainda falamos em 'caravana' para um grupo que viaja junto.",
+  "s": "Encyclopaedia Britannica, verbete caravan",
+  "h": "É a mesma palavra usada para um grupo de ônibus indo a um jogo.",
+  "era": 2,
+  "st": "e2s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s3_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Por que o camelo era o 'caminhão' preferido para cruzar o deserto?",
+  "o": [
+   "Aguenta dias sem beber água",
+   "Corre mais que um cavalo",
+   "Come areia pelo caminho",
+   "Nada bem em rios fundos"
+  ],
+  "a": 0,
+  "e": "Porque o camelo **aguenta dias sem beber água**.\n• **Resistência:** ele atravessa longos trechos secos carregando muito peso.\n• **Pés largos:** as patas não afundam fácil na areia.\n• **Comércio:** sem ele, as rotas pelo deserto seriam quase impossíveis.",
+  "s": "Encyclopaedia Britannica, verbete camel",
+  "h": "Pense no que mais falta no deserto.",
+  "era": 2,
+  "st": "e2s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s3_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: a palavra 'açúcar' chegou ao português vinda do árabe.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** 'Açúcar' vem do árabe **as-sukkar**.\n• **Caminho:** os árabes espalharam a cana e o açúcar pelo Mediterrâneo e pela Península Ibérica.\n• **Outras palavras:** arroz, azeite e almofada também vieram do árabe.\n• **Brasil:** séculos depois, o açúcar seria a grande riqueza do Brasil colônia.",
+  "s": "Dicionário Houaiss da Língua Portuguesa, verbete açúcar",
+  "h": "Muitas palavras começadas com 'a' e 'al' têm a mesma origem.",
+  "era": 2,
+  "st": "e2s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s3_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Mercadores árabes levavam para a Europa canela, pimenta e cravo. Para que essas especiarias serviam na cozinha?",
+  "o": [
+   "Dar sabor e perfume à comida",
+   "Fazer o pão crescer",
+   "Deixar a água potável",
+   "Tingir roupas de azul"
+  ],
+  "a": 0,
+  "e": "Elas serviam para **dar sabor e perfume à comida**.\n• **Luxo:** eram caras e mostravam que a família tinha dinheiro.\n• **Também remédio:** muitas eram usadas em chás e receitas de saúde.\n• **Na nossa mesa:** canela no arroz-doce e cravo no quentão vêm dessa tradição.",
+  "s": "Encyclopaedia Britannica, verbete spice trade",
+  "h": "Pense no arroz-doce com canela.",
+  "era": 2,
+  "st": "e2s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s3_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: na Idade Média, os mercadores árabes viajavam só por terra, porque não sabiam navegar.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Os mercadores árabes **eram ótimos navegadores**.\n• **Oceano Índico:** iam de barco até a Índia e a costa da África, aproveitando os ventos das estações.\n• **Barcos:** usavam embarcações de vela triangular, leves e rápidas.\n• **Histórias:** as aventuras do marinheiro Simbad, das Mil e Uma Noites, nasceram desse mundo.",
+  "s": "Encyclopaedia Britannica, verbete Indian Ocean trade",
+  "h": "Lembre das histórias do marinheiro Simbad.",
+  "era": 2,
+  "st": "e2s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s5_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A região de Champagne, das famosas feiras medievais, ficou conhecida séculos depois por uma bebida com o mesmo nome. Qual?",
+  "o": [
+   "Vinho espumante",
+   "Cerveja preta",
+   "Licor de café",
+   "Água de coco"
+  ],
+  "a": 0,
+  "e": "É o **vinho espumante**, o champanhe.\n• **Nome protegido:** só o espumante feito nessa região da França pode se chamar champanhe.\n• **Mesma terra:** as feiras medievais e a bebida famosa nasceram no mesmo pedaço da França.\n• **No Brasil:** é a bebida do brinde de Ano-Novo e das festas.",
+  "s": "Encyclopaedia Britannica, verbetes Champagne (região) e champagne (vinho)",
+  "h": "Pense no brinde da virada do ano.",
+  "era": 2,
+  "st": "e2s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s5_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: cada feira de Champagne durava só uma tarde, como uma feira de rua de bairro.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Cada feira de Champagne **durava várias semanas**.\n• **Etapas:** havia dias para montar as barracas, dias de venda de tecidos e outros para acertar as contas.\n• **Ano todo:** as feiras se revezavam entre quatro cidades durante o ano.\n• **Comparação:** era mais parecida com uma grande exposição do que com a feira de domingo.",
+  "s": "Encyclopaedia Britannica, verbete Champagne fairs",
+  "h": "Mercadores vinham de muito longe; valeria a pena por uma tarde?",
+  "era": 2,
+  "st": "e2s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s5_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Nas feiras medievais, muita gente comprava agora e pagava só na feira seguinte. Como se chama isso?",
+  "o": [
+   "Crédito",
+   "Escambo",
+   "Doação",
+   "Imposto"
+  ],
+  "a": 0,
+  "e": "Isso se chama **crédito**.\n• **Confiança:** a palavra vem do latim credere, 'acreditar': o vendedor acredita que vai receber.\n• **Nas feiras:** as dívidas eram marcadas para a próxima feira do ciclo.\n• **No dia a dia:** é a mesma ideia do cartão de crédito e da compra 'fiado'.",
+  "s": "Encyclopaedia Britannica, verbete Champagne fairs",
+  "h": "É a mesma palavra do cartão que se paga no mês seguinte.",
+  "era": 2,
+  "st": "e2s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s5_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Numa feira medieval, como o vendedor conferia a quantidade certa de pimenta ou de prata?",
+  "o": [
+   "Pesando numa balança",
+   "Contando grão por grão",
+   "Pelo cheiro",
+   "No olhômetro"
+  ],
+  "a": 0,
+  "e": "Ele conferia **pesando numa balança**.\n• **Pesos:** cada cidade tinha seus pesos, e os mercadores precisavam combinar qual valia.\n• **Fiscais:** havia gente cuidando para que ninguém usasse balança roubada.\n• **Herança:** a onça troy, usada para pesar ouro, tem nome ligado à cidade de Troyes, das feiras.",
+  "s": "Encyclopaedia Britannica, verbete troy weight",
+  "h": "Pense no que a feirante usa para pesar o tomate.",
+  "era": 2,
+  "st": "e2s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s5_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Por que os condes de Champagne gostavam de ter grandes feiras nas suas terras?",
+  "o": [
+   "Cobravam taxas e lucravam",
+   "Ganhavam todo o estoque",
+   "Podiam fechar as estradas",
+   "Não pagavam pelos tecidos"
+  ],
+  "a": 0,
+  "e": "Porque eles **cobravam taxas e lucravam**.\n• **Pedágios:** quem entrava, vendia ou alugava barraca pagava alguma taxa.\n• **Em troca:** os condes davam proteção nas estradas e juízes para resolver brigas.\n• **Bom negócio:** feira cheia era sinônimo de cofre cheio para o dono da região.",
+  "s": "Encyclopaedia Britannica, verbete Champagne fairs",
+  "h": "Pense em quem ganha quando um evento enche uma cidade.",
+  "era": 2,
+  "st": "e2s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s6_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A letra de câmbio medieval mandava pagar um valor em outra cidade, sem carregar moedas. Qual destes faz algo parecido no Brasil de 2026?",
+  "o": [
+   "Pix",
+   "Cofrinho",
+   "Carteira de couro",
+   "Moeda de 1 real"
+  ],
+  "a": 0,
+  "e": "Quem faz algo parecido é o **Pix**.\n• **Sem carregar:** a letra de câmbio evitava levar sacos de moedas pela estrada, cheia de ladrões.\n• **Papel x celular:** na Idade Média era um documento; em 2026 é uma transferência pelo celular.\n• **Mesma ideia:** o dinheiro 'viaja' como informação, não como metal.",
+  "s": "Banco Central do Brasil, Pix; Encyclopaedia Britannica, verbete bill of exchange",
+  "h": "Pense em como você manda dinheiro para alguém de outra cidade.",
+  "era": 2,
+  "st": "e2s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s6_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: os Templários eram ao mesmo tempo cavaleiros e monges, que faziam voto de pobreza.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Os Templários eram **monges guerreiros**.\n• **Votos:** cada membro prometia pobreza, obediência e castidade.\n• **Ordem rica:** o membro não tinha nada, mas a ordem juntou terras, castelos e muito dinheiro.\n• **Banqueiros:** por isso acabaram guardando valores e emprestando a reis.",
+  "s": "Encyclopaedia Britannica, verbete Templar",
+  "h": "Eles rezavam e também lutavam.",
+  "era": 2,
+  "st": "e2s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s6_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Os Templários usavam um manto branco com um símbolo vermelho. Que símbolo era?",
+  "o": [
+   "Uma cruz",
+   "Uma estrela",
+   "Uma lua",
+   "Uma moeda"
+  ],
+  "a": 0,
+  "e": "Era **uma cruz** vermelha.\n• **Identidade:** o manto branco com a cruz vermelha fazia o templário ser reconhecido de longe.\n• **Origem:** a cruz foi concedida pelo papa por volta de 1147.\n• **Confiança:** esse símbolo também ajudava as casas da ordem a serem vistas como lugar seguro para guardar valores.",
+  "s": "Encyclopaedia Britannica, verbete Templar",
+  "h": "Eles foram criados na época das Cruzadas.",
+  "era": 2,
+  "st": "e2s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s6_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Se você emprestasse 100 moedas e pedisse 110 de volta, as 10 moedas a mais seriam o quê?",
+  "o": [
+   "Juros",
+   "Troco",
+   "Dízimo",
+   "Desconto"
+  ],
+  "a": 0,
+  "e": "As 10 moedas a mais seriam **juros**.\n• **Preço do dinheiro:** juros são o que se paga por usar o dinheiro de outra pessoa por um tempo.\n• **Idade Média:** a Igreja condenava cobrar juros e chamava isso de usura.\n• **Em 2026:** juros aparecem no cartão, no financiamento e no rendimento da poupança.",
+  "s": "Banco Central do Brasil, Cidadania Financeira: juros",
+  "h": "É o 'aluguel' do dinheiro emprestado.",
+  "era": 2,
+  "st": "e2s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s6_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: os Templários nunca emprestaram dinheiro a reis, só guardavam economias de gente pobre.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Os Templários **emprestaram muito dinheiro a reis**.\n• **Clientes de peso:** reis da França e da Inglaterra pegavam dinheiro com a ordem.\n• **Tesouro:** em Paris, a sede dos Templários chegou a guardar o tesouro da coroa francesa.\n• **Fim:** o rei Filipe IV, que devia à ordem, mandou prender os templários em 1307.",
+  "s": "Encyclopaedia Britannica, verbete Templar",
+  "h": "Lembre do rei francês que devia dinheiro à ordem.",
+  "era": 2,
+  "st": "e2s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s7_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O florim, a moeda de Florença, deu nome a moedas de outros lugares. Que país usou o florim até trocar pelo euro, em 2002?",
+  "o": [
+   "Holanda",
+   "Brasil",
+   "Japão",
+   "Canadá"
+  ],
+  "a": 0,
+  "e": "Foi a **Holanda** (Países Baixos).\n• **Nome:** a moeda holandesa era o florim, ou gulden, abreviada com a letra ƒ.\n• **Herança:** o nome lembra o florim de ouro criado em Florença em 1252.\n• **Euro:** as notas e moedas de euro começaram a circular em 2002.",
+  "s": "Encyclopaedia Britannica, verbete guilder",
+  "h": "É um país europeu famoso pelas tulipas.",
+  "era": 2,
+  "st": "e2s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s7_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Os Medici pagavam pintores e escultores para criar obras de arte. Como se chama quem banca artistas assim?",
+  "o": [
+   "Mecenas",
+   "Fiador",
+   "Avalista",
+   "Cobrador"
+  ],
+  "a": 0,
+  "e": "Quem faz isso é chamado de **mecenas**.\n• **Origem:** o nome vem de Mecenas, um romano rico que ajudava poetas.\n• **Medici:** bancaram artistas como Botticelli e ajudaram a florescer o Renascimento.\n• **Em 2026:** empresas que patrocinam cultura também são chamadas de mecenas.",
+  "s": "Encyclopaedia Britannica, verbetes Medici family e Gaius Maecenas",
+  "h": "O nome vem de um romano rico amigo de poetas.",
+  "era": 2,
+  "st": "e2s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s7_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: Florença fica na Itália e foi um dos berços do Renascimento.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Florença, na Itália, foi **um dos berços do Renascimento**.\n• **Dinheiro e arte:** a riqueza dos bancos e da lã pagou pinturas, estátuas e igrejas.\n• **Cúpula:** a enorme cúpula da catedral, terminada em 1436, virou símbolo da cidade.\n• **Visita:** é uma das cidades mais visitadas por turistas na Europa.",
+  "s": "Encyclopaedia Britannica, verbete Florence",
+  "h": "Lembre da terra dos Medici.",
+  "era": 2,
+  "st": "e2s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s7_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Florença ficou rica fazendo e vendendo um produto que ia para toda a Europa. Qual era?",
+  "o": [
+   "Tecidos de lã",
+   "Café torrado",
+   "Chocolate",
+   "Açúcar de beterraba"
+  ],
+  "a": 0,
+  "e": "O grande produto eram os **tecidos de lã**.\n• **Indústria:** milhares de pessoas trabalhavam lavando, fiando, tingindo e tecendo lã.\n• **Guilda:** a corporação da lã era uma das mais poderosas da cidade.\n• **Curiosidade:** café e chocolate ainda nem tinham chegado à Europa naquela época.",
+  "s": "Encyclopaedia Britannica, verbete Florence: economy",
+  "h": "Pense no que as ovelhas fornecem.",
+  "era": 2,
+  "st": "e2s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s7_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o florim de Florença era uma moeda de cobre, que quase não valia nada.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O florim era uma **moeda de ouro**.\n• **Puro:** tinha cerca de 3,5 gramas de ouro quase puro.\n• **Referência:** por ser estável, virou moeda de confiança em toda a Europa.\n• **Desenho:** trazia um lírio de um lado e São João Batista do outro.",
+  "s": "Encyclopaedia Britannica, verbete florin",
+  "h": "Pense no metal mais precioso.",
+  "era": 2,
+  "st": "e2s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s1_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Pimenta-do-reino, canela e cravo estão em qualquer supermercado em 2026. No século XV, como eles eram na Europa?",
+  "o": [
+   "Caros e difíceis de achar",
+   "Baratos e fáceis de achar",
+   "Proibidos para todo mundo",
+   "Plantados em todo quintal"
+  ],
+  "a": 0,
+  "e": "Eram **caros e difíceis de achar**.\n• **Viagem longa:** vinham da Ásia, passando por muitos intermediários, e cada um cobrava a sua parte.\n• **Luxo:** pimenta chegou a ser usada para pagar dívidas e dotes.\n• **Motivo:** foi por isso que Portugal buscou um caminho por mar até a Índia.",
+  "s": "Encyclopaedia Britannica, verbete spice trade",
+  "h": "Pense no que acontece com o preço quando algo vem de muito longe.",
+  "era": 3,
+  "st": "e3s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s1_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O cravo-da-índia que vai no doce de abóbora e no quentão é que parte da planta?",
+  "o": [
+   "Botão de flor seco",
+   "Semente torrada",
+   "Folha enrolada",
+   "Raiz moída"
+  ],
+  "a": 0,
+  "e": "O cravo é o **botão de flor seco** de uma árvore.\n• **Colheita:** o botão é colhido antes de abrir e posto para secar ao sol.\n• **Origem:** a árvore vinha das Ilhas Molucas, na Ásia.\n• **Nome:** o formato de preguinho deu o nome 'cravo'.",
+  "s": "Encyclopaedia Britannica, verbete clove",
+  "h": "Ele é colhido antes de virar flor.",
+  "era": 3,
+  "st": "e3s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s1_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A canela que vai no arroz-doce vem de qual parte da planta?",
+  "o": [
+   "Casca da árvore",
+   "Folha seca",
+   "Raiz moída",
+   "Fruto amassado"
+  ],
+  "a": 0,
+  "e": "A canela vem da **casca da árvore**.\n• **Rolinho:** a casca é tirada, seca e se enrola sozinha, formando o pau de canela.\n• **Origem:** a mais famosa vinha do Ceilão, ilha ao sul da Índia.\n• **Valor:** no século XVI, era uma das especiarias mais disputadas.",
+  "s": "Encyclopaedia Britannica, verbete cinnamon",
+  "h": "Pense no formato do pau de canela.",
+  "era": 3,
+  "st": "e3s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s1_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No século XVI, quanto tempo levava, mais ou menos, a viagem de navio de Lisboa até a Índia?",
+  "o": [
+   "Uns seis meses",
+   "Uns dois dias",
+   "Umas duas semanas",
+   "Uns dez anos"
+  ],
+  "a": 0,
+  "e": "A viagem levava **uns seis meses**.\n• **Rota:** os navios desciam o Atlântico, contornavam a África e cruzavam o Oceano Índico.\n• **Riscos:** tempestades, doenças e falta de comida faziam muita gente morrer no caminho.\n• **Comparação:** em 2026, um avião faz um trajeto parecido em menos de um dia.",
+  "s": "Encyclopaedia Britannica, verbete Portugal: the Carreira da Índia",
+  "h": "Contornar a África inteira a vela não era rápido.",
+  "era": 3,
+  "st": "e3s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s1_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: as caravelas portuguesas tinham motor, o que ajudava a voltar contra o vento.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** As caravelas **andavam só com velas** e com o vento.\n• **Vela triangular:** ajudava a navegar até com vento de lado.\n• **Motor:** barcos a vapor só apareceram no século XIX, uns 300 anos depois.\n• **Esperteza:** os navegadores estudavam os ventos e correntes para ir e voltar.",
+  "s": "Encyclopaedia Britannica, verbete caravel",
+  "h": "Pense em quando os motores foram inventados.",
+  "era": 3,
+  "st": "e3s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s2_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Potosí fica a mais de 4 mil metros de altitude, nos Andes. Como é o ar num lugar tão alto?",
+  "o": [
+   "Rarefeito, com menos oxigênio",
+   "Mais quente que na praia",
+   "Cheio de umidade do mar",
+   "Igual ao do litoral"
+  ],
+  "a": 0,
+  "e": "O ar é **rarefeito, com menos oxigênio**.\n• **Cansaço:** quem chega lá sente falta de ar até para subir uma ladeira.\n• **Frio:** as noites são geladas durante boa parte do ano.\n• **Trabalho duro:** os mineiros enfrentavam tudo isso dentro de túneis escuros.",
+  "s": "Encyclopaedia Britannica, verbete Potosí",
+  "h": "Pense em quem sobe uma montanha muito alta.",
+  "era": 3,
+  "st": "e3s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s2_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Com tanta prata, Potosí virou uma das maiores cidades do mundo na época. Quantos moradores chegou a ter no auge?",
+  "o": [
+   "Mais de 100 mil",
+   "Uns 500",
+   "Uns 5 mil",
+   "Uns 10 milhões"
+  ],
+  "a": 0,
+  "e": "Potosí chegou a ter **mais de 100 mil** moradores.\n• **Gigante:** por volta de 1650, eram cerca de 160 mil pessoas, mais do que muitas capitais europeias.\n• **Corrida da prata:** gente de vários lugares ia atrás de riqueza e trabalho.\n• **Depois:** quando a prata foi acabando, a cidade encolheu.",
+  "s": "Encyclopaedia Britannica, verbete Potosí",
+  "h": "Era uma das maiores cidades do mundo, mas a época era o século XVII.",
+  "era": 3,
+  "st": "e3s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s2_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Na Espanha, surgiu uma expressão para dizer que algo valia uma fortuna. Qual era?",
+  "o": [
+   "Vale um Potosí",
+   "Vale um Saara",
+   "Vale um Atlântico",
+   "Vale uma Lisboa"
+  ],
+  "a": 0,
+  "e": "A expressão era **'vale um Potosí'**.\n• **Literatura:** aparece até em Dom Quixote, de Cervantes, publicado no início do século XVII.\n• **Fama:** a mina era tão rica que o nome virou sinônimo de tesouro.\n• **Parecido:** é como dizer que algo 'vale ouro'.",
+  "s": "Miguel de Cervantes, Dom Quixote, parte II, cap. 71",
+  "h": "Pense na mina de prata mais rica da América.",
+  "era": 3,
+  "st": "e3s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s2_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o nome da Argentina, vizinha do Brasil, vem da palavra latina para prata.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** 'Argentina' vem de **argentum**, prata em latim.\n• **Rio da Prata:** os europeus acreditavam que a região levava a montanhas de prata.\n• **De fato:** a prata existia, mas estava mais longe, em Potosí.\n• **Símbolo químico:** é por isso que a prata tem o símbolo Ag na tabela periódica.",
+  "s": "Encyclopaedia Britannica, verbetes Argentina e Río de la Plata",
+  "h": "Lembre do nome do rio entre a Argentina e o Uruguai.",
+  "era": 3,
+  "st": "e3s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s2_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Que animal dos Andes era muito usado para carregar o minério e a prata pelas montanhas de Potosí?",
+  "o": [
+   "Lhama",
+   "Camelo",
+   "Elefante",
+   "Canguru"
+  ],
+  "a": 0,
+  "e": "O animal era a **lhama**.\n• **Feita para a altitude:** aguenta o ar rarefeito e as trilhas de pedra dos Andes.\n• **Carga:** milhares de lhamas, junto com mulas, levavam minério e mercadorias.\n• **Lã:** além de carregar peso, ela também dá lã.",
+  "s": "Encyclopaedia Britannica, verbete llama",
+  "h": "É um parente do camelo que vive nas montanhas da América do Sul.",
+  "era": 3,
+  "st": "e3s2",
+  "lv": 1
+ }
+]
