@@ -542,7 +542,8 @@
     "defaultMinute": 0,
     "quietStartHour": 22,
     "quietEndHour": 8,
-    "daysBeforeSilence": 3
+    "daysBeforeSilence": 3,
+    "everyDays": 3
   },
   "economy": {
     "coinsPerCorrect": 3,
