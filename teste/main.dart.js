@@ -69909,7 +69909,7 @@ $1(a){return this.a.nJ()},
 $S:2}
 A.b9e.prototype={
 $1(a){var s,r,q=null,p="Um lembrete a cada 3 dias",o=this.b,n=t.bv
-n=o?A.a([new A.bu(B.PM,B.a7,"Os avisos est\xe3o desligados no Android"),new A.bu(B.aTy,B.aJ,"Toque em Liberar e ligue"),new A.bu(B.jY,B.b5,p)],n):A.a([new A.bu(B.jY,B.b5,p),new A.bu(B.wp,B.b0,"S\xf3 se voc\xea ainda n\xe3o jogou"),new A.bu(B.dc,B.a7,"E voc\xea n\xe3o perde seus pr\xeamios di\xe1rios")],n)
+n=o?A.a([new A.bu(B.PM,B.a7,"Os avisos est\xe3o desligados no Android"),new A.bu(B.aTy,B.aJ,"Toque em Liberar e ligue"),new A.bu(B.jY,B.b5,p)],n):A.a([new A.bu(B.jY,B.b5,p),new A.bu(B.wp,B.b0,"S\xf3 se voc\xea ainda n\xe3o jogou"),new A.bu(B.dc,B.a7,"Assim voc\xea n\xe3o esquece de pegar seus presentes")],n)
 s=A.JU("assets/brand/rei_lembrete.png",B.f4,B.dp,q,q)
 r=o?"Liberar":"Quero"
 o=o?B.wn:B.jY
