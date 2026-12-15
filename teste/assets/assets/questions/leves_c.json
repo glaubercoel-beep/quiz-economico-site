@@ -1,0 +1,732 @@
+[
+ {
+  "id": "lv_e3s3_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Que doce em tijolinho, muito comum no Nordeste, nasceu nos engenhos com o caldo de cana fervido até endurecer?",
+  "o": [
+   "Rapadura",
+   "Paçoca",
+   "Brigadeiro",
+   "Quindim"
+  ],
+  "a": 0,
+  "e": "O doce é a **rapadura**.\n• **Do engenho:** o caldo de cana era fervido nos tachos até engrossar e depois endurecia em formas.\n• **Comida de viagem:** era fácil de guardar e levar, por isso alimentava tropeiros e sertanejos.\n• **Energia:** é quase só açúcar de cana, então dá energia rápida.",
+  "s": "Luís da Câmara Cascudo, História da Alimentação no Brasil",
+  "h": "É feito só de cana e vem em blocos duros e marrons.",
+  "era": 3,
+  "st": "e3s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s3_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Que bebida brasileira famosa nasceu nos engenhos, feita com o caldo ou o melaço da cana fermentado e destilado?",
+  "o": [
+   "Cachaça",
+   "Vinho",
+   "Cerveja",
+   "Licor de café"
+  ],
+  "a": 0,
+  "e": "A bebida é a **cachaça**.\n• **Sobra que virou produto:** o melaço que restava do açúcar era fermentado e destilado nos engenhos.\n• **Moeda de troca:** a cachaça também era levada à África no comércio atlântico.\n• **Nome protegido:** por lei, só a aguardente de cana feita no Brasil pode se chamar cachaça.",
+  "s": "Ministério da Agricultura, Decreto 6.871/2009 (definição de cachaça); Instituto Brasileiro da Cachaça",
+  "h": "É a bebida da caipirinha.",
+  "era": 3,
+  "st": "e3s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s3_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Nos engenhos, a cana era espremida na moenda e saía um caldo doce, que muita gente toma na feira com pastel. Que outro nome tem esse caldo?",
+  "o": [
+   "Garapa",
+   "Tubaína",
+   "Groselha",
+   "Quentão"
+  ],
+  "a": 0,
+  "e": "O nome é **garapa**.\n• **Moenda:** rolos giravam e espremiam a cana, puxados por bois, cavalos ou pela força da água.\n• **Primeiro passo:** a garapa era fervida nos tachos até virar melado e depois açúcar.\n• **Na feira:** o caldo de cana com pastel é a mesma garapa dos engenhos, só que gelada.",
+  "s": "Dicionário Houaiss da Língua Portuguesa, verbete garapa; Stuart Schwartz, Segredos Internos",
+  "h": "É o caldo de cana puro, que sai direto da cana espremida.",
+  "era": 3,
+  "st": "e3s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s3_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: os engenhos de açúcar do Brasil colonial ficavam principalmente no Sul, perto de onde nasceria Porto Alegre.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Os engenhos ficavam principalmente no **Nordeste**, sobretudo em Pernambuco e na Bahia.\n• **Litoral:** a cana crescia bem na Zona da Mata, perto dos portos que levavam o açúcar à Europa.\n• **Clima quente e úmido:** era o que a cana precisava.\n• **Sul:** Porto Alegre só seria fundada no século XVIII, muito depois do auge do açúcar.",
+  "s": "Stuart Schwartz, Segredos Internos: engenhos e escravos na sociedade colonial",
+  "h": "Pense no clima quente que a cana adora e nos portos mais perto da Europa.",
+  "era": 3,
+  "st": "e3s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s3_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: para ferver o caldo de cana, os engenhos queimavam muita lenha e derrubaram boa parte da Mata Atlântica do litoral.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** As fornalhas dos engenhos ficavam acesas dia e noite durante a safra.\n• **Lenha sem fim:** cada engenho precisava de enormes quantidades de madeira.\n• **Mata derrubada:** a floresta do litoral nordestino foi sendo cortada para plantar cana e alimentar o fogo.\n• **Marca duradoura:** é um dos primeiros grandes desmatamentos da história do Brasil.",
+  "s": "Warren Dean, A Ferro e Fogo: a história e a devastação da Mata Atlântica brasileira",
+  "h": "Pense no que alimentava o fogo dos tachos.",
+  "era": 3,
+  "st": "e3s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s4_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A Holanda é famosa pelos moinhos de vento. Além de moer grãos, para que muitos deles serviam no século XVII?",
+  "o": [
+   "Tirar a água dos campos",
+   "Gerar energia elétrica",
+   "Aquecer as casas",
+   "Fazer gelo no verão"
+  ],
+  "a": 0,
+  "e": "Os moinhos serviam para **tirar a água dos campos**.\n• **Terra abaixo do mar:** boa parte da Holanda fica abaixo do nível do mar e vivia alagada.\n• **Bomba movida a vento:** os moinhos jogavam a água para os canais e secavam novas terras.\n• **Mais negócios:** outros moinhos serravam madeira para os navios do comércio com a Ásia.",
+  "s": "Encyclopaedia Britannica, verbetes windmill e polder",
+  "h": "Lembre que boa parte do país fica abaixo do nível do mar.",
+  "era": 3,
+  "st": "e3s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s4_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Que tempero, um botãozinho seco que vai no quentão e no doce de abóbora, era um dos produtos mais lucrativos trazidos da Ásia pela companhia holandesa?",
+  "o": [
+   "Cravo-da-índia",
+   "Orégano",
+   "Alecrim",
+   "Manjericão"
+  ],
+  "a": 0,
+  "e": "O tempero é o **cravo-da-índia**.\n• **Ilhas das especiarias:** o cravo vinha de pequenas ilhas da Indonésia.\n• **Controle total:** a companhia holandesa lutou para ser a única a vender cravo e noz-moscada na Europa.\n• **Lucro alto:** comprado barato na Ásia, era vendido muito caro em Amsterdã.",
+  "s": "Encyclopaedia Britannica, verbetes Dutch East India Company e clove",
+  "h": "Tem cheiro forte e lembra um preguinho.",
+  "era": 3,
+  "st": "e3s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s4_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1609, um navegador a serviço da companhia holandesa explorou um rio onde depois nasceria a vila de Nova Amsterdã. Que cidade é essa?",
+  "o": [
+   "Nova York",
+   "Rio de Janeiro",
+   "Lisboa",
+   "Buenos Aires"
+  ],
+  "a": 0,
+  "e": "A cidade é **Nova York**.\n• **Viagem de 1609:** o navegador subiu o rio procurando um atalho para a Ásia, que não existia.\n• **Vila holandesa:** anos depois, os holandeses fundaram ali Nova Amsterdã, na ilha de Manhattan.\n• **Troca de nome:** em 1664 os ingleses tomaram a vila e a rebatizaram de Nova York.",
+  "s": "Encyclopaedia Britannica, verbetes Henry Hudson e New Amsterdam",
+  "h": "É a maior cidade dos Estados Unidos, a da Estátua da Liberdade.",
+  "era": 3,
+  "st": "e3s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s4_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: antes de ganhar prédio próprio em 1611, as ações em Amsterdã eram negociadas ao ar livre, numa ponte e nas ruas perto do porto.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Os primeiros negócios com ações aconteciam a céu aberto.\n• **Ponto de encontro:** comerciantes se reuniam numa ponte sobre um canal e na rua ao lado.\n• **Com chuva e tudo:** só a partir de 1611 a bolsa ganhou um prédio com pátio coberto por arcadas.\n• **Horário marcado:** mesmo assim, havia hora certa para os negócios todo dia.",
+  "s": "Lodewijk Petram, The World's First Stock Exchange (Columbia University Press, 2014)",
+  "h": "Pense em como seria uma feira de rua, só que de papéis.",
+  "era": 3,
+  "st": "e3s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s4_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: os navios da companhia holandesa iam da Europa até a Ásia em poucos dias de viagem.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** A viagem levava **muitos meses**, perto de oito para chegar à Ásia.\n• **Volta à África:** os navios contornavam o sul da África, sem canal de atalho.\n• **Riscos:** tempestades, doenças e piratas faziam muitos navios não voltarem.\n• **Por isso ações:** dividir o negócio entre muitos sócios espalhava o risco dessas viagens longas.",
+  "s": "Encyclopaedia Britannica, verbete Dutch East India Company; J. R. Bruijn e F. S. Gaastra, Dutch Asiatic Shipping",
+  "h": "Lembre que era tudo à vela, contornando a África.",
+  "era": 3,
+  "st": "e3s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s5_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A tulipa nasce de um 'bulbo' enterrado. Com que alimento da cozinha um bulbo de tulipa se parece?",
+  "o": [
+   "Cebola",
+   "Banana",
+   "Abacaxi",
+   "Tomate"
+  ],
+  "a": 0,
+  "e": "Ele parece uma **cebola**.\n• **Mesma família de forma:** a cebola também é um bulbo, com camadas que guardam comida para a planta.\n• **Fica na terra:** o bulbo passa o inverno enterrado e brota na primavera.\n• **Causo famoso:** conta-se, talvez com exagero, que um marinheiro comeu um bulbo caríssimo achando que era cebola.",
+  "s": "Encyclopaedia Britannica, verbetes tulip e bulb",
+  "h": "É um tempero que faz chorar quem corta.",
+  "era": 3,
+  "st": "e3s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s5_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No auge da febre, em 1637, alguns bulbos de tulipa muito raros chegaram a custar o mesmo que o quê?",
+  "o": [
+   "Uma casa na cidade",
+   "Um pão",
+   "Um par de meias",
+   "Uma xícara de café"
+  ],
+  "a": 0,
+  "e": "Custavam o mesmo que **uma casa na cidade**.\n• **Preço maluco:** os bulbos mais raros passaram de alguns milhares de florins, o valor de uma boa casa em Amsterdã.\n• **Só uma flor:** e tudo isso por algo que nem tinha brotado ainda.\n• **Lição:** quando o preço sobe só pela esperança de revender, a queda costuma ser feia.",
+  "s": "Anne Goldgar, Tulipmania (University of Chicago Press, 2007); Encyclopaedia Britannica, verbete tulip mania",
+  "h": "Pense em algo bem caro, que muita gente paga a vida toda.",
+  "era": 3,
+  "st": "e3s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s5_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Que país europeu ficou famoso pelos campos coloridos de tulipas e é o maior exportador dessa flor no mundo?",
+  "o": [
+   "Holanda",
+   "Portugal",
+   "Grécia",
+   "Irlanda"
+  ],
+  "a": 0,
+  "e": "O país é a **Holanda** (Países Baixos).\n• **Paixão antiga:** a febre de 1637 passou, mas o amor pelas tulipas ficou.\n• **Campos floridos:** na primavera, faixas de tulipas coloridas atraem turistas do mundo todo.\n• **Negócio grande:** o país vende bulbos e flores para dezenas de países.",
+  "s": "Encyclopaedia Britannica, verbete tulip; Royal FloraHolland",
+  "h": "É o mesmo país dos moinhos de vento e dos tamancos de madeira.",
+  "era": 3,
+  "st": "e3s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s5_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o Brasil tem uma cidade famosa pelas flores, fundada por imigrantes holandeses no interior de São Paulo, chamada Holambra.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Holambra foi criada por imigrantes holandeses depois da Segunda Guerra Mundial.\n• **Nome criativo:** junta Holanda, América e Brasil.\n• **Cidade das Flores:** é um dos maiores polos de flores e plantas do país.\n• **Festa:** a Expoflora, todo ano, enche a cidade de cores e visitantes.",
+  "s": "Prefeitura da Estância Turística de Holambra, história do município",
+  "h": "O nome da cidade junta pedaços de nomes de países.",
+  "era": 3,
+  "st": "e3s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s5_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: as tulipas dão flor o ano inteiro, inclusive no inverno gelado da Holanda.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** As tulipas florescem na **primavera**, por poucas semanas.\n• **Inverno embaixo da terra:** nessa época o bulbo fica enterrado, descansando.\n• **Negócio no papel:** por isso, na febre de 1636 e 1637, os bulbos eram vendidos por contrato, sem entrega na hora.\n• **Frio ajuda:** o frio do inverno é justamente o que prepara a tulipa para florir.",
+  "s": "Encyclopaedia Britannica, verbetes tulip e tulip mania",
+  "h": "Pense em quando os campos coloridos aparecem nas fotos de turismo.",
+  "era": 3,
+  "st": "e3s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s6_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O Banco da Inglaterra, fundado em 1694, ganhou um apelido carinhoso que lembra uma mulher de idade. Qual é?",
+  "o": [
+   "A Velha Senhora",
+   "A Rainha Má",
+   "A Vovó Rica",
+   "A Dama de Ferro"
+  ],
+  "a": 0,
+  "e": "O apelido é **A Velha Senhora**, da rua onde fica o banco, em Londres.\n• **Desenho famoso:** o apelido se espalhou depois de uma charge de 1797 que mostrava o banco como uma senhora.\n• **Guarda o dinheiro:** na charge, ela protege seu ouro de um político.\n• **Cuidado:** a 'Dama de Ferro' é o apelido de uma primeira-ministra, não do banco.",
+  "s": "Bank of England, 'Why is the Bank of England called the Old Lady of Threadneedle Street?'",
+  "h": "É uma senhora antiga, que mora na rua do banco.",
+  "era": 3,
+  "st": "e3s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s6_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Que moeda britânica o Banco da Inglaterra, criado em 1694, emite em notas de papel?",
+  "o": [
+   "Libra",
+   "Euro",
+   "Dólar",
+   "Peso"
+  ],
+  "a": 0,
+  "e": "A moeda é a **libra** esterlina.\n• **Bem antiga:** a libra já existia muitos séculos antes do banco.\n• **Notas:** o Banco da Inglaterra emite as notas de libra usadas na Inglaterra.\n• **Curiosidade:** 'libra' também é o nome de uma medida de peso, porque no começo era uma libra de prata.",
+  "s": "Bank of England, 'A brief history of banknotes'",
+  "h": "Também é nome de uma unidade de peso inglesa.",
+  "era": 3,
+  "st": "e3s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s6_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Uma princesa portuguesa que se casou com o rei da Inglaterra em 1662 ajudou a pôr na moda uma bebida que virou símbolo dos ingleses. Qual?",
+  "o": [
+   "Chá",
+   "Café",
+   "Chocolate quente",
+   "Cerveja"
+  ],
+  "a": 0,
+  "e": "A bebida é o **chá**.\n• **Princesa portuguesa:** Catarina de Bragança já bebia chá em Portugal e levou o costume para a corte inglesa.\n• **Moda da corte:** as damas copiaram a rainha, e o chá se espalhou.\n• **Comércio:** a vontade de comprar chá da Ásia virou um grande negócio para as companhias inglesas.",
+  "s": "Encyclopaedia Britannica, verbete Catherine of Braganza",
+  "h": "É a bebida do famoso lanche das cinco da tarde.",
+  "era": 3,
+  "st": "e3s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s6_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o Banco da Inglaterra, criado em 1694, ainda funciona em 2026 e cuida do dinheiro do Reino Unido.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O banco tem mais de 330 anos e segue em atividade.\n• **Banco central:** começou como banco privado e, com o tempo, virou o banco central do país.\n• **Juros:** é ele que decide a taxa básica de juros britânica, como o Banco Central faz no Brasil.\n• **Notas:** também emite as notas de libra.",
+  "s": "Bank of England, 'Our history'",
+  "h": "Pense nos bancos centrais de cada país em 2026.",
+  "era": 3,
+  "st": "e3s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s6_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: as primeiras notas do Banco da Inglaterra, no fim do século XVII, eram feitas de plástico.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** As primeiras notas eram de **papel** e escritas à mão.\n• **Recibo:** a nota era como um recibo de que o banco devia aquele valor a quem a tinha.\n• **Valor anotado:** o funcionário escrevia a quantia na hora.\n• **Plástico bem depois:** as notas de plástico só chegaram ao Reino Unido em 2016.",
+  "s": "Bank of England, 'A brief history of banknotes'",
+  "h": "Pense no material que existia no século XVII.",
+  "era": 3,
+  "st": "e3s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s7_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Com a riqueza do ouro, Minas Gerais se encheu de igrejas. Que artista mineiro ficou famoso esculpindo santos e profetas para elas?",
+  "o": [
+   "Aleijadinho",
+   "Tiradentes",
+   "Santos Dumont",
+   "Machado de Assis"
+  ],
+  "a": 0,
+  "e": "O artista é o **Aleijadinho**.\n• **Nome verdadeiro:** Antônio Francisco Lisboa, filho de um mestre de obras português e de uma mulher escravizada.\n• **Obra-prima:** os 12 profetas de pedra-sabão de Congonhas.\n• **Apelido:** veio de uma doença que deformou suas mãos e pés, mas ele continuou trabalhando.",
+  "s": "Encyclopaedia Britannica, verbete Aleijadinho; IPHAN, Santuário do Bom Jesus de Matosinhos",
+  "h": "O apelido fala de uma doença que atacou o corpo do artista.",
+  "era": 3,
+  "st": "e3s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s7_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Ouro Preto ganhou esse nome por causa do ouro achado por lá. Por que 'preto'?",
+  "o": [
+   "O ouro saía coberto por uma capa escura",
+   "As casas eram pintadas de preto",
+   "O ouro era vendido só à noite",
+   "A cidade vivia coberta de fumaça"
+  ],
+  "a": 0,
+  "e": "Porque **o ouro saía coberto por uma capa escura**.\n• **Ferro misturado:** uma camada de óxido de ferro e outros metais escurecia as pepitas.\n• **Por dentro, dourado:** bastava raspar para ver o brilho do ouro.\n• **Nome que ficou:** a antiga Vila Rica virou Ouro Preto e é Patrimônio Mundial da Unesco.",
+  "s": "IPHAN, Ouro Preto (MG); Unesco, Historic Town of Ouro Preto",
+  "h": "Pense na aparência das pepitas antes de serem limpas.",
+  "era": 3,
+  "st": "e3s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s7_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Conta a tradição que, para fugir do imposto, havia quem escondesse ouro dentro de imagens de madeira ocas. Que expressão popular teria nascido daí?",
+  "o": [
+   "Santo do pau oco",
+   "Mão de vaca",
+   "Pão-duro",
+   "Fazer vaquinha"
+  ],
+  "a": 0,
+  "e": "A expressão é **santo do pau oco**.\n• **Contrabando:** o ouro em pó viajava escondido dentro das imagens, sem pagar o quinto à Coroa.\n• **Uso popular:** chamamos assim quem parece bonzinho, mas não é.\n• **Versão popular:** a origem é contada pela tradição; os historiadores não têm certeza de que foi só isso.",
+  "s": "Dicionário Houaiss da Língua Portuguesa, verbete santo; Museu do Oratório (Ouro Preto)",
+  "h": "Fala de alguém que parece bonzinho por fora, mas esconde coisa.",
+  "era": 3,
+  "st": "e3s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s7_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o ouro de Minas Gerais ficou quase todo no Brasil e pouco foi mandado para Portugal.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Muito ouro **foi para Portugal**, e boa parte seguiu para a Inglaterra.\n• **Imposto:** a Coroa ficava com a quinta parte de todo o ouro.\n• **Compras de fora:** Portugal pagava com ouro os tecidos e outros produtos ingleses.\n• **Herança:** em Minas ficaram as cidades históricas e as igrejas douradas.",
+  "s": "Boris Fausto, História do Brasil (Edusp); Charles Boxer, A Idade de Ouro do Brasil",
+  "h": "Lembre do imposto chamado 'quinto' e das dívidas de Portugal.",
+  "era": 3,
+  "st": "e3s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e3s7_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: nos primeiros anos da corrida do ouro em Minas, a comida ficou tão cara e escassa que houve fome.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Houve grandes fomes por volta de 1697 e de 1700.\n• **Todo mundo garimpando:** quase ninguém plantava, e a comida vinha de muito longe.\n• **Preços absurdos:** relatos da época contam que um boi ou um saco de milho custavam fortunas em ouro.\n• **Gente morreu de fome:** há relatos de mineiros que morreram com ouro nas mãos.",
+  "s": "André João Antonil, Cultura e Opulência do Brasil (1711); Charles Boxer, A Idade de Ouro do Brasil",
+  "h": "Pense em muita gente cavando ouro e pouca gente plantando.",
+  "era": 3,
+  "st": "e3s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s1_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No Brasil, que apelido carinhoso o povo deu ao trem puxado por locomotiva a vapor, que solta fumaça pela chaminé?",
+  "o": [
+   "Maria-fumaça",
+   "Trem-bala",
+   "Bondinho",
+   "Metrô"
+  ],
+  "a": 0,
+  "e": "O apelido é **maria-fumaça**.\n• **Fumaça e apito:** a locomotiva queimava lenha ou carvão para ferver a água e fazer vapor.\n• **Turismo:** alguns trechos ainda levam turistas em passeios de maria-fumaça.\n• **Herança:** essa tecnologia veio da Revolução Industrial inglesa.",
+  "s": "Dicionário Houaiss da Língua Portuguesa, verbete maria-fumaça",
+  "h": "O apelido fala da nuvem que sai da chaminé.",
+  "era": 4,
+  "st": "e4s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s1_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Que objeto da cozinha mostra bem a força do vapor, quando a válvula começa a chiar e girar?",
+  "o": [
+   "Panela de pressão",
+   "Geladeira",
+   "Liquidificador",
+   "Torradeira"
+  ],
+  "a": 0,
+  "e": "O objeto é a **panela de pressão**.\n• **Vapor preso:** a água ferve, o vapor fica preso e empurra a tampa e a válvula.\n• **Mesma ideia:** a máquina a vapor usava essa força para empurrar um pistão e girar rodas.\n• **Lenda famosa:** conta-se que o inventor escocês se inspirou vendo a tampa de uma chaleira pular.",
+  "s": "Encyclopaedia Britannica, verbetes steam engine e pressure cooker",
+  "h": "Pense na panela que faz feijão rapidinho e chia no fogão.",
+  "era": 4,
+  "st": "e4s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s1_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Com as fábricas movidas a vapor na Inglaterra, muita gente saiu do campo para trabalhar nelas. Para onde essas pessoas foram morar?",
+  "o": [
+   "Para as cidades",
+   "Para as montanhas",
+   "Para as ilhas",
+   "Para os navios"
+  ],
+  "a": 0,
+  "e": "Elas foram morar **nas cidades**.\n• **Fábricas juntas:** as fábricas ficavam perto do carvão, dos rios e dos portos, e as cidades cresceram ao redor.\n• **Crescimento rápido:** cidades como Manchester viraram grandes centros em poucas décadas.\n• **Problemas:** as casas eram apertadas, e faltava esgoto e água limpa.",
+  "s": "Encyclopaedia Britannica, verbete Industrial Revolution",
+  "h": "Pense onde ficavam as fábricas e as ruas cheias de gente.",
+  "era": 4,
+  "st": "e4s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s1_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No século XIX, o que queria dizer a expressão 'pegar o vapor'?",
+  "o": [
+   "Viajar de navio",
+   "Tomar banho quente",
+   "Andar a cavalo",
+   "Fazer uma sauna"
+  ],
+  "a": 0,
+  "e": "Queria dizer **viajar de navio**.\n• **Navio a vapor:** chamado só de 'vapor', ele andava sem depender do vento.\n• **Mais rápido e no horário:** as viagens ficaram mais previsíveis do que nos barcos a vela.\n• **No Brasil:** vapores ligavam os portos do litoral e subiam rios como o Amazonas.",
+  "s": "Dicionário Houaiss da Língua Portuguesa, verbete vapor",
+  "h": "O 'vapor' aqui é um meio de transporte que anda na água.",
+  "era": 4,
+  "st": "e4s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s1_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: nas fábricas da Revolução Industrial, crianças eram proibidas de trabalhar.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Muitas **crianças trabalhavam** nas fábricas e nas minas.\n• **Jornadas longas:** algumas tinham menos de 10 anos e trabalhavam mais de 12 horas por dia.\n• **Primeiras leis:** em 1833, uma lei inglesa proibiu o trabalho de menores de 9 anos nas fábricas de tecido.\n• **No Brasil de 2026:** o trabalho é proibido para menores de 16 anos, salvo como aprendiz a partir dos 14.",
+  "s": "Encyclopaedia Britannica, verbete Factory Acts; Constituição Federal, art. 7º, XXXIII",
+  "h": "Pense nas fotos antigas de fábricas cheias de gente bem pequena.",
+  "era": 4,
+  "st": "e4s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s2_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O rosto de Adam Smith, autor de 'A Riqueza das Nações', já apareceu numa nota de dinheiro de qual país?",
+  "o": [
+   "Reino Unido",
+   "Brasil",
+   "Japão",
+   "Argentina"
+  ],
+  "a": 0,
+  "e": "O país é o **Reino Unido**.\n• **Nota de 20 libras:** de 2007 a 2022, a nota do Banco da Inglaterra trazia Adam Smith.\n• **Fábrica de alfinetes:** a nota mostrava também o desenho da divisão do trabalho.\n• **Escocês:** antes disso, ele já tinha aparecido em nota de banco da Escócia.",
+  "s": "Bank of England, 'Withdrawn banknotes: Series E £20'",
+  "h": "É o país natal dele, cuja moeda é a libra.",
+  "era": 4,
+  "st": "e4s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s2_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Antes de virar o pai da economia, Adam Smith dava aulas na universidade de Glasgow. Professor de quê?",
+  "o": [
+   "Filosofia moral",
+   "Educação física",
+   "Música",
+   "Medicina"
+  ],
+  "a": 0,
+  "e": "Ele era professor de **filosofia moral**.\n• **Ética:** estudava como as pessoas agem e convivem, o que chamamos de ética.\n• **Primeiro livro:** em 1759 lançou um livro sobre os sentimentos morais.\n• **Economia junto:** nas aulas, já falava de comércio, preços e governo.",
+  "s": "Encyclopaedia Britannica, verbete Adam Smith",
+  "h": "É uma matéria de pensar sobre o certo e o errado.",
+  "era": 4,
+  "st": "e4s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s2_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Segundo Adam Smith, o que costuma acontecer com o preço do pão quando várias padarias disputam os mesmos clientes?",
+  "o": [
+   "Tende a baixar",
+   "Sobe sem parar",
+   "Fica proibido",
+   "Vira de graça"
+  ],
+  "a": 0,
+  "e": "O preço **tende a baixar**.\n• **Concorrência:** para não perder clientes, cada padaria tenta cobrar menos ou fazer pão melhor.\n• **Quem ganha:** o consumidor, que tem mais opções.\n• **Lição de Smith:** a disputa entre vendedores ajuda a segurar os preços sem ordem do governo.",
+  "s": "Adam Smith, A Riqueza das Nações (1776), livro I, cap. 7; Encyclopaedia Britannica, verbete Adam Smith",
+  "h": "Pense no que você faz se a padaria do lado vende mais barato.",
+  "era": 4,
+  "st": "e4s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s2_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: Adam Smith defendia que o governo marcasse o preço de cada pão e de cada sapato vendido no país.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Smith defendia que os **preços nascessem da concorrência**, e não da ordem do governo.\n• **Mão invisível:** cada um busca o próprio interesse e, sem querer, acaba ajudando os outros.\n• **Governo tem papel:** cuidar da defesa, da justiça e de obras públicas, por exemplo.\n• **Contra privilégios:** ele criticava monopólios dados pelo rei a poucos comerciantes.",
+  "s": "Encyclopaedia Britannica, verbete Adam Smith",
+  "h": "Lembre da 'mão invisível' do mercado.",
+  "era": 4,
+  "st": "e4s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s2_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: 'A Riqueza das Nações' foi publicado em 1776, o mesmo ano da independência dos Estados Unidos.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** As duas coisas aconteceram em **1776**.\n• **Março:** o livro de Adam Smith saiu em Londres.\n• **Julho:** as colônias americanas declararam independência da Inglaterra.\n• **Ligação:** Smith até escreveu no livro sobre as colônias americanas e o comércio com elas.",
+  "s": "Encyclopaedia Britannica, verbetes The Wealth of Nations e Declaration of Independence",
+  "h": "Os americanos comemoram a independência no dia 4 de julho daquele ano.",
+  "era": 4,
+  "st": "e4s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s3_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O café nasce num arbusto. De que cor fica o fruto maduro, chamado de 'cereja', na hora da colheita?",
+  "o": [
+   "Vermelho",
+   "Azul",
+   "Cinza",
+   "Rosa-choque"
+  ],
+  "a": 0,
+  "e": "O fruto maduro fica **vermelho**.\n• **Cereja do café:** por fora parece uma cerejinha; dentro vêm duas sementes, os grãos.\n• **Verde antes:** o fruto começa verde e vai mudando de cor até amadurecer.\n• **Preto só depois:** o grão escuro que conhecemos é resultado da torra.",
+  "s": "Embrapa Café, 'O café'; Encyclopaedia Britannica, verbete coffee",
+  "h": "Pense na fruta que dá nome ao fruto do café.",
+  "era": 4,
+  "st": "e4s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s3_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Nas fazendas de café do Império, os grãos eram espalhados num grande pátio para secar ao sol. Como se chama esse pátio?",
+  "o": [
+   "Terreiro",
+   "Varanda",
+   "Quintal",
+   "Garagem"
+  ],
+  "a": 0,
+  "e": "O pátio se chama **terreiro**.\n• **Sol forte:** os grãos ficavam ali por dias e eram revirados com rodos.\n• **De terra ou pedra:** no começo eram de terra batida; depois, muitos passaram a ser de tijolo ou pedra.\n• **Cenário:** os terreiros ficavam em frente à casa-sede, nas fazendas do Vale do Paraíba.",
+  "s": "Stanley Stein, Vassouras: um município brasileiro do café (1850-1900)",
+  "h": "Tem a ver com a palavra 'terra'.",
+  "era": 4,
+  "st": "e4s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s3_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No fim do Império, muitos imigrantes chegaram para trabalhar no café de São Paulo. De que país veio a maior parte deles?",
+  "o": [
+   "Itália",
+   "Japão",
+   "Rússia",
+   "Austrália"
+  ],
+  "a": 0,
+  "e": "A maior parte veio da **Itália**.\n• **Viagem paga:** o governo paulista pagava a passagem de famílias inteiras para trabalhar nas fazendas.\n• **Herança:** sotaque, cantinas, pizza e macarrão de domingo vêm muito dessa leva.\n• **Japoneses depois:** os primeiros japoneses só chegaram em 1908, já na República.",
+  "s": "Museu da Imigração do Estado de São Paulo; IBGE, Brasil: 500 anos de povoamento",
+  "h": "Pense na origem da pizza e da macarronada de domingo.",
+  "era": 4,
+  "st": "e4s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s3_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o café não é uma planta nativa do Brasil; ele veio originalmente da África.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O café nasceu nas terras altas da **Etiópia**, na África.\n• **Volta ao mundo:** passou pela Arábia, foi levado para a Europa e para colônias na América.\n• **Chegada ao Brasil:** as primeiras mudas vieram da Guiana Francesa, em 1727.\n• **Virada:** no século XIX o Brasil virou o maior produtor do mundo.",
+  "s": "Encyclopaedia Britannica, verbete coffee; Embrapa Café",
+  "h": "Pense em um continente do outro lado do oceano Atlântico.",
+  "era": 4,
+  "st": "e4s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s3_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: no Brasil Império, a capital do país e o grande porto do café era Salvador.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** A capital e o grande porto do café eram o **Rio de Janeiro**.\n• **Capital desde 1763:** a sede do governo já tinha saído de Salvador no tempo do ouro.\n• **Porto do café:** a safra do Vale do Paraíba descia a serra até o Rio e seguia para o exterior.\n• **Depois, Santos:** com o café paulista, o porto de Santos ganhou força.",
+  "s": "Boris Fausto, História do Brasil (Edusp)",
+  "h": "Lembre onde morava o imperador D. Pedro II.",
+  "era": 4,
+  "st": "e4s3",
+  "lv": 1
+ }
+]
