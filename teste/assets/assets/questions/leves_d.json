@@ -1,0 +1,732 @@
+[
+ {
+  "id": "lv_e4s4_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No Brasil, quem se casa costuma trocar alianças. De que metal é feita a aliança mais tradicional, o mesmo que dava valor às moedas no padrão-ouro?",
+  "o": [
+   "Ouro",
+   "Cobre",
+   "Alumínio",
+   "Ferro"
+  ],
+  "a": 0,
+  "e": "O metal é o **ouro**.\n• **Valor que não some:** o ouro é bonito, raro e dura para sempre, por isso virou símbolo de compromisso.\n• **Base do dinheiro:** no padrão-ouro, cada moeda valia um peso fixo desse metal.\n• **Reserva:** países guardavam barras de ouro para garantir suas cédulas.",
+  "s": "Banco Central do Brasil, Museu de Valores; Barry Eichengreen, A Globalização do Capital",
+  "h": "É o metal da medalha de primeiro lugar.",
+  "era": 4,
+  "st": "e4s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s4_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Por que o ouro foi escolhido para dar valor ao dinheiro de tantos países no século XIX?",
+  "o": [
+   "É raro e não enferruja",
+   "Era fácil de achar em qualquer quintal",
+   "Era mais leve que o papel",
+   "Ninguém gostava dele"
+  ],
+  "a": 0,
+  "e": "Porque o ouro **é raro e não enferruja**.\n• **Raro:** não dá para fabricar ouro, então ninguém conseguia criar dinheiro do nada.\n• **Durável:** uma moeda de ouro guardada por séculos continua brilhando.\n• **Fácil de dividir:** dá para derreter e fazer moedas e barras de vários tamanhos.",
+  "s": "Banco Central do Brasil, Museu de Valores; Barry Eichengreen, A Globalização do Capital",
+  "h": "Pense em duas qualidades: é difícil de achar e dura muito.",
+  "era": 4,
+  "st": "e4s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s4_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quem vende uma joia velha numa loja que compra ouro recebe pelo peso do metal. Em que unidade esse ouro costuma ser pesado no Brasil?",
+  "o": [
+   "Gramas",
+   "Litros",
+   "Metros",
+   "Quilowatts"
+  ],
+  "a": 0,
+  "e": "O ouro é pesado em **gramas**.\n• **Preço por grama:** a cotação do ouro no Brasil é dada em reais por grama.\n• **No padrão-ouro:** cada moeda também correspondia a um peso certinho de ouro.\n• **Barra grande:** as barras dos bancos centrais pesam cerca de 12,4 quilos cada.",
+  "s": "B3, cotação do ouro (contrato em gramas); World Gold Council, barras Good Delivery",
+  "h": "É a mesma unidade do pacote de café de 500.",
+  "era": 4,
+  "st": "e4s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s4_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: no padrão-ouro, os bancos centrais guardavam barras de ouro nos cofres para garantir o dinheiro de papel.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** As **barras de ouro nos cofres** davam confiança às cédulas.\n• **Promessa:** quem tivesse uma nota podia, em tese, trocá-la por ouro.\n• **Limite:** sem ouro guardado, o banco não podia imprimir dinheiro à vontade.\n• **Cofre famoso:** o Banco da Inglaterra, em Londres, era o grande guardião do ouro.",
+  "s": "Banco da Inglaterra, Bank of England Museum; Barry Eichengreen, A Globalização do Capital",
+  "h": "Pense no que dava confiança a um simples pedaço de papel.",
+  "era": 4,
+  "st": "e4s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s4_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: em 2026, dá para ir ao banco e trocar uma nota de real por um pedacinho de ouro, como no padrão-ouro.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O real **não é trocado por ouro**.\n• **Fim do padrão-ouro:** o sistema clássico acabou em 1914 e as últimas ligações com o ouro caíram em 1971.\n• **Confiança:** o real vale porque o Banco Central cuida da inflação e todos o aceitam.\n• **Ouro à venda:** dá para comprar ouro, mas pelo preço do mercado, não por troca garantida.",
+  "s": "Banco Central do Brasil, Museu de Valores; FMI, história do sistema monetário internacional",
+  "h": "O padrão-ouro acabou há muito tempo.",
+  "era": 4,
+  "st": "e4s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s5_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O trem a vapor do tempo do Barão de Mauá andava graças a uma fornalha. O que se queimava nela para ferver a água e fazer o vapor?",
+  "o": [
+   "Lenha ou carvão",
+   "Gasolina",
+   "Gás de cozinha",
+   "Óleo de cozinha"
+  ],
+  "a": 0,
+  "e": "Queimava-se **lenha ou carvão**.\n• **Água fervendo:** o fogo fervia a água da caldeira e o vapor empurrava as peças da locomotiva.\n• **Foguista:** um trabalhador jogava combustível na fornalha o tempo todo.\n• **Fumaceira:** por isso o trem soltava tanta fumaça pela chaminé.",
+  "s": "Museu Ferroviário (Associação Brasileira de Preservação Ferroviária); Dicionário Houaiss, verbete locomotiva",
+  "h": "É o mesmo que se usa num fogão à lenha ou numa churrasqueira.",
+  "era": 4,
+  "st": "e4s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s5_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Antes das ferrovias, como as sacas de café desciam das fazendas do interior até o porto?",
+  "o": [
+   "No lombo de mulas, em tropas",
+   "De caminhão",
+   "De avião",
+   "Por canos subterrâneos"
+  ],
+  "a": 0,
+  "e": "Desciam **no lombo de mulas, em tropas**.\n• **Tropeiros:** guiavam fileiras de mulas carregadas por trilhas de serra.\n• **Lento e caro:** a viagem levava dias e muita carga se perdia.\n• **Trem chegou:** as ferrovias deixaram o frete bem mais rápido e barato.",
+  "s": "Boris Fausto, História do Brasil (Edusp); Caio Prado Júnior, História Econômica do Brasil",
+  "h": "Pense no animal que os tropeiros conduziam pelas trilhas.",
+  "era": 4,
+  "st": "e4s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s5_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A primeira ferrovia do Brasil, de 1854, seguia na direção de Petrópolis. Por que a família imperial gostava de subir a serra no verão?",
+  "o": [
+   "Para fugir do calor do Rio",
+   "Para ver a neve na serra",
+   "Para tomar banho de mar",
+   "Para plantar cana-de-açúcar"
+  ],
+  "a": 0,
+  "e": "Era **para fugir do calor do Rio**.\n• **Serra fresquinha:** Petrópolis fica no alto e tem clima ameno.\n• **Casa de verão:** D. Pedro II passava ali os meses quentes, no palácio que virou o Museu Imperial.\n• **Doenças:** subir a serra também era fugir das epidemias de febre amarela da capital.",
+  "s": "Museu Imperial (Ibram), Petrópolis",
+  "h": "Pense no clima do Rio de Janeiro em janeiro.",
+  "era": 4,
+  "st": "e4s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s5_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Muitas cidades do interior do Brasil cresceram em volta de um prédio onde o trem parava para pegar gente e carga. Que prédio era esse?",
+  "o": [
+   "A estação ferroviária",
+   "O aeroporto da cidade",
+   "O shopping center",
+   "A rodoviária municipal"
+  ],
+  "a": 0,
+  "e": "Era **a estação ferroviária**.\n• **Ponto de encontro:** em volta dela surgiam hotel, armazém, bar e comércio.\n• **Café nos trilhos:** as sacas embarcavam ali rumo ao porto.\n• **Cidades que nasceram assim:** várias do interior paulista começaram como uma parada de trem.",
+  "s": "IPHAN, Patrimônio Ferroviário; Boris Fausto, História do Brasil (Edusp)",
+  "h": "É onde se compra passagem e espera o trem na plataforma.",
+  "era": 4,
+  "st": "e4s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s5_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o apelido \"maria-fumaça\", dado aos trens a vapor, vem da fumaça que saía da chaminé da locomotiva.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O nome vem da **fumaça da chaminé**.\n• **Apelido carinhoso:** \"maria-fumaça\" virou o jeito brasileiro de chamar a locomotiva a vapor.\n• **Passeios turísticos:** algumas ainda puxam vagões em cidades como São João del-Rei e Campinas.\n• **Apito:** o som do apito também marcou a memória de quem morava perto dos trilhos.",
+  "s": "Dicionário Houaiss da Língua Portuguesa, verbete maria-fumaça; IPHAN, Patrimônio Ferroviário",
+  "h": "Olhe para a segunda parte do apelido.",
+  "era": 4,
+  "st": "e4s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s6_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O feriado de 1º de maio, no Brasil, é dedicado a quem?",
+  "o": [
+   "Aos trabalhadores",
+   "Às mães",
+   "Aos professores",
+   "Aos soldados"
+  ],
+  "a": 0,
+  "e": "O 1º de maio é o **Dia do Trabalhador**.\n• **Origem:** lembra as greves de 1886 nos Estados Unidos pela jornada de 8 horas.\n• **Movimento operário:** no século XIX, os operários se organizaram por salário e menos horas.\n• **No Brasil:** virou feriado nacional por um decreto de 1924.",
+  "s": "Decreto 4.859/1924 (feriado de 1º de maio); Eric Hobsbawm, A Era do Capital",
+  "h": "É o dia de quem bate o ponto e pega no batente.",
+  "era": 4,
+  "st": "e4s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s6_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No século XIX, operários faziam jornadas de 12 horas ou mais. No Brasil, a Constituição de 1988 fixou a jornada normal em até quantas horas por semana?",
+  "o": [
+   "44 horas",
+   "70 horas",
+   "90 horas",
+   "20 horas"
+  ],
+  "a": 0,
+  "e": "O limite é de **44 horas por semana**.\n• **Por dia:** até 8 horas de trabalho normal.\n• **Conquista antiga:** a luta pela jornada menor começou com o movimento operário do século XIX.\n• **Hora extra:** o que passar disso deve ser pago a mais.",
+  "s": "Constituição Federal de 1988, art. 7º, inciso XIII",
+  "h": "É um pouco menos de 50.",
+  "era": 4,
+  "st": "e4s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s6_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quando os trabalhadores param de trabalhar todos juntos para pedir salário melhor, como se chama esse protesto?",
+  "o": [
+   "Greve",
+   "Férias",
+   "Folga",
+   "Feriado"
+  ],
+  "a": 0,
+  "e": "O nome é **greve**.\n• **Força do grupo:** sozinho, um operário era trocado fácil; juntos, paravam a fábrica.\n• **Século XIX:** foi uma das armas principais do movimento operário.\n• **No Brasil:** o direito de greve está na Constituição de 1988.",
+  "s": "Constituição Federal de 1988, art. 9º; Eric Hobsbawm, A Era do Capital",
+  "h": "Tem fábrica parada e gente com faixa na porta.",
+  "era": 4,
+  "st": "e4s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s6_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: nas fábricas do século XIX, crianças também trabalhavam, muitas vezes em jornadas longas.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O **trabalho infantil** era comum nas fábricas.\n• **Mãos pequenas:** crianças eram usadas nas máquinas de tecido por receberem menos.\n• **Primeiras leis:** em 1833, o Reino Unido limitou as horas de crianças nas fábricas.\n• **No Brasil:** o trabalho antes dos 16 anos é proibido, salvo como aprendiz a partir dos 14.",
+  "s": "Factory Act britânico de 1833; Constituição Federal de 1988, art. 7º, inciso XXXIII",
+  "h": "As primeiras leis de proteção nas fábricas foram justamente para os pequenos.",
+  "era": 4,
+  "st": "e4s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s6_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: Karl Marx era brasileiro e escreveu seus livros no Rio de Janeiro.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Marx era **alemão** e escreveu sua obra principal em **Londres**.\n• **Nasceu em 1818:** na Alemanha, numa cidade perto da fronteira.\n• **Exílio:** perseguido por suas ideias, morou em Paris, Bruxelas e por fim Londres.\n• **Biblioteca:** passava dias lendo no Museu Britânico.",
+  "s": "Gareth Stedman Jones, Karl Marx: Grandeza e Ilusão",
+  "h": "Ele viveu e escreveu na Europa.",
+  "era": 4,
+  "st": "e4s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s7_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A Lei Áurea, que acabou com a escravidão no Brasil, foi assinada num 13 de maio. De que ano?",
+  "o": [
+   "1888",
+   "1500",
+   "1822",
+   "1960"
+  ],
+  "a": 0,
+  "e": "Foi em **1888**.\n• **13/05/1888:** a princesa Isabel assinou a lei de apenas dois artigos.\n• **Ano seguinte:** em 1889 veio a Proclamação da República.\n• **Último das Américas:** o Brasil foi o último país do continente a abolir a escravidão.",
+  "s": "Lei nº 3.353, de 13/05/1888 (Lei Áurea)",
+  "h": "Foi um ano antes da Proclamação da República, que é de 1889.",
+  "era": 4,
+  "st": "e4s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s7_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No Encilhamento (1890 e 1891), muita gente comprou ações de empresas que só existiam no papel. Que ditado combina com isso?",
+  "o": [
+   "Quando a esmola é demais, o santo desconfia",
+   "Água mole em pedra dura tanto bate até que fura",
+   "Quem casa quer casa",
+   "Cachorro que late não morde"
+  ],
+  "a": 0,
+  "e": "O ditado é **\"quando a esmola é demais, o santo desconfia\"**.\n• **Promessa fácil:** surgiam empresas com nomes bonitos e nenhum negócio de verdade.\n• **Dinheiro sobrando:** os bancos emitiam muito dinheiro e as ações subiam sem parar.\n• **O tombo:** em 1891 veio a quebradeira e muitos perderam tudo.",
+  "s": "Boris Fausto, História do Brasil (Edusp); Gustavo Franco, Reforma Monetária e Instabilidade durante a Transição Republicana",
+  "h": "Fala de desconfiar de um presente bom demais.",
+  "era": 4,
+  "st": "e4s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s7_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A capoeira, que mistura luta, dança e música, nasceu entre os africanos escravizados e seus descendentes no Brasil. Que instrumento de uma corda só comanda a roda?",
+  "o": [
+   "Berimbau",
+   "Violão",
+   "Sanfona",
+   "Piano"
+  ],
+  "a": 0,
+  "e": "O instrumento é o **berimbau**.\n• **Arco e cabaça:** é feito de uma vara curvada, um arame e uma cabaça que faz o som ecoar.\n• **Ritmo:** o toque do berimbau diz se o jogo é lento ou rápido.\n• **Patrimônio:** a roda de capoeira é patrimônio cultural do Brasil (2008) e da humanidade (Unesco, 2014).",
+  "s": "IPHAN, Roda de Capoeira e Ofício dos Mestres de Capoeira; Unesco, 2014",
+  "h": "Tem uma cabaça presa na ponta de um arco de madeira.",
+  "era": 4,
+  "st": "e4s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s7_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o Brasil foi o último país das Américas a abolir a escravidão.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O Brasil foi o **último das Américas**, em 1888.\n• **Antes dele:** os Estados Unidos aboliram em 1865 e Cuba em 1886.\n• **Passo a passo:** vieram antes o fim do tráfico (1850), o Ventre Livre (1871) e os Sexagenários (1885).\n• **Sem apoio depois:** os libertos não receberam terra nem indenização.",
+  "s": "Boris Fausto, História do Brasil (Edusp); Lei nº 3.353/1888",
+  "h": "Compare 1888 com o ano em que os Estados Unidos aboliram.",
+  "era": 4,
+  "st": "e4s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e4s7_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: na época da Lei Áurea, o dinheiro do Brasil já era o real.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** A moeda era o **mil-réis**.\n• **Réis:** o plural de real antigo; mil réis formavam um mil-réis.\n• **Troca:** em 1942 o mil-réis virou cruzeiro.\n• **Real de 1994:** o real que usamos só nasceu com o Plano Real.",
+  "s": "Banco Central do Brasil, Museu de Valores (padrões monetários brasileiros)",
+  "h": "O real que usamos nasceu bem mais tarde, com um plano famoso.",
+  "era": 4,
+  "st": "e4s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s1_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A Primeira Guerra Mundial durou de 1914 a 1918. Quanto tempo, mais ou menos, isso dá?",
+  "o": [
+   "Cerca de 4 anos",
+   "Cerca de 40 anos",
+   "Uma semana",
+   "Cerca de 100 anos"
+  ],
+  "a": 0,
+  "e": "Durou **cerca de 4 anos**.\n• **Início:** julho de 1914, após um assassinato em Sarajevo.\n• **Fim dos combates:** 11/11/1918, com o armistício.\n• **Conta alta:** os países gastaram tanto que saíram endividados por décadas.",
+  "s": "Encyclopaedia Britannica, World War I",
+  "h": "Faça a conta: 1918 menos 1914.",
+  "era": 5,
+  "st": "e5s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s1_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Na Primeira Guerra, os soldados passavam meses em valas cavadas no chão para se proteger dos tiros. Como se chamavam essas valas?",
+  "o": [
+   "Trincheiras",
+   "Piscinas",
+   "Calçadas",
+   "Varandas"
+  ],
+  "a": 0,
+  "e": "Eram as **trincheiras**.\n• **Lama e frio:** os soldados comiam e dormiam ali, às vezes por semanas.\n• **Guerra parada:** os exércitos quase não avançavam, e o conflito se arrastou.\n• **Mais gastos:** quanto mais longa a guerra, maiores as dívidas dos países.",
+  "s": "Encyclopaedia Britannica, trench warfare",
+  "h": "É um buraco comprido cavado na terra.",
+  "era": 5,
+  "st": "e5s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s1_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quando um país gasta mais do que arrecada para pagar uma guerra, pega dinheiro emprestado. Como se chama o que ele fica devendo?",
+  "o": [
+   "Dívida",
+   "Troco",
+   "Gorjeta",
+   "Mesada"
+  ],
+  "a": 0,
+  "e": "O nome é **dívida**.\n• **Empréstimos:** Reino Unido e França pediram muito dinheiro aos Estados Unidos.\n• **Títulos:** governos também venderam papéis aos próprios cidadãos.\n• **Depois da guerra:** pagar essas contas virou dor de cabeça nos anos 1920.",
+  "s": "Niall Ferguson, A Ascensão do Dinheiro",
+  "h": "É o que fica no nome de quem compra fiado.",
+  "era": 5,
+  "st": "e5s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s1_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: os combates da Primeira Guerra Mundial pararam com um acordo assinado em 11/11/1918.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O **armistício de 11/11/1918** parou os combates.\n• **Às 11 horas:** o cessar-fogo começou às 11h do dia 11 do mês 11.\n• **Paz de verdade:** o tratado final, o de Versalhes, só veio em 1919.\n• **Lembrança:** vários países fazem homenagens nessa data.",
+  "s": "Encyclopaedia Britannica, Armistice of 1918",
+  "h": "O dia, o mês e a hora tinham o mesmo número.",
+  "era": 5,
+  "st": "e5s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s1_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: na Primeira Guerra Mundial, os aviões ainda não existiam.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Os **aviões já existiam** e foram usados na guerra.\n• **Brasileiro famoso:** Santos-Dumont voou com o 14-Bis em Paris, em 1906.\n• **Na guerra:** os aviões começaram espiando o inimigo e logo passaram a combater.\n• **Avanço rápido:** em 4 anos eles ficaram muito mais velozes.",
+  "s": "Museu Aeroespacial (FAB); Encyclopaedia Britannica, World War I air warfare",
+  "h": "Lembre do voo de Santos-Dumont em 1906.",
+  "era": 5,
+  "st": "e5s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s2_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Antes de o carro virar coisa comum, como a maioria das pessoas se deslocava na cidade e no campo?",
+  "o": [
+   "A pé, a cavalo ou de carroça",
+   "De avião, todos os dias",
+   "De moto elétrica",
+   "De metrô subterrâneo"
+  ],
+  "a": 0,
+  "e": "A maioria ia **a pé, a cavalo ou de carroça**.\n• **Carro de luxo:** os primeiros automóveis eram feitos à mão e custavam uma fortuna.\n• **Virada:** com o Modelo T, de 1908, a Ford barateou o carro.\n• **Ruas mudaram:** em poucos anos, os carros tomaram o lugar das carroças.",
+  "s": "Encyclopaedia Britannica, Ford Model T; Henry Ford, Minha Vida e Minha Obra",
+  "h": "Pense nos animais que puxavam carga e gente.",
+  "era": 5,
+  "st": "e5s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s2_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No filme \"Tempos Modernos\", de 1936, Carlitos (Charlie Chaplin) faz um operário que aperta parafusos sem parar numa esteira. O que o filme brinca?",
+  "o": [
+   "O trabalho repetitivo das fábricas",
+   "A vida no espaço sideral",
+   "As aventuras de piratas no mar",
+   "Os jogos da Copa do Mundo"
+  ],
+  "a": 0,
+  "e": "O filme brinca com **o trabalho repetitivo das fábricas**.\n• **Mesma tarefa:** na linha de montagem, cada operário fazia um só movimento o dia todo.\n• **Cena famosa:** Carlitos é engolido pelas engrenagens de uma máquina.\n• **Inspiração:** a produção em massa de fábricas como a da Ford.",
+  "s": "Charles Chaplin, Tempos Modernos (1936); Encyclopaedia Britannica, Modern Times",
+  "h": "Pense no que acontece numa esteira de fábrica.",
+  "era": 5,
+  "st": "e5s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s2_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Curiosidade: o Ford Modelo T, de 1908, podia rodar com gasolina e também com qual combustível que o Brasil tira da cana?",
+  "o": [
+   "Etanol",
+   "Óleo de soja",
+   "Carvão",
+   "Água"
+  ],
+  "a": 0,
+  "e": "Podia rodar com **etanol**.\n• **Motor flexível:** o Modelo T aceitava gasolina, querosene ou álcool.\n• **Ford gostava:** ele via no álcool de plantas um combustível do futuro.\n• **No Brasil:** o carro a álcool veio com o Proálcool, em 1975.",
+  "s": "Departamento de Energia dos EUA, Alternative Fuels Data Center (história do etanol); Decreto 76.593/1975 (Proálcool)",
+  "h": "É o mesmo combustível da bomba ao lado da gasolina no posto.",
+  "era": 5,
+  "st": "e5s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s2_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: na linha de montagem de Ford, o carro ia passando pelos trabalhadores, e cada um fazia só uma parte do serviço.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Cada um fazia **só uma parte**.\n• **Carro andando:** o chassi era puxado por uma corrente e parava diante de cada equipe.\n• **Mais rápido:** montar um carro passou de mais de 12 horas para cerca de 1 hora e meia.\n• **Mais barato:** com mais carros saindo, o preço caiu.",
+  "s": "Encyclopaedia Britannica, Ford Model T; The Henry Ford Museum",
+  "h": "Pense numa esteira em que a peça vem até você.",
+  "era": 5,
+  "st": "e5s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s2_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o Ford Modelo T era tão caro que só reis e milionários conseguiam comprar um.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O Modelo T ficou **barato o bastante para operários**.\n• **Preço caindo:** saiu por 850 dólares em 1908 e chegou perto de 260 dólares nos anos 1920.\n• **Operário comprador:** com o salário de 5 dólares por dia, os próprios funcionários podiam ter um.\n• **Sucesso:** foram cerca de 15 milhões de unidades.",
+  "s": "The Henry Ford Museum, Model T facts; Encyclopaedia Britannica, Ford Model T",
+  "h": "A ideia de Ford era o carro do povo.",
+  "era": 5,
+  "st": "e5s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s3_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Na Alemanha de 1923, os preços subiam tanto que as pessoas levavam dinheiro às compras de um jeito curioso. Como?",
+  "o": [
+   "Em carrinhos de mão e cestos",
+   "No cartão de crédito",
+   "Pelo Pix",
+   "Numa moedinha só"
+  ],
+  "a": 0,
+  "e": "Levavam **em carrinhos de mão e cestos**.\n• **Montanha de notas:** um pão chegou a custar bilhões de marcos.\n• **Fotos famosas:** há imagens de gente empurrando carrinhos cheios de dinheiro.\n• **Corrida:** o salário era gasto na hora, antes que os preços subissem de novo.",
+  "s": "Adam Fergusson, Quando o Dinheiro Morre; Bundesarchiv (arquivo federal alemão), fotos de 1923",
+  "h": "Era preciso muito espaço para carregar tanto papel.",
+  "era": 5,
+  "st": "e5s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s3_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quando os preços sobem sem parar, o mesmo dinheiro compra cada vez menos coisas. Como se chama essa alta geral dos preços?",
+  "o": [
+   "Inflação",
+   "Promoção",
+   "Liquidação",
+   "Desconto"
+  ],
+  "a": 0,
+  "e": "O nome é **inflação**.\n• **Hiper:** quando passa de 50% ao mês, vira hiperinflação, como na Alemanha de 1923.\n• **Bolso vazio:** quem recebe salário perde poder de compra.\n• **Quem cuida no Brasil:** o Banco Central tenta manter a inflação perto de uma meta.",
+  "s": "Banco Central do Brasil, O que é inflação; Phillip Cagan (1956), definição de hiperinflação",
+  "h": "É o contrário de uma liquidação.",
+  "era": 5,
+  "st": "e5s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s3_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O Brasil também conheceu inflação altíssima antes do Plano Real. Em que ano o real começou a circular?",
+  "o": [
+   "1994",
+   "1888",
+   "1950",
+   "2010"
+  ],
+  "a": 0,
+  "e": "Foi em **1994**.\n• **01/07/1994:** as notas de real entraram em circulação.\n• **Antes:** em 1993 a inflação passou de 2.000% no ano.\n• **Parecido com a Alemanha:** os dois países acabaram com a hiperinflação trocando de moeda.",
+  "s": "Banco Central do Brasil, Plano Real; IBGE, IPCA 1993",
+  "h": "Foi no mesmo ano em que o Brasil ganhou o tetra na Copa.",
+  "era": 5,
+  "st": "e5s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s3_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: em 1923, notas de dinheiro alemão valiam tão pouco que crianças as usavam para fazer pipas e brincar.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** As notas **viraram brinquedo**.\n• **Pipas e blocos:** há fotos de crianças com pipas e torres feitas de cédulas.\n• **Mais barato que papel:** em certos momentos, o dinheiro valia menos que o papel em que era impresso.\n• **Fim da farra:** em novembro de 1923 veio uma moeda nova.",
+  "s": "Adam Fergusson, Quando o Dinheiro Morre; Bundesarchiv, fotos de 1923",
+  "h": "Pense no que vale uma nota que não compra nem um pão.",
+  "era": 5,
+  "st": "e5s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s3_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: na hiperinflação alemã de 1923, quem guardava dinheiro debaixo do colchão ficou mais rico.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Quem guardou dinheiro **perdeu quase tudo**.\n• **Notas viraram pó:** em novembro de 1923, um dólar custava cerca de 4,2 trilhões de marcos.\n• **Poupadores:** aposentados e famílias que juntaram a vida toda foram os mais atingidos.\n• **Lição:** na inflação alta, dinheiro parado perde valor rápido.",
+  "s": "Adam Fergusson, Quando o Dinheiro Morre; Banco Central do Brasil, O que é inflação",
+  "h": "Pense no que acontece com dinheiro parado quando tudo fica mais caro.",
+  "era": 5,
+  "st": "e5s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s4_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1929, o preço das ações despencou na Bolsa de Nova York. O que é uma ação?",
+  "o": [
+   "Um pedacinho de uma empresa",
+   "Uma moeda de ouro",
+   "Uma multa de trânsito",
+   "Um imposto"
+  ],
+  "a": 0,
+  "e": "Uma ação é **um pedacinho de uma empresa**.\n• **Sócio:** quem compra ações vira dono de uma parte da empresa.\n• **Preço sobe e desce:** depende do que as pessoas acham que a empresa vai lucrar.\n• **1929:** muita gente comprou ações caras demais e perdeu quando o preço caiu.",
+  "s": "CVM, Portal do Investidor (o que são ações); Encyclopaedia Britannica, Stock Market Crash of 1929",
+  "h": "Quem compra vira sócio.",
+  "era": 5,
+  "st": "e5s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s4_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Com a crise de 1929, Estados Unidos e Europa passaram a comprar muito menos de um produto que o Brasil vendia aos montes. Qual era?",
+  "o": [
+   "Café",
+   "Soja",
+   "Petróleo",
+   "Celular"
+  ],
+  "a": 0,
+  "e": "Era o **café**.\n• **Carro-chefe:** o café era de longe o maior produto de exportação do Brasil.\n• **Preço no chão:** com a crise, o preço da saca despencou.\n• **Fazendeiros quebrados:** a crise ajudou a derrubar a velha política do café com leite.",
+  "s": "Boris Fausto, História do Brasil (Edusp)",
+  "h": "É o cafezinho de todo dia.",
+  "era": 5,
+  "st": "e5s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s4_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Para segurar o preço do café depois de 1929, o governo brasileiro tomou uma medida que parece maluca. Qual?",
+  "o": [
+   "Queimou milhões de sacas de café",
+   "Deu café de graça ao mundo todo",
+   "Proibiu o cafezinho",
+   "Mandou plantar o dobro"
+  ],
+  "a": 0,
+  "e": "O governo **queimou milhões de sacas de café**.\n• **Sobra demais:** havia muito mais café do que compradores.\n• **Fogueira:** de 1931 a 1944, cerca de 78 milhões de sacas foram destruídas.\n• **Ideia:** com menos café no mercado, o preço parava de cair.",
+  "s": "Boris Fausto, História do Brasil (Edusp); Celso Furtado, Formação Econômica do Brasil",
+  "h": "Menos produto no mercado faz o preço subir.",
+  "era": 5,
+  "st": "e5s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s4_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: depois do crash de 1929, muita gente nos Estados Unidos ficou sem emprego e entrou em filas para ganhar sopa grátis.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** As **filas da sopa** viraram símbolo da crise.\n• **Desemprego:** em 1933, cerca de 1 em cada 4 trabalhadores estava parado.\n• **Ajuda:** igrejas e entidades distribuíam pão e sopa nas ruas.\n• **Fotos famosas:** as filas aparecem em muitas imagens da Grande Depressão.",
+  "s": "Encyclopaedia Britannica, Great Depression; Biblioteca do Congresso dos EUA",
+  "h": "Pense em quem perdeu o salário de uma hora para outra.",
+  "era": 5,
+  "st": "e5s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s4_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o crash de 1929 durou só um dia, e na semana seguinte tudo voltou ao normal.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** A crise **durou anos**.\n• **Queda longa:** a Bolsa de Nova York só chegou ao fundo do poço em 1932.\n• **Grande Depressão:** desemprego e falências seguiram pelos anos 1930.\n• **Recuperação lenta:** o índice só voltou ao recorde de 1929 em 1954.",
+  "s": "Encyclopaedia Britannica, Stock Market Crash of 1929; Great Depression",
+  "h": "O nome da crise que veio depois tem a palavra Grande.",
+  "era": 5,
+  "st": "e5s4",
+  "lv": 1
+ }
+]
