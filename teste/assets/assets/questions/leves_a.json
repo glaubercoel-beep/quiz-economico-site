@@ -1,0 +1,744 @@
+[
+ {
+  "id": "lv_e1s1_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No escambo, quem pescava muito não conseguia guardar a riqueza para trocar meses depois. Qual era o problema?",
+  "o": [
+   "O peixe estraga rápido",
+   "O peixe ficava caro",
+   "Era proibido guardar peixe",
+   "O peixe virava moeda"
+  ],
+  "a": 0,
+  "e": "O problema é que **o peixe estraga rápido**.\n• **Riqueza que apodrece:** no escambo, muita coisa que se tinha para trocar era comida, que não dura.\n• **O que o dinheiro resolve:** uma moeda pode ser guardada por anos sem perder a forma. É a função de **reserva de valor**.\n• **No dia a dia:** é por isso que se guarda dinheiro na poupança, e não pilhas de tomate no armário.",
+  "s": "Banco Central do Brasil, Museu de Valores: Origem e evolução do dinheiro",
+  "h": "Pense no que acontece com um peixe fora da geladeira.",
+  "era": 1,
+  "st": "e1s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s1_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: no escambo, ninguém precisava de dinheiro, porque se trocava uma coisa direto pela outra.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** No escambo, a troca é direta: um saco de milho por uma galinha, por exemplo.\n• **Sem intermediário:** não existe dinheiro no meio do caminho.\n• **O lado ruim:** cada troca exigia achar alguém que quisesse exatamente o que você tinha.\n• **Por isso:** com o tempo, os povos passaram a usar um bem que todos aceitavam, o começo do dinheiro.",
+  "s": "Banco Central do Brasil, Museu de Valores: Origem e evolução do dinheiro",
+  "h": "Escambo é a troca de mercadoria por mercadoria.",
+  "era": 1,
+  "st": "e1s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s1_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Joana tem ovos e quer um par de sapatos. O sapateiro até topa trocar, mas só se receber leite. No escambo, o que acontece?",
+  "o": [
+   "A troca não sai",
+   "Ele aceita moedas",
+   "Um banco empresta o leite",
+   "Joana paga no cartão"
+  ],
+  "a": 0,
+  "e": "**A troca não sai.** O sapateiro não quer ovos, e Joana não tem leite.\n• **O nó do escambo:** a troca só acontece se cada lado quiser justo o que o outro tem.\n• **O jeito de Joana:** achar quem troque ovos por leite e só depois voltar ao sapateiro. Cansativo, não?\n• **Com dinheiro:** ela vende os ovos para qualquer um e compra os sapatos com o dinheiro.",
+  "s": "Adam Smith, A Riqueza das Nações (1776), Livro I, cap. 4",
+  "h": "Lembre que ainda não existiam moedas nem bancos.",
+  "era": 1,
+  "st": "e1s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s1_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No escambo, você quer só um pouquinho do que o vizinho tem. Qual destas coisas é a mais difícil de dividir para trocar?",
+  "o": [
+   "Uma vaca",
+   "Um saco de arroz",
+   "Um cesto de ovos",
+   "Um pote de mel"
+  ],
+  "a": 0,
+  "e": "É **a vaca**: não dá para trocar meia vaca e continuar com o animal vivo.\n• **Arroz, ovos e mel:** dá para separar em porções menores.\n• **O problema:** muitas mercadorias não se dividem sem perder o valor.\n• **O que o dinheiro trouxe:** valores pequenos e grandes, como as moedas de centavos e as notas.",
+  "s": "Banco Central do Brasil, Museu de Valores: Origem e evolução do dinheiro",
+  "h": "Pense em qual delas não pode ser cortada ao meio.",
+  "era": 1,
+  "st": "e1s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s1_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em vários lugares do mundo, antes das moedas, um tempero branco que conserva a comida também serviu de pagamento. Qual?",
+  "o": [
+   "Sal",
+   "Açúcar",
+   "Canela",
+   "Pimenta"
+  ],
+  "a": 0,
+  "e": "O tempero é o **sal**.\n• **Por que valia:** conservava carnes e peixes numa época sem geladeira, e todo mundo precisava dele.\n• **Dinheiro de sal:** na Etiópia, barras de sal foram usadas como moeda por séculos.\n• **Herança:** a palavra \"salário\" é ligada ao sal pela tradição latina.",
+  "s": "Banco Central do Brasil, Museu de Valores: Origem e evolução do dinheiro",
+  "h": "É o mesmo tempero usado para fazer carne-seca.",
+  "era": 1,
+  "st": "e1s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s2_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Na Mesopotâmia, as contas eram anotadas numa placa de barro mole, marcada com um graveto. Depois ela secava e endurecia. De que era a placa?",
+  "o": [
+   "Argila",
+   "Papel",
+   "Madeira",
+   "Couro"
+  ],
+  "a": 0,
+  "e": "A placa era de **argila**, um barro que existia de sobra entre os rios.\n• **Como escreviam:** apertavam a ponta de um caniço no barro mole, formando sinais em forma de cunha.\n• **O que anotavam:** sacos de cevada, cabeças de gado e dívidas.\n• **Por que sobraram:** secas ao sol, ou queimadas, milhares dessas tábuas resistiram até nossos dias.",
+  "s": "British Museum, Cuneiform tablets",
+  "h": "Pense no material de um vaso de barro.",
+  "era": 1,
+  "st": "e1s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s2_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: na Mesopotâmia, por volta de 2500 a.C., já se anotavam empréstimos e dívidas por escrito.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Muitas das tábuas de argila mais antigas são contas e registros de dívidas.\n• **Quem anotava:** os escribas dos templos e palácios.\n• **Por que anotar:** para ninguém esquecer, nem negar, quanto devia e quando pagaria.\n• **Até nossos dias:** contrato e recibo são a versão moderna dessas tábuas.",
+  "s": "David Graeber, Dívida: os primeiros 5.000 anos (2011)",
+  "h": "A escrita nasceu muito ligada a contas.",
+  "era": 1,
+  "st": "e1s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s2_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Na Mesopotâmia, parte do pagamento de quem trabalhava nos templos vinha numa bebida feita de cevada fermentada. Que bebida era essa?",
+  "o": [
+   "Cerveja",
+   "Vinho",
+   "Café",
+   "Chá"
+  ],
+  "a": 0,
+  "e": "Era **cerveja**, feita de cevada, o grão mais plantado na região.\n• **Ração diária:** tábuas de argila registram porções de pão e cerveja dadas aos trabalhadores.\n• **Mais que bebida:** era um alimento do dia a dia, mais fraca que as cervejas modernas.\n• **Café e chá:** só chegariam a esse lado do mundo muitos séculos depois.",
+  "s": "Universidade de Chicago, Oriental Institute: Ancient Mesopotamian beer",
+  "h": "É feita do mesmo grão citado na pergunta.",
+  "era": 1,
+  "st": "e1s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s2_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Os templos da Mesopotâmia guardavam grãos em grandes depósitos. Para que servia essa reserva de comida?",
+  "o": [
+   "Para anos de seca e fome",
+   "Para jogar no rio",
+   "Para enfeitar o templo",
+   "Para dar só ao rei"
+  ],
+  "a": 0,
+  "e": "Servia **para os anos de seca e fome**.\n• **Celeiro coletivo:** nos anos bons, a sobra ia para o depósito.\n• **Nos anos ruins:** o grão guardado alimentava os trabalhadores e era emprestado às famílias.\n• **Lição que ficou:** é a mesma ideia da reserva de emergência nas finanças pessoais.",
+  "s": "Marc Van De Mieroop, A History of the Ancient Near East (2015)",
+  "h": "Pense numa poupança, só que de comida.",
+  "era": 1,
+  "st": "e1s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s2_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Uma invenção ligada à Mesopotâmia, por volta de 3500 a.C., ajudou muito o comércio. Qual foi e por quê?",
+  "o": [
+   "A roda, que levava carga",
+   "O relógio, que marcava hora",
+   "O ímã, que guiava barcos",
+   "A pólvora, que abria trilhas"
+  ],
+  "a": 0,
+  "e": "Foi **a roda**, que permitiu levar cargas pesadas em carroças.\n• **Antes dela:** tudo ia nas costas de pessoas ou de animais.\n• **Depois:** grãos, tijolos e mercadorias viajavam em maior quantidade.\n• **As outras:** a bússola e a pólvora são invenções chinesas bem mais tardias, e os relógios também vieram depois.",
+  "s": "Smithsonian Magazine, A Brief History of the Wheel (2011)",
+  "h": "É redonda e gira.",
+  "era": 1,
+  "st": "e1s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s3_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Hamurabi mandou gravar suas leis numa grande pedra, à vista de todos. Qual a vantagem de ter as regras escritas?",
+  "o": [
+   "Todos sabem as regras antes",
+   "O rei muda quando quiser",
+   "Só os ricos podem ler",
+   "Ninguém precisa cumprir"
+  ],
+  "a": 0,
+  "e": "A vantagem é que **todos sabem as regras antes**.\n• **Menos surpresa:** quem fazia um negócio sabia o que valia em caso de briga.\n• **Mais confiança:** com regras claras, as pessoas emprestam, alugam e vendem com mais segurança.\n• **Na economia:** regras estáveis são, até nossos dias, uma das bases para os negócios crescerem.",
+  "s": "Museu do Louvre, Code de Hammurabi",
+  "h": "Pense em jogar um jogo cujas regras foram combinadas antes.",
+  "era": 1,
+  "st": "e1s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s3_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o Código de Hamurabi tinha regras sobre empréstimos, aluguéis e salários, e não só sobre crimes.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Boa parte das leis trata de dinheiro e negócios.\n• **Exemplos:** quanto se pagava pelo aluguel de um boi, o salário de um trabalhador e as regras dos empréstimos.\n• **Por que:** a Babilônia era uma sociedade de comércio, com muitos contratos.\n• **Curiosidade:** é um dos primeiros \"livros de regras\" da economia.",
+  "s": "Museu do Louvre, Code de Hammurabi",
+  "h": "Lembre que a Babilônia era cheia de comerciantes.",
+  "era": 1,
+  "st": "e1s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s3_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: a pedra original com o Código de Hamurabi está guardada num museu do Brasil.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** A pedra está no **Museu do Louvre, em Paris**.\n• **Achado:** foi encontrada em 1901 por arqueólogos franceses, na cidade antiga de Susa, no Irã.\n• **Tamanho:** tem pouco mais de 2 metros de altura, de pedra escura.\n• **No Brasil:** há cópias e réplicas em livros e exposições, mas não o original.",
+  "s": "Museu do Louvre, Code de Hammurabi",
+  "h": "Ela foi achada por arqueólogos franceses.",
+  "era": 1,
+  "st": "e1s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s3_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Na Babilônia, quem pegava grãos emprestados devolvia depois da colheita com um pouco a mais. Como se chama esse \"a mais\"?",
+  "o": [
+   "Juros",
+   "Troco",
+   "Desconto",
+   "Gorjeta"
+  ],
+  "a": 0,
+  "e": "Esse \"a mais\" são os **juros**.\n• **Na Babilônia:** o Código de Hamurabi chegou a limitar quanto se podia cobrar.\n• **Por que existem:** quem empresta fica sem o bem por um tempo e corre o risco de não receber.\n• **No seu dia a dia:** é o mesmo que aparece no cartão de crédito e no financiamento.",
+  "s": "Museu do Louvre, Code de Hammurabi",
+  "h": "É o que o cartão de crédito cobra quando você atrasa.",
+  "era": 1,
+  "st": "e1s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s3_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Por que um comerciante da Babilônia pedia um contrato escrito ao deixar mercadorias com outra pessoa?",
+  "o": [
+   "Para provar o combinado",
+   "Para pagar menos imposto",
+   "Para enfeitar a casa",
+   "Para dar de presente"
+  ],
+  "a": 0,
+  "e": "Era **para provar o combinado** se houvesse briga depois.\n• **A lei exigia:** pelo Código de Hamurabi, quem guardava bens de outro sem testemunhas ou contrato não podia cobrar nada.\n• **Ideia moderna:** é a mesma razão de você guardar o recibo ou a nota fiscal.\n• **Lição:** papel assinado evita a palavra de um contra a do outro.",
+  "s": "Museu do Louvre, Code de Hammurabi",
+  "h": "Pense em por que você guarda um recibo.",
+  "era": 1,
+  "st": "e1s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s4_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Antes de existirem moedas, quem pagava com pedaços de metal precisava levar um objeto para conferir quanto ele valia. Qual?",
+  "o": [
+   "Uma balança",
+   "Um relógio",
+   "Uma régua",
+   "Um mapa"
+  ],
+  "a": 0,
+  "e": "Era **uma balança**: o metal valia pelo peso.\n• **Cada compra, uma pesagem:** e ainda era preciso desconfiar se o metal era puro.\n• **A novidade da Lídia:** por volta de 600 a.C., a moeda já vinha com peso garantido por um selo oficial.\n• **Resultado:** comprar ficou muito mais rápido.",
+  "s": "Banco Central do Brasil, Museu de Valores: Origem e evolução do dinheiro",
+  "h": "O valor do metal dependia do peso.",
+  "era": 1,
+  "st": "e1s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s4_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: as primeiras moedas do mundo eram feitas de papel.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** As primeiras moedas eram de **metal**.\n• **Na Lídia:** por volta de 600 a.C., eram de eletro, uma mistura natural de ouro e prata.\n• **O papel:** o dinheiro de papel só surgiu muitos séculos depois, na China.\n• **Por que metal:** é durável e já era valioso por si só.",
+  "s": "British Museum, The earliest coins",
+  "h": "Pense no que dura mais tempo: papel ou metal.",
+  "era": 1,
+  "st": "e1s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s4_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Moedas de ouro e prata eram aceitas por todos. Que vantagem elas tinham sobre o trigo como dinheiro?",
+  "o": [
+   "Não estragam com o tempo",
+   "Podem ser comidas",
+   "Crescem se plantadas",
+   "Pesam mais que o trigo"
+  ],
+  "a": 0,
+  "e": "A vantagem é que **não estragam com o tempo**.\n• **Trigo:** mofa, atrai ratos e ocupa muito espaço.\n• **Ouro e prata:** duram séculos e cabem no bolso.\n• **Por isso:** os metais viraram o dinheiro preferido de muitos povos por milhares de anos.",
+  "s": "Banco Central do Brasil, Museu de Valores: Origem e evolução do dinheiro",
+  "h": "Pense no que acontece com o trigo guardado por anos.",
+  "era": 1,
+  "st": "e1s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s4_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Na lenda grega, o rei Midas, vizinho da Lídia, transformava em ouro tudo o que tocava. Por que isso virou um problema?",
+  "o": [
+   "Até a comida virava ouro",
+   "O ouro perdia o valor",
+   "Os vizinhos roubavam tudo",
+   "Ele ficava sem coroa"
+  ],
+  "a": 0,
+  "e": "Porque **até a comida virava ouro**, e ele quase morreu de fome.\n• **A moral:** riqueza não serve de nada se não dá para comprar o que se precisa.\n• **Na economia:** o dinheiro vale pelo que ele compra, não por ele mesmo.\n• **O fim da lenda:** Midas se lavou no rio Pactolo, que passou a carregar pepitas de ouro.",
+  "s": "Ovídio, Metamorfoses, Livro XI",
+  "h": "Pense na hora do almoço do rei.",
+  "era": 1,
+  "st": "e1s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s4_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "As moedas eram pequenas e tinham o mesmo valor marcado. Por que isso deixou as compras nas feiras mais rápidas?",
+  "o": [
+   "Bastava contar as moedas",
+   "Cada uma era pesada antes",
+   "Só o rei podia comprar",
+   "A feira passou a fechar cedo"
+  ],
+  "a": 0,
+  "e": "Porque **bastava contar as moedas**.\n• **Antes:** era preciso pesar o metal e testar se era puro a cada negócio.\n• **Depois:** o selo oficial garantia o valor, e a conta virou simples.\n• **Efeito:** mais vendas por dia, mais comércio e cidades mais ricas.",
+  "s": "British Museum, The earliest coins",
+  "h": "Pense em pagar com notas em vez de pesar ouro.",
+  "era": 1,
+  "st": "e1s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s5_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "As moedas de prata de Atenas traziam o desenho de uma coruja. Que apelido o povo dava a elas?",
+  "o": [
+   "Corujas",
+   "Águias",
+   "Pombas",
+   "Galinhas"
+  ],
+  "a": 0,
+  "e": "O povo as chamava de **corujas**.\n• **O desenho:** a coruja era o símbolo de Atena, a deusa protetora da cidade.\n• **Moeda famosa:** as \"corujas\" eram aceitas em todo o Mediterrâneo, como o dólar em nossa época.\n• **Curiosidade:** a moeda grega de 1 euro repete esse desenho.",
+  "s": "British Museum, Athenian silver tetradrachm",
+  "h": "Pense no bicho desenhado na moeda.",
+  "era": 1,
+  "st": "e1s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s5_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o nome dracma, da moeda da Grécia Antiga, voltou a ser usado pela Grécia moderna até a chegada do euro.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** A Grécia usou o dracma moderno de 1832 até a troca pelo euro.\n• **Em 2002:** as notas e moedas de euro entraram em circulação no país.\n• **Mais de 2.000 anos:** poucas moedas têm um nome tão antigo.\n• **Herança:** o nome vem de um verbo grego que significa agarrar, como um punhado.",
+  "s": "Banco da Grécia, History of the drachma",
+  "h": "O euro chegou à Grécia em 2002.",
+  "era": 1,
+  "st": "e1s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s5_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A terra de Atenas era pedregosa e dava pouco trigo. Para comprar grão de fora, a cidade vendia muito de um produto feito das azeitonas. Qual?",
+  "o": [
+   "Azeite",
+   "Vinho",
+   "Mel",
+   "Queijo"
+  ],
+  "a": 0,
+  "e": "Era o **azeite** de oliva.\n• **Oliveiras:** cresciam bem no solo seco da região, onde o trigo ia mal.\n• **Comércio:** o azeite viajava em jarros de barro pelo mar e voltava em forma de trigo.\n• **Lição:** cada lugar produz o que faz melhor e troca o resto. É a ideia de vantagem comparativa.",
+  "s": "Universidade de Princeton, The Athenian Agora excavations",
+  "h": "A pergunta já diz de que fruto ele é feito.",
+  "era": 1,
+  "st": "e1s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s5_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Atenas trazia trigo e outras mercadorias de longe pelo mar. Por que os barcos eram tão importantes para os gregos?",
+  "o": [
+   "Levavam mais carga",
+   "Estradas eram proibidas",
+   "Não pagavam nada",
+   "Não havia cavalos"
+  ],
+  "a": 0,
+  "e": "Porque **levavam mais carga** e mais longe do que carroças.\n• **Terra difícil:** a Grécia é cheia de montanhas, e as estradas eram ruins.\n• **Mar por perto:** quase toda cidade grega ficava perto da costa.\n• **Resultado:** o Mediterrâneo virou uma grande avenida de comércio.",
+  "s": "Universidade de Princeton, The Athenian Agora excavations",
+  "h": "Pense num navio cheio comparado a uma carroça.",
+  "era": 1,
+  "st": "e1s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s5_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Os Jogos Olímpicos nasceram na Grécia Antiga. Qual era o prêmio do campeão em Olímpia?",
+  "o": [
+   "Coroa de folhas de oliveira",
+   "Saco de moedas de ouro",
+   "Uma casa em Atenas",
+   "Um cavalo de corrida"
+  ],
+  "a": 0,
+  "e": "O prêmio era uma **coroa de folhas de oliveira**.\n• **Valor simbólico:** a glória valia mais que o objeto.\n• **Mas havia dinheiro:** de volta para casa, muitas cidades davam ao campeão refeições grátis e outros presentes.\n• **Primeiros Jogos:** a tradição conta a partir de 776 a.C.",
+  "s": "Comitê Olímpico Internacional, Ancient Olympic Games",
+  "h": "Era feita com a árvore das azeitonas.",
+  "era": 1,
+  "st": "e1s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s6_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A seda é um tecido macio e brilhante. Quem fabrica, na natureza, o fio da seda?",
+  "o": [
+   "Uma lagarta",
+   "Uma aranha",
+   "Uma planta",
+   "Uma ovelha"
+  ],
+  "a": 0,
+  "e": "É **uma lagarta**, o bicho-da-seda.\n• **O casulo:** ela se enrola num fio fininho que pode chegar a quase 1 quilômetro.\n• **Segredo guardado:** por séculos, os chineses não deixaram ninguém levar o bicho-da-seda para fora.\n• **Por isso:** a seda era rara e caríssima no Ocidente.",
+  "s": "Unesco, Silk Roads Programme",
+  "h": "Ela vira mariposa depois do casulo.",
+  "era": 1,
+  "st": "e1s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s6_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "As caravanas da Rota da Seda atravessavam desertos enormes. Que animal, que aguenta dias sem beber água, carregava a carga?",
+  "o": [
+   "Camelo",
+   "Elefante",
+   "Cavalo",
+   "Boi"
+  ],
+  "a": 0,
+  "e": "Era o **camelo**.\n• **Feito para o deserto:** aguenta calor, frio e muitos dias sem beber.\n• **Carga pesada:** cada um levava fardos de seda, temperos e outras mercadorias.\n• **Caravanas:** dezenas de camelos viajavam juntos, por segurança.",
+  "s": "Unesco, Silk Roads Programme",
+  "h": "Ele tem corcova.",
+  "era": 1,
+  "st": "e1s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s6_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: a Rota da Seda era uma única estrada reta ligando a China a Roma.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Era uma **rede de caminhos**, por terra e por mar.\n• **Muitos trechos:** a mercadoria passava de mão em mão, de cidade em cidade.\n• **Quase ninguém ia até o fim:** um mercador fazia só um pedaço da viagem.\n• **Mais que comércio:** por esses caminhos também viajavam ideias, religiões e invenções.",
+  "s": "Unesco, Silk Roads Programme",
+  "h": "Pense em várias trilhas, não numa rodovia.",
+  "era": 1,
+  "st": "e1s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s6_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Além da seda, a China deu ao mundo uma bebida quente que se espalhou pelo comércio e é tomada até no Brasil. Qual?",
+  "o": [
+   "Chá",
+   "Café",
+   "Chocolate",
+   "Chimarrão"
+  ],
+  "a": 0,
+  "e": "É o **chá**.\n• **Origem:** a planta do chá é nativa do sul da China, onde se bebe há milhares de anos.\n• **Viagem:** pelas rotas de comércio, chegou à Ásia Central, ao mundo árabe e, bem depois, à Europa.\n• **As outras:** o café veio da África, e o chocolate e o chimarrão, das Américas.",
+  "s": "Unesco, Silk Roads Programme",
+  "h": "Os ingleses ficaram famosos por tomá-lo às cinco da tarde.",
+  "era": 1,
+  "st": "e1s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s6_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em Roma, a seda chinesa era um luxo caríssimo. Por que ela custava tanto lá?",
+  "o": [
+   "Vinha de longe, de mão em mão",
+   "Era feita de ouro puro",
+   "Só o imperador vendia",
+   "Estragava em poucos dias"
+  ],
+  "a": 0,
+  "e": "Porque **vinha de muito longe, passando de mão em mão**.\n• **Cada intermediário:** cobrava a sua parte, e o preço subia a cada parada.\n• **Riscos:** desertos, bandidos e tempestades deixavam a viagem cara.\n• **Lição:** quanto mais longa a cadeia até o consumidor, mais caro o produto chega.",
+  "s": "Unesco, Silk Roads Programme",
+  "h": "Pense em quantas pessoas lucravam no caminho.",
+  "era": 1,
+  "st": "e1s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s7_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O denário valia 10 moedas menores, e por isso trazia marcado o número 10 em algarismo romano. Que símbolo era esse?",
+  "o": [
+   "X",
+   "V",
+   "L",
+   "C"
+  ],
+  "a": 0,
+  "e": "O símbolo era o **X**, que vale 10.\n• **Os outros:** V vale 5, L vale 50 e C vale 100.\n• **Por que 10:** o nome denário vem de \"dez cada\", porque valia 10 asses, a moeda de bronze.\n• **Moeda forte:** o denário de prata circulou por séculos no império.",
+  "s": "British Museum, Roman Republican denarius",
+  "h": "Lembre: o I vale 1, e este vale dez vezes mais.",
+  "era": 1,
+  "st": "e1s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s7_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Roma dava trigo barato ou de graça ao povo da capital, junto com espetáculos no Coliseu e no circo. Que expressão resume isso?",
+  "o": [
+   "Pão e circo",
+   "Arroz e feijão",
+   "Paz e amor",
+   "Ordem e progresso"
+  ],
+  "a": 0,
+  "e": "A expressão é **pão e circo**.\n• **Quem criou:** o poeta romano Juvenal, por volta de 100 d.C., criticando o povo que só queria comida e diversão.\n• **Custo:** o trigo distribuído pesava muito nas contas do império.\n• **Até nossos dias:** a expressão é usada para falar de agradar o povo para ganhar apoio.",
+  "s": "Juvenal, Sátiras, X, 81",
+  "h": "Uma das palavras é um alimento feito de trigo.",
+  "era": 1,
+  "st": "e1s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s7_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: quando os imperadores colocavam cada vez menos prata nas moedas, os preços em Roma tendiam a subir.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Moeda com menos prata valia menos, e os vendedores pediam mais moedas pelo mesmo produto.\n• **Nome disso:** inflação.\n• **Crise do século III:** o denário chegou a ter quase nada de prata.\n• **Lição:** dinheiro que perde valor faz os preços subirem, em Roma ou em qualquer época.",
+  "s": "British Museum, Roman coinage and the crisis of the third century",
+  "h": "Pense no que acontece quando o dinheiro vale menos.",
+  "era": 1,
+  "st": "e1s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s7_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Os romanos construíram milhares de quilômetros de estradas de pedra. Como isso ajudava a economia do império?",
+  "o": [
+   "Mercadorias viajavam mais rápido",
+   "Acabava com os impostos",
+   "Baixava o preço do ouro",
+   "Fazia chover nas lavouras"
+  ],
+  "a": 0,
+  "e": "Com as estradas, **as mercadorias viajavam mais rápido**.\n• **Rede enorme:** as principais estradas somavam cerca de 80 mil quilômetros.\n• **Comércio e exército:** levavam produtos, notícias e soldados.\n• **Ditado:** daí vem \"todos os caminhos levam a Roma\".",
+  "s": "National Geographic, Roman roads",
+  "h": "Pense numa carroça na lama e numa estrada firme.",
+  "era": 1,
+  "st": "e1s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e1s7_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O Império Romano usava a mesma moeda da Espanha ao Egito. Que vantagem isso trazia?",
+  "o": [
+   "Facilitava o comércio",
+   "Acabava com os ladrões",
+   "Deixava tudo de graça",
+   "Impedia as guerras"
+  ],
+  "a": 0,
+  "e": "Uma moeda só **facilitava o comércio** entre regiões distantes.\n• **Sem câmbio:** o mercador não precisava trocar de dinheiro a cada fronteira.\n• **Preços claros:** dava para comparar preços em lugares diferentes.\n• **Parecido com o euro:** muitos países europeus fizeram o mesmo em 2002.",
+  "s": "British Museum, Roman coinage",
+  "h": "Pense em viajar sem precisar trocar dinheiro.",
+  "era": 1,
+  "st": "e1s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s4_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Na China, as moedas de metal eram pesadas, e carregar muitas era um sufoco. Que solução os chineses criaram, há cerca de mil anos?",
+  "o": [
+   "Dinheiro de papel",
+   "Moedas de madeira",
+   "Pagar com sal",
+   "Cartão de crédito"
+  ],
+  "a": 0,
+  "e": "A solução foi o **dinheiro de papel**.\n• **Começo:** mercadores passaram a usar recibos de papel no lugar de pilhas de moedas.\n• **Oficial:** no século XI, o governo chinês assumiu a emissão das notas.\n• **Na Europa:** as primeiras cédulas de banco só apareceriam uns 600 anos depois.",
+  "s": "Federal Reserve Bank of San Francisco, Paper money in China",
+  "h": "Pense no que é leve e cabe na carteira.",
+  "era": 2,
+  "st": "e2s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s4_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o viajante Marco Polo, de Veneza, ficou espantado ao ver os chineses pagando compras com papel.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** No século XIII, Marco Polo contou isso no seu livro de viagens.\n• **Espanto:** na Europa da época, dinheiro era só moeda de metal.\n• **O que ele viu:** notas carimbadas pelo governo, aceitas em todo o império.\n• **Muita gente duvidou:** os europeus acharam a história exagerada.",
+  "s": "Marco Polo, O Livro das Maravilhas (c. 1300)",
+  "h": "Na Europa da época, só se usavam moedas de metal.",
+  "era": 2,
+  "st": "e2s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s4_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quando um governo imprime dinheiro demais, sem ter mais produtos à venda, o que costuma acontecer com os preços?",
+  "o": [
+   "Sobem",
+   "Caem",
+   "Ficam iguais",
+   "Somem"
+  ],
+  "a": 0,
+  "e": "Os preços **sobem**: é a inflação.\n• **Na China:** em meados do século XIV, o governo imprimiu notas demais e elas perderam valor.\n• **Por que sobe:** mais dinheiro correndo atrás da mesma quantidade de coisas.\n• **No Brasil:** foi o que se viu nos anos de hiperinflação, antes do Plano Real.",
+  "s": "Federal Reserve Bank of San Francisco, Paper money in China",
+  "h": "Pense em muito dinheiro e poucas mercadorias.",
+  "era": 2,
+  "st": "e2s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s4_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Por que era mais fácil fazer uma viagem longa levando papel-moeda em vez de um saco de moedas?",
+  "o": [
+   "É leve e fácil de esconder",
+   "Nunca perde o valor",
+   "Serve de lenço",
+   "Rende juros sozinho"
+  ],
+  "a": 0,
+  "e": "Porque o papel **é leve e fácil de esconder**.\n• **Moedas de ferro e bronze:** pesavam quilos para valores pequenos.\n• **Cuidado:** o papel pode, sim, perder valor, se for impresso demais.\n• **Mesma lógica:** é a razão de usarmos notas e, mais recentemente, o Pix.",
+  "s": "Federal Reserve Bank of San Francisco, Paper money in China",
+  "h": "Pense em subir uma montanha carregando quilos de metal.",
+  "era": 2,
+  "st": "e2s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e2s4_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Uma nota de papel, sozinha, quase não vale nada como objeto. O que faz as pessoas aceitarem a nota?",
+  "o": [
+   "A confiança no governo",
+   "O peso do papel",
+   "A cor da tinta",
+   "O tamanho da nota"
+  ],
+  "a": 0,
+  "e": "É **a confiança em quem emite a nota**, em geral o governo.\n• **Na China:** as notas valiam porque o governo as aceitava para pagar impostos.\n• **Quando a confiança acaba:** ninguém quer a nota, e ela vira só papel.\n• **No real:** vale a mesma ideia, com o Banco Central cuidando dessa confiança.",
+  "s": "Banco Central do Brasil, O que é dinheiro",
+  "h": "Pense no que acontece se ninguém acreditar no governo.",
+  "era": 2,
+  "st": "e2s4",
+  "lv": 1
+ }
+]

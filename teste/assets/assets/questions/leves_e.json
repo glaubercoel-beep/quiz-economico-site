@@ -1,0 +1,730 @@
+[
+ {
+  "id": "lv_e5s5_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Um docinho de chocolate das festas de aniversário ganhou esse nome, segundo a versão mais conhecida, na campanha eleitoral de 1945. Qual?",
+  "o": [
+   "Brigadeiro",
+   "Beijinho",
+   "Quindim",
+   "Paçoca"
+  ],
+  "a": 0,
+  "e": "O doce é o **brigadeiro**.\n• **O candidato:** Eduardo Gomes era brigadeiro, um posto alto da Aeronáutica.\n• **A campanha:** conta a tradição que apoiadoras vendiam o docinho para juntar dinheiro para ele.\n• **O resultado:** ele perdeu a eleição de 1945, mas o doce ganhou o Brasil.",
+  "s": "Band Receitas, Qual a origem do brigadeiro; Atlas Obscura, How Did the Brigadeiro Become Popular",
+  "h": "O nome é também um posto alto da Aeronáutica.",
+  "era": 5,
+  "st": "e5s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s5_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Nos anos 1930 e 1940, a TV ainda não tinha chegado ao Brasil. Que aparelho juntava a família na sala para ouvir música, notícias e novelas?",
+  "o": [
+   "Rádio",
+   "Videocassete",
+   "Computador",
+   "Celular"
+  ],
+  "a": 0,
+  "e": "Era o **rádio**.\n• **Época de ouro:** cantores e novelas de rádio paravam o país.\n• **Vargas no ar:** o governo usava o rádio para falar com o povo e criou o programa que virou A Voz do Brasil.\n• **Só depois:** a primeira emissora de TV do Brasil estreou em 1950.",
+  "s": "Agência Brasil, história do rádio no Brasil; FGV CPDOC, A Era Vargas",
+  "h": "Só tinha som, sem imagem.",
+  "era": 5,
+  "st": "e5s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s5_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1942, chegou aos cinemas um personagem brasileiro criado pela Disney, cheio de ginga e com chapéu de palha: o Zé Carioca. Que bicho ele é?",
+  "o": [
+   "Papagaio",
+   "Macaco",
+   "Tatu",
+   "Jacaré"
+  ],
+  "a": 0,
+  "e": "O Zé Carioca é um **papagaio**.\n• **A viagem:** Walt Disney visitou o Brasil em 1941 e a equipe voltou cheia de ideias.\n• **A estreia:** ele apareceu no filme Alô, Amigos.\n• **Boa vizinhança:** durante a guerra, os Estados Unidos queriam ficar mais próximos dos países da América Latina.",
+  "s": "Correio Braziliense, Os 80 anos do Zé Carioca; Gazeta de S.Paulo",
+  "h": "É verde, tem penas e fala bastante.",
+  "era": 5,
+  "st": "e5s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s5_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: foi em 1932, no governo Vargas, que as brasileiras ganharam o direito de votar em todo o país.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O voto feminino entrou no **Código Eleitoral de 1932**.\n• **A data:** a regra saiu em 24/02/1932, dia que virou símbolo dessa conquista.\n• **A luta:** mulheres pediam esse direito havia décadas.\n• **Voto secreto:** o mesmo código também garantiu o segredo do voto.",
+  "s": "Tribunal Superior Eleitoral, Conquista do voto feminino; Código Eleitoral de 1932 (Decreto nº 21.076)",
+  "h": "O mesmo ano trouxe um novo Código Eleitoral.",
+  "era": 5,
+  "st": "e5s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s5_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: quando a CLT foi aprovada, em 1943, ela já garantia o 13º salário no fim do ano.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O 13º salário só virou lei **em 1962**.\n• **Quase 20 anos depois:** a lei foi assinada no governo João Goulart.\n• **O que a CLT juntou:** regras sobre jornada, férias e carteira de trabalho.\n• **Apelido:** a lei de 1962 chama o 13º de gratificação de Natal.",
+  "s": "Planalto, Lei nº 4.090, de 13/07/1962; Decreto-Lei nº 5.452, de 01/05/1943",
+  "h": "Esse dinheirinho de dezembro só chegou nos anos 1960.",
+  "era": 5,
+  "st": "e5s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s6_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O plano dos Estados Unidos contra a crise dos anos 1930 se chamava New Deal. O que essas palavras em inglês querem dizer?",
+  "o": [
+   "Novo acordo",
+   "Nova moeda",
+   "Velho amigo",
+   "Dia de sorte"
+  ],
+  "a": 0,
+  "e": "New Deal quer dizer **novo acordo**.\n• **A promessa:** um novo trato entre o governo e o povo para sair da crise.\n• **Na prática:** obras públicas, empregos e regras para os bancos.\n• **Do baralho:** em inglês, 'deal' também é a rodada de cartas, como quem dá as cartas de novo.",
+  "s": "Encyclopaedia Britannica, New Deal",
+  "h": "Pense num trato fechado com aperto de mão.",
+  "era": 5,
+  "st": "e5s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s6_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Segundo a ideia de Keynes, o governo contrata um pedreiro para uma obra, e ele gasta o salário na padaria do bairro. O que acontece?",
+  "o": [
+   "O padeiro também ganha",
+   "O pão some do bairro",
+   "A obra fica de graça",
+   "A padaria precisa fechar"
+  ],
+  "a": 0,
+  "e": "Nesse caso, **o padeiro também ganha**.\n• **Dinheiro que gira:** o gasto de um vira a renda do outro.\n• **Corrente:** o padeiro compra farinha, o moinho contrata gente, e assim por diante.\n• **Na crise:** por isso Keynes defendia obras públicas quando ninguém queria gastar.",
+  "s": "John Maynard Keynes, Teoria Geral do Emprego, do Juro e da Moeda (1936)",
+  "h": "O gasto de uma pessoa vira a renda de outra.",
+  "era": 5,
+  "st": "e5s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s6_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1935, em plena crise, virou febre nos Estados Unidos um jogo de tabuleiro de comprar terrenos e cobrar aluguel. Que versão dele o Brasil conhece?",
+  "o": [
+   "Banco Imobiliário",
+   "Jogo da Vida",
+   "Detetive",
+   "Dominó"
+  ],
+  "a": 0,
+  "e": "É o **Banco Imobiliário**, versão brasileira do Monopoly.\n• **Sucesso na crise:** com pouco dinheiro no bolso, era divertido ficar rico de mentirinha.\n• **Muita venda:** passou de 1 milhão de cópias logo no começo.\n• **No Brasil:** chegou em 1944, com ruas do Rio e de São Paulo.",
+  "s": "EBSCO Research Starters, Monopoly (game); Diário do Nordeste, brinquedos clássicos da Estrela",
+  "h": "Quem para no terreno do outro precisa pagar.",
+  "era": 5,
+  "st": "e5s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s6_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: em 1933, em plena crise, os Estados Unidos acabaram com a Lei Seca e a bebida alcoólica voltou a ser legal.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** A **Lei Seca acabou em 1933**, depois de 13 anos.\n• **Imposto de volta:** a venda legal de bebida rendia dinheiro para o governo.\n• **Emprego:** cervejarias e bares voltaram a contratar.\n• **Crime:** a proibição tinha enriquecido contrabandistas como Al Capone.",
+  "s": "Encyclopaedia Britannica, Prohibition; Arquivo Nacional dos EUA, 21ª Emenda",
+  "h": "Bebida legal também paga imposto, e o governo precisava de dinheiro.",
+  "era": 5,
+  "st": "e5s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s6_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: Roosevelt, o presidente do New Deal, ganhou só uma eleição para presidente dos Estados Unidos.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Roosevelt venceu **quatro eleições** seguidas.\n• **Os anos:** 1932, 1936, 1940 e 1944.\n• **Recorde:** ninguém mais ficou tanto tempo no cargo.\n• **Regra nova:** em 1951, a Constituição de lá passou a permitir no máximo duas eleições por pessoa.",
+  "s": "Encyclopaedia Britannica, Franklin D. Roosevelt; Constituição dos EUA, 22ª Emenda",
+  "h": "Ele passou pela crise dos anos 1930 e quase toda a Segunda Guerra no cargo.",
+  "era": 5,
+  "st": "e5s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s7_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em julho de 1944, gente de 44 países passou três semanas em Bretton Woods combinando as regras do dinheiro. Em que tipo de lugar foi a reunião?",
+  "o": [
+   "Num hotel nas montanhas",
+   "Num navio em alto-mar",
+   "Num estádio de futebol",
+   "Num castelo medieval"
+  ],
+  "a": 0,
+  "e": "Foi **num hotel nas montanhas**, nos Estados Unidos.\n• **Casa cheia:** mais de 700 delegados se espremeram por lá.\n• **Longe do calor:** a região é fresca no verão.\n• **O que saiu dali:** o FMI e o Banco Mundial.",
+  "s": "Federal Reserve History, Creation of the Bretton Woods System; Encyclopaedia Britannica, Bretton Woods Conference",
+  "h": "Os convidados precisavam de muitos quartos para dormir.",
+  "era": 5,
+  "st": "e5s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s7_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O FMI, criado em 1944, ajuda países que ficam sem dólares para pagar as contas lá fora. O que quer dizer a letra I da sigla?",
+  "o": [
+   "Internacional",
+   "Imobiliário",
+   "Industrial",
+   "Infantil"
+  ],
+  "a": 0,
+  "e": "A sigla quer dizer Fundo Monetário **Internacional**.\n• **Fundo:** é uma vaquinha em que cada país coloca uma parte.\n• **Monetário:** cuida de assuntos de moeda e câmbio.\n• **Muita gente:** começou com cerca de 30 países e passou de 190 membros.",
+  "s": "Fundo Monetário Internacional, IMF Members e About the IMF",
+  "h": "Pense em algo que junta muitos países.",
+  "era": 5,
+  "st": "e5s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s7_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No sistema de 1944, o preço do dólar ficava quase parado. O que isso facilitava para quem vendia café para outro país?",
+  "o": [
+   "Saber quanto ia receber",
+   "Colher café o ano todo",
+   "Vender sem usar navio",
+   "Nunca pagar imposto"
+  ],
+  "a": 0,
+  "e": "Facilitava **saber quanto ia receber**.\n• **Sem susto:** o dólar combinado na venda valia quase o mesmo na hora do pagamento.\n• **Planejar:** com preço previsível, fica mais fácil investir.\n• **Mudou depois:** nos anos 1970, as principais moedas passaram a subir e descer todo dia.",
+  "s": "Federal Reserve History, Creation of the Bretton Woods System",
+  "h": "Se o preço do dólar não muda, dá para fazer a conta antes.",
+  "era": 5,
+  "st": "e5s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s7_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: a reunião de Bretton Woods, em julho de 1944, aconteceu antes de a Segunda Guerra terminar.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** A guerra **só acabou em 1945**.\n• **Pensando no depois:** os Aliados queriam a economia pronta para a paz.\n• **Lição antiga:** o pós-guerra anterior tinha sido uma bagunça de dívidas e crises.\n• **Fim da guerra:** maio de 1945 na Europa e setembro de 1945 com o Japão.",
+  "s": "Encyclopaedia Britannica, Bretton Woods Conference; World War II",
+  "h": "Lembre em que ano a guerra acabou.",
+  "era": 5,
+  "st": "e5s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e5s7_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o euro já existia em 1944 e foi escolhido como a moeda principal do acordo de Bretton Woods.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O euro **só nasceu em 1999**, 55 anos depois.\n• **A escolhida:** a moeda central do acordo foi o dólar.\n• **Notas de euro:** só chegaram ao bolso das pessoas em 2002.\n• **Antes disso:** cada país europeu tinha a sua, como o franco na França e a lira na Itália.",
+  "s": "Banco Central Europeu, História do euro; Federal Reserve History",
+  "h": "Em 1944, a França usava o franco e a Itália usava a lira.",
+  "era": 5,
+  "st": "e5s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s1_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Além de dinheiro, o Plano Marshall mandou navios cheios para a Europa destruída pela guerra. O que eles levavam?",
+  "o": [
+   "Comida, combustível e máquinas",
+   "Ouro, joias e obras de arte",
+   "Fantasias, confetes e serpentinas",
+   "Videogames e televisores"
+  ],
+  "a": 0,
+  "e": "Levavam **comida, combustível e máquinas**.\n• **Primeiro, a fome:** trigo e outros alimentos chegaram logo no começo.\n• **Depois, o trabalho:** tratores e máquinas ajudaram a produzir de novo.\n• **Tamanho:** foram cerca de 13 bilhões de dólares em quatro anos.",
+  "s": "Fundação George C. Marshall, History of the Marshall Plan; Arquivo Nacional dos EUA",
+  "h": "Pense no que falta depois de uma guerra.",
+  "era": 6,
+  "st": "e6s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s1_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1948, pilotos americanos soltavam sobre Berlim pequenos paraquedas feitos de lenço, com um presente para as crianças. O que vinha pendurado?",
+  "o": [
+   "Balas e chocolates",
+   "Bolas de futebol",
+   "Cadernos e lápis",
+   "Sapatos de couro"
+  ],
+  "a": 0,
+  "e": "Vinham **balas e chocolates**.\n• **A ideia:** o piloto Gail Halvorsen ficou com pena das crianças na cerca do aeroporto.\n• **O sinal:** ele balançava as asas do avião para avisar que era ele.\n• **Cresceu:** até janeiro de 1949, foram cerca de 250 mil paraquedinhas.",
+  "s": "PBS American Experience, The Berlin Airlift; Museu Nacional da Força Aérea dos EUA",
+  "h": "É a parte preferida do saquinho de Cosme e Damião.",
+  "era": 6,
+  "st": "e6s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s1_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Ajudar a Europa também era bom negócio para os Estados Unidos. Por quê?",
+  "o": [
+   "Europeus voltariam a comprar deles",
+   "Eles ganhariam praias na Europa",
+   "A Europa passaria a usar o dólar",
+   "Eles não precisariam mais trabalhar"
+  ],
+  "a": 0,
+  "e": "Porque os **europeus voltariam a comprar** produtos americanos.\n• **Cliente falido não compra:** com a Europa quebrada, as fábricas dos Estados Unidos venderiam menos.\n• **Política:** o plano também buscava conter a influência soviética.\n• **Resultado:** a produção europeia cresceu rápido até 1952.",
+  "s": "Arquivo Nacional dos EUA, Marshall Plan (1948); Encyclopaedia Britannica, Marshall Plan",
+  "h": "Pense no dono da loja que quer ver o freguês com dinheiro.",
+  "era": 6,
+  "st": "e6s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s1_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: a Itália e a Alemanha Ocidental, que tinham lutado contra os Estados Unidos na guerra, também receberam ajuda do Plano Marshall.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Os **antigos inimigos** também foram ajudados.\n• **Lição da outra guerra:** punir demais a Alemanha depois de 1918 tinha dado errado.\n• **Vizinhos ligados:** a Europa não se recuperaria com esses países parados.\n• **Depois:** os dois cresceram muito nos anos 1950.",
+  "s": "Encyclopaedia Britannica, Marshall Plan; Fundação George C. Marshall",
+  "h": "A ideia era levantar a Europa Ocidental inteira.",
+  "era": 6,
+  "st": "e6s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s1_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o Brasil foi o país que mais recebeu dinheiro do Plano Marshall.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O plano era **só para a Europa**.\n• **Nome oficial:** Programa de Recuperação Europeia.\n• **Quem mais recebeu:** o Reino Unido, seguido pela França.\n• **E o Brasil?** Ficou de fora, como o resto da América Latina.",
+  "s": "Fundação George C. Marshall, History of the Marshall Plan; Encyclopaedia Britannica",
+  "h": "Veja no mapa quais cidades a guerra tinha destruído.",
+  "era": 6,
+  "st": "e6s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s2_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O Fusca, um dos carros mais queridos do Brasil, começou a ser fabricado aqui em 1959. Onde ficava o motor dele?",
+  "o": [
+   "Na parte de trás",
+   "No teto",
+   "Debaixo do volante",
+   "No porta-luvas"
+  ],
+  "a": 0,
+  "e": "O motor do Fusca ficava **na parte de trás**.\n• **Mala na frente:** o porta-malas ficava onde os outros carros têm o motor.\n• **Sem água:** o motor era refrigerado a ar, então não tinha radiador.\n• **Época JK:** o governo queria carros feitos no Brasil, com peças daqui.",
+  "s": "Volkswagen do Brasil, história do Fusca; FGV CPDOC, O Brasil de JK",
+  "h": "O porta-malas dele ficava na frente.",
+  "era": 6,
+  "st": "e6s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s2_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1958, no governo JK, a música 'Chega de Saudade', na voz de João Gilberto, lançou um jeito novo e suave de tocar samba. Que estilo é esse?",
+  "o": [
+   "Bossa nova",
+   "Sertanejo",
+   "Axé",
+   "Funk carioca"
+  ],
+  "a": 0,
+  "e": "É a **bossa nova**.\n• **Os pais da ideia:** Tom Jobim, Vinicius de Moraes e João Gilberto.\n• **Clima da época:** o Brasil vivia um momento de otimismo e novidades.\n• **Presidente bossa nova:** JK ganhou até uma música com esse título, de Juca Chaves.",
+  "s": "FGV CPDOC, O Brasil de JK: bossa nova; Instituto Cultural Cravo Albin",
+  "h": "Garota de Ipanema é desse mesmo estilo.",
+  "era": 6,
+  "st": "e6s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s2_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1958, durante o governo JK, o Brasil ganhou sua primeira Copa do Mundo. Que craque de apenas 17 anos brilhou naquele time?",
+  "o": [
+   "Pelé",
+   "Zico",
+   "Romário",
+   "Neymar"
+  ],
+  "a": 0,
+  "e": "Foi **Pelé**.\n• **Na final:** ele fez dois gols na vitória de 5 a 2 sobre a Suécia.\n• **Recorde:** virou o mais jovem campeão do mundo.\n• **Anos dourados:** a taça combinou com o clima de otimismo do Brasil de JK.",
+  "s": "FIFA, Copa do Mundo de 1958; FGV CPDOC, O Brasil de JK",
+  "h": "Ficou conhecido como o Rei do Futebol.",
+  "era": 6,
+  "st": "e6s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s2_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: antes de virar presidente, Juscelino Kubitschek era médico.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** JK **se formou em Medicina** em 1927, em Belo Horizonte.\n• **Infância simples:** nasceu em Diamantina, filho de uma professora.\n• **Carreira:** foi médico da polícia mineira antes da política.\n• **Degraus:** depois virou prefeito de Belo Horizonte e governador de Minas.",
+  "s": "Governo de Minas Gerais, Galeria de governadores: Juscelino Kubitschek",
+  "h": "O primeiro diploma dele não tinha nada a ver com política.",
+  "era": 6,
+  "st": "e6s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s2_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o lema '50 anos em 5' queria dizer que JK pretendia governar o Brasil por 50 anos.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** A promessa era **fazer 50 anos de progresso em 5**.\n• **Por que 5:** era o tempo do mandato de presidente naquela época.\n• **O que entrou:** estradas, usinas, indústrias e a nova capital.\n• **No prazo:** JK entregou o cargo em janeiro de 1961.",
+  "s": "FGV CPDOC, O Brasil de JK: Plano de Metas",
+  "h": "O número 5 era o tamanho do mandato dele.",
+  "era": 6,
+  "st": "e6s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s3_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O ar de Brasília fica muito seco no inverno. O que foi construído junto com a cidade para amenizar o clima e enfeitar a paisagem?",
+  "o": [
+   "Um grande lago artificial",
+   "Uma praia de água salgada",
+   "Um vulcão de mentira",
+   "Uma pista de neve"
+  ],
+  "a": 0,
+  "e": "Foi **um grande lago artificial**, o Paranoá.\n• **Como nasceu:** uma barragem segurou as águas do rio Paranoá em 1959.\n• **Ideia antiga:** já tinha sido sugerida por uma expedição no século XIX.\n• **Lazer:** virou ponto de esporte e passeio dos moradores.",
+  "s": "Correio Braziliense, Uma história do Lago Paranoá; Revista Paranoá (UnB)",
+  "h": "Tem muita água doce e dá para passear de barco.",
+  "era": 6,
+  "st": "e6s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s3_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1963, os preços no Brasil subiram cerca de 80% num só ano. Uma compra que custava 100 no começo do ano foi para quanto?",
+  "o": [
+   "Cerca de 180",
+   "Cerca de 101",
+   "Cerca de 80",
+   "Cerca de 20"
+  ],
+  "a": 0,
+  "e": "Foi para **cerca de 180**.\n• **A conta:** 100 mais 80% de 100, que é 80, dá 180.\n• **No bolso:** quem não teve aumento passou a comprar quase metade.\n• **Comparação:** em 2023, a inflação do ano inteiro foi de 4,62%.",
+  "s": "FGV, IGP-DI de 1963; IBGE, IPCA de 2023",
+  "h": "Some 80 ao valor do começo do ano.",
+  "era": 6,
+  "st": "e6s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s3_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quem nasce no Rio de Janeiro é carioca ou fluminense. E quem nasce em Brasília, a capital inaugurada em 1960, é o quê?",
+  "o": [
+   "Brasiliense",
+   "Brasilino",
+   "Brasiliano",
+   "Brasileirense"
+  ],
+  "a": 0,
+  "e": "Quem nasce em Brasília é **brasiliense**.\n• **Cidade jovem:** antes de 1960, quase ninguém podia dizer isso.\n• **Gente de todo lugar:** os primeiros moradores vieram de vários estados.\n• **Aniversário:** a cidade faz festa em 21 de abril, mesmo dia de Tiradentes.",
+  "s": "IBGE Cidades, Brasília (DF); Dicionário Houaiss",
+  "h": "Rima com paranaense e cearense.",
+  "era": 6,
+  "st": "e6s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s3_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: Brasília, inaugurada em 1960, é Patrimônio Mundial da Unesco.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O título veio **em 1987**.\n• **Muito jovem:** a cidade tinha só 27 anos.\n• **O motivo:** o desenho moderno da cidade e dos prédios.\n• **Boa companhia:** a lista também tem Ouro Preto, Olinda e o centro histórico de Salvador.",
+  "s": "Unesco, Lista do Patrimônio Mundial: Brasília; Iphan",
+  "h": "A arquitetura dela é estudada no mundo todo.",
+  "era": 6,
+  "st": "e6s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s3_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: quando o Brasil cortou três zeros do dinheiro, em 1967, todo mundo ficou mil vezes mais pobre.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Os **preços e os salários também** perderam os três zeros.\n• **Exemplo:** o que custava 5.000 cruzeiros passou a custar 5 cruzeiros novos.\n• **Para que serve:** facilita as contas e as etiquetas.\n• **O que não faz:** cortar zeros, sozinho, não acaba com a inflação.",
+  "s": "Banco Central do Brasil, Museu de Valores: Cruzeiro Novo (1967)",
+  "h": "Os preços também perderam três zeros.",
+  "era": 6,
+  "st": "e6s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s4_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1970, no meio do milagre econômico, o Brasil de Pelé ganhou a Copa do México, a terceira do país. Que título o time conquistou?",
+  "o": [
+   "Tricampeão",
+   "Bicampeão",
+   "Tetracampeão",
+   "Pentacampeão"
+  ],
+  "a": 0,
+  "e": "O Brasil virou **tricampeão**.\n• **As três taças:** 1958, 1962 e 1970.\n• **Na final:** 4 a 1 na Itália.\n• **Propaganda:** o governo militar aproveitou a festa e a música 'Pra frente, Brasil' para melhorar a própria imagem.",
+  "s": "FIFA, Copa do Mundo de 1970; FGV CPDOC, Anos de chumbo e milagre econômico",
+  "h": "É a palavra para quem ganha três vezes.",
+  "era": 6,
+  "st": "e6s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s4_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1972, chegou às ruas do Rio e de São Paulo uma cabine de telefone em forma de ovo, criada pela arquiteta Chu Ming Silveira. Que apelido pegou?",
+  "o": [
+   "Orelhão",
+   "Narigão",
+   "Bocão",
+   "Dedão"
+  ],
+  "a": 0,
+  "e": "O apelido foi **orelhão**.\n• **Por que ovo:** a forma protegia do barulho da rua.\n• **Ficha na mão:** para ligar, era preciso comprar fichas de metal.\n• **Expansão:** a telefonia cresceu muito nos anos 1970 e os aparelhos se espalharam pelo país.",
+  "s": "Band, A história, a poesia e o adeus aos orelhões; A Tarde, primeiro orelhão da Bahia (1972)",
+  "h": "Lembra a parte do corpo que a gente usa para ouvir.",
+  "era": 6,
+  "st": "e6s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s4_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No milagre econômico, muita família levou para casa a primeira TV ou geladeira pagando um pouquinho por mês. Como se chama esse jeito de comprar?",
+  "o": [
+   "A prestação",
+   "À vista",
+   "Por escambo",
+   "No leilão"
+  ],
+  "a": 0,
+  "e": "É comprar **a prestação**.\n• **Carnê:** a loja entregava um bloquinho, e o cliente pagava uma folha por mês.\n• **Mais vendas:** o crédito ajudou a indústria a crescer.\n• **Cuidado:** muitas parcelas pequenas podem virar uma dívida grande.",
+  "s": "FGV CPDOC, Milagre econômico brasileiro; Banco Central do Brasil, Cidadania Financeira",
+  "h": "É o mesmo que parcelar.",
+  "era": 6,
+  "st": "e6s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s4_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: foi em 1972, na época do milagre econômico, que a TV em cores estreou no Brasil.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** A estreia mostrou a **Festa da Uva**, em Caxias do Sul (RS).\n• **O dia:** 19/02/1972.\n• **Artigo de luxo:** no começo, o aparelho em cores era caro, e muita gente assistia na casa do vizinho.\n• **Antes disso:** desde 1950, tudo era em preto e branco.",
+  "s": "Agência Brasil, Primeira transmissão em cores na TV completa 50 anos (2022)",
+  "h": "A Copa de 1970 ainda foi vista em preto e branco pela maioria.",
+  "era": 6,
+  "st": "e6s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s4_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: no milagre econômico, a riqueza cresceu e foi dividida igualmente entre todos os brasileiros.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O país cresceu, mas a **renda ficou concentrada**.\n• **Os números:** os censos de 1960 e 1970 mostraram aumento da desigualdade.\n• **Quem ganhou mais:** a parcela mais rica da população.\n• **Debate:** economistas discutiram por anos as causas disso.",
+  "s": "IBGE, Censos de 1960 e 1970; Albert Fishlow, Brazilian Size Distribution of Income (1972)",
+  "h": "Pense se o bolo foi repartido em fatias iguais.",
+  "era": 6,
+  "st": "e6s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s5_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "As notas de dólar ganharam um apelido no Brasil por causa da cor. Qual?",
+  "o": [
+   "Verdinhas",
+   "Azulzinhas",
+   "Amarelinhas",
+   "Roxinhas"
+  ],
+  "a": 0,
+  "e": "O apelido é **verdinhas**.\n• **Tinta verde:** o verso das notas é verde desde o século XIX.\n• **Fama mundial:** o dólar é a moeda mais usada no comércio entre países.\n• **Sem ouro:** desde 1971, ninguém mais troca essas notas por ouro no governo americano.",
+  "s": "Tesouro dos EUA, Bureau of Engraving and Printing: história da moeda; Federal Reserve",
+  "h": "É a cor da folha de alface.",
+  "era": 6,
+  "st": "e6s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s5_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Num domingo à noite, em 15/08/1971, o presidente Nixon anunciou que o dólar não seria mais trocado por ouro. Como ele deu a notícia?",
+  "o": [
+   "Num discurso na TV",
+   "Num bilhete anônimo",
+   "Numa carta em garrafa",
+   "Num show de rock"
+  ],
+  "a": 0,
+  "e": "Foi **num discurso na TV**.\n• **Domingo de propósito:** os mercados estavam fechados.\n• **Susto geral:** países aliados não foram avisados antes.\n• **Era temporário:** ele disse que a troca ficaria suspensa por um tempo, mas ela nunca voltou.",
+  "s": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold",
+  "h": "As famílias americanas estavam no sofá da sala.",
+  "era": 6,
+  "st": "e6s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s5_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O parque da Disney na Flórida abriu em 1971, mesmo ano em que o dólar se soltou do ouro. Se o dólar sobe, o que acontece com essa viagem para o brasileiro?",
+  "o": [
+   "Fica mais cara",
+   "Fica mais barata",
+   "Fica de graça",
+   "Fica mais curta"
+  ],
+  "a": 0,
+  "e": "A viagem **fica mais cara**.\n• **Tudo em dólar:** ingresso, hotel e lanche são cobrados na moeda de lá.\n• **A conta:** com o dólar a 5 reais, um lanche de 10 dólares sai por 50 reais.\n• **Sobe e desce:** desde os anos 1970, o preço das principais moedas muda todo dia.",
+  "s": "Banco Central do Brasil, Câmbio; Walt Disney World, inauguração em 01/10/1971",
+  "h": "Cada dólar vai pedir mais reais.",
+  "era": 6,
+  "st": "e6s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s5_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: mesmo depois de 1971, os Estados Unidos continuaram guardando toneladas de ouro num forte militar.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O lugar é o famoso **Fort Knox**.\n• **Quanto:** cerca de 4.580 toneladas, perto da metade do ouro do governo americano.\n• **Segurança:** tem paredes reforçadas e uma porta de cofre de cerca de 18 toneladas.\n• **Fama:** até James Bond já passou por lá no cinema.",
+  "s": "Casa da Moeda dos EUA (U.S. Mint), Fort Knox Bullion Depository",
+  "h": "O ouro parou de ser trocado, mas não sumiu.",
+  "era": 6,
+  "st": "e6s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s5_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: em 1971, quando acabou a troca por ouro, as notas de dólar perderam a validade e viraram papel velho.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** As notas **continuaram valendo** normalmente.\n• **O que mudou:** governos estrangeiros não podiam mais trocar dólares por ouro.\n• **O que segura o valor:** a confiança na economia e no governo que emite a moeda.\n• **Igual ao real:** a nossa moeda também não é trocada por ouro.",
+  "s": "Federal Reserve History, Nixon Ends Convertibility of US Dollars to Gold; Federal Reserve",
+  "h": "Pense se o dólar sumiu do mundo depois disso.",
+  "era": 6,
+  "st": "e6s5",
+  "lv": 1
+ }
+]
