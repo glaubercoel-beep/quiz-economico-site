@@ -1,0 +1,730 @@
+[
+ {
+  "id": "lv_e6s6_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O petróleo não serve só para fazer gasolina. Qual destas coisas de casa também costuma ser feita a partir dele?",
+  "o": [
+   "Sacola plástica",
+   "Panela de barro",
+   "Colher de pau",
+   "Copo de vidro"
+  ],
+  "a": 0,
+  "e": "É a **sacola plástica**.\n• **Do poço à sacola:** uma parte do petróleo vira matéria-prima para fabricar plástico.\n• **Tem mais:** tinta, asfalto e até tecido de roupa podem vir do petróleo.\n• **Por isso doeu:** quando o barril disparou nos anos 1970, muita coisa além da gasolina ficou mais cara.",
+  "s": "Petrobras, derivados do petróleo; Britannica, Petrochemical",
+  "h": "Pense no material: barro, madeira, vidro ou plástico?",
+  "era": 6,
+  "st": "e6s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s6_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Para economizar gasolina na crise de 1973, a Holanda proibiu os carros nas ruas aos domingos. O que muita gente foi fazer nas estradas vazias?",
+  "o": [
+   "Andar de bicicleta",
+   "Plantar milho",
+   "Pousar avião",
+   "Vender carro"
+  ],
+  "a": 0,
+  "e": "Muita gente foi **andar de bicicleta**.\n• **Domingo sem carro:** a regra começou em 04/11/1973.\n• **Festa na pista:** teve gente a pé e até de patins nas rodovias.\n• **O motivo:** o país estava entre os alvos do embargo de petróleo e precisava poupar combustível.",
+  "s": "CVCE, Car-free Sunday in the Netherlands due to the oil crisis (1973)",
+  "h": "Tem duas rodas e não gasta uma gota de gasolina.",
+  "era": 6,
+  "st": "e6s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s6_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Nos anos 1970, com a gasolina cara, o Brasil baixou a velocidade máxima nas rodovias para gastar menos combustível. Qual era o limite?",
+  "o": [
+   "80 km/h",
+   "20 km/h",
+   "150 km/h",
+   "200 km/h"
+  ],
+  "a": 0,
+  "e": "O limite era de **80 km/h**.\n• **A ideia:** em velocidade muito alta, o carro bebe mais combustível.\n• **Outra medida:** postos de gasolina chegaram a fechar nos fins de semana.\n• **Depois:** com o tempo, a lei voltou a permitir velocidades maiores nas estradas.",
+  "s": "Correio do Estado, Parados no tempo (16/04/2010); Assembleia Legislativa de São Paulo, indicação de 2000",
+  "h": "Nem devagar quase parando, nem correndo como na Fórmula 1.",
+  "era": 6,
+  "st": "e6s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s6_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: nos anos 1980, o carro a álcool costumava dar trabalho para ligar nas manhãs frias.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O álcool demora mais a virar vapor **no frio**, e o motor custava a pegar.\n• **O truque:** um tanquinho com um pouco de gasolina ajudava na partida.\n• **O ritual:** puxar o afogador e esperar o motor esquentar antes de sair.\n• **De onde veio:** o carro a álcool ganhou força depois dos choques do petróleo.",
+  "s": "Revista Pesquisa Fapesp, Economia de álcool (junho de 2012); Vrum, sistemas de partida a frio",
+  "h": "Pergunte a quem teve um carro desses no inverno.",
+  "era": 6,
+  "st": "e6s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s6_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o petróleo é feito principalmente de ossos de dinossauro.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Ele vem principalmente de **seres minúsculos** que viviam na água.\n• **A receita:** esses restos foram cobertos por lama e areia no fundo de mares e lagos.\n• **O forno:** calor e pressão, durante milhões de anos, fizeram o resto.\n• **Por isso é limitado:** a natureza leva tempo demais para fazer mais petróleo.",
+  "s": "U.S. Energy Information Administration, Oil and petroleum products explained; Petrobras",
+  "h": "A origem é bem menor do que um dinossauro.",
+  "era": 6,
+  "st": "e6s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s7_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em janeiro de 1985, em plena crise da dívida, o Rio de Janeiro recebeu um festival de música gigante, com a banda Queen. Qual?",
+  "o": [
+   "Rock in Rio",
+   "Lollapalooza",
+   "Festa do Peão",
+   "Carnatal"
+  ],
+  "a": 0,
+  "e": "Foi o primeiro **Rock in Rio**.\n• **Dez dias de show:** de 11 a 20/01/1985.\n• **Momento famoso:** o público cantou junto com o Queen a música 'Love of My Life'.\n• **O contraste:** a economia ia mal, mas o Brasil entrava na rota dos grandes shows.",
+  "s": "Rock in Rio, história do festival; Memória Globo, Rock in Rio 1985",
+  "h": "O nome mistura um estilo de música com a cidade.",
+  "era": 6,
+  "st": "e6s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s7_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quem faz um empréstimo novo só para pagar o antigo está fazendo o quê com a dívida, na expressão popular?",
+  "o": [
+   "Rolando a dívida",
+   "Assando a dívida",
+   "Lavando a dívida",
+   "Pescando a dívida"
+  ],
+  "a": 0,
+  "e": "Está **rolando a dívida**.\n• **Como funciona:** a conta não some, só é empurrada para a frente.\n• **O perigo:** se os juros sobem, a dívida cresce em vez de diminuir.\n• **Nos anos 1980:** países da América Latina, como o Brasil, viveram isso com os bancos estrangeiros.",
+  "s": "FGV CPDOC, crise da dívida externa; Banco Central do Brasil, Caderno de Educação Financeira",
+  "h": "Pense numa bola que vai sendo empurrada.",
+  "era": 6,
+  "st": "e6s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s7_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quem deixa de pagar as contas fica com o 'nome sujo' na praça. Nos anos 1980, o que acontecia com um país que parava de pagar a dívida?",
+  "o": [
+   "Ninguém queria emprestar mais",
+   "Ganhava um desconto na hora",
+   "Virava dono do banco",
+   "Recebia um prêmio"
+  ],
+  "a": 0,
+  "e": "**Ninguém queria emprestar mais** para ele, ou só emprestava bem caro.\n• **Igual ao crediário:** quem não paga perde a confiança da loja.\n• **O efeito:** sem dinheiro de fora, faltava dólar para importar.\n• **A saída:** era preciso sentar com os credores e renegociar.",
+  "s": "FDIC, History of the Eighties, The LDC Debt Crisis; FGV CPDOC",
+  "h": "O que faz a loja com quem não paga o carnê?",
+  "era": 6,
+  "st": "e6s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s7_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: em dezembro de 2005, o Brasil anunciou que pagaria adiantado tudo o que devia ao FMI.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Foram cerca de **15,5 bilhões de dólares**.\n• **A data:** o anúncio saiu em 13/12/2005.\n• **Dois anos antes:** a dívida só venceria até o fim de 2007.\n• **Virada:** nos anos 1980 e 1990, o país tinha pedido socorro ao FMI várias vezes.",
+  "s": "FMI, Press Release 05/275 (13/12/2005); IstoÉ Dinheiro (21/12/2005)",
+  "h": "Nessa época, o país já tinha juntado mais dólares.",
+  "era": 6,
+  "st": "e6s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e6s7_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: os anos 1980 são chamados de 'década perdida' porque o Brasil perdeu as Copas de 1982 e 1986.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O apelido vem da **economia**, que quase não cresceu por pessoa.\n• **O motivo:** dívida externa alta e preços subindo sem parar.\n• **Não foi só aqui:** o nome vale para boa parte da América Latina.\n• **No futebol:** o Brasil perdeu mesmo aquelas duas Copas, mas o apelido não tem nada a ver com isso.",
+  "s": "Cepal, a década perdida na América Latina; Ipeadata, PIB per capita",
+  "h": "O problema estava no bolso, não no gramado.",
+  "era": 6,
+  "st": "e6s7",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s1_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Antes do Plano Cruzado, os preços mudavam o tempo todo. O que o funcionário do mercado usava para remarcar os produtos na prateleira?",
+  "o": [
+   "Maquininha de etiquetas",
+   "Máquina de costura",
+   "Aplicativo de celular",
+   "Forno de pizza"
+  ],
+  "a": 0,
+  "e": "Era a **maquininha de etiquetas**.\n• **O barulhinho:** o 'clec-clec' dela avisava que o preço estava subindo.\n• **Etiqueta sobre etiqueta:** um mesmo produto podia ter várias, uma colada na outra.\n• **Em 1986:** com os preços congelados, a maquininha teve de parar por um tempo.",
+  "s": "Jornal da Band, 30 anos do Plano Real; Diário do Nordeste, Há risco de retorno da hiperinflação?",
+  "h": "Ela cola um papelzinho com o preço.",
+  "era": 7,
+  "st": "e7s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s1_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Imagine que o governo proíbe a padaria de subir o preço do pão, mas a farinha fica mais cara. O que o padeiro tende a fazer?",
+  "o": [
+   "Fazer menos pão",
+   "Fazer pão em dobro",
+   "Dar pão de graça",
+   "Baixar o preço"
+  ],
+  "a": 0,
+  "e": "Ele tende a **fazer menos pão**.\n• **A conta não fecha:** ninguém gosta de vender com prejuízo.\n• **O resultado:** o preço fica parado, mas a prateleira esvazia.\n• **Foi assim em 1986:** no congelamento do Plano Cruzado, faltaram carne, leite e outros produtos.",
+  "s": "FGV CPDOC, Plano Cruzado; IstoÉ Dinheiro, Como era a vida antes do Plano Real",
+  "h": "Pense no que você faria se cada pão desse prejuízo.",
+  "era": 7,
+  "st": "e7s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s1_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1986, ano do Plano Cruzado, muita gente foi para o quintal tentar ver um cometa que passa perto da Terra a cada 76 anos, mais ou menos. Qual?",
+  "o": [
+   "Halley",
+   "Saturno",
+   "Apolo",
+   "Titanic"
+  ],
+  "a": 0,
+  "e": "Era o cometa **Halley**.\n• **Decepção:** em 1986 ele passou longe, e quase ninguém viu direito a olho nu.\n• **Virou moda:** teve camiseta, brinquedo e música sobre o cometa.\n• **Próxima visita:** ele deve voltar por volta de 2061.",
+  "s": "NASA Science, 1P/Halley; Observatório Nacional",
+  "h": "Tem o nome de um astrônomo inglês e começa com H.",
+  "era": 7,
+  "st": "e7s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s1_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: em 1986, algumas notas de cruzeiro ganharam um carimbo com o valor na moeda nova, o cruzado.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O Banco Central mandou **carimbar notas de cruzeiro** em vez de esperar as novas.\n• **A conta:** 1.000 cruzeiros viraram 1 cruzado.\n• **Exemplo:** a nota de 10 mil cruzeiros passou a valer 10 cruzados.\n• **Por quê:** fabricar dinheiro novo para o país inteiro leva tempo.",
+  "s": "Banco Central do Brasil, Resolução nº 1.100/1986; Numista, 10 Cruzados",
+  "h": "Trocar todo o dinheiro do país de um dia para o outro é difícil.",
+  "era": 7,
+  "st": "e7s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s1_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: os 'fiscais do Sarney', que vigiavam os preços em 1986, eram funcionários contratados com salário do governo.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Eram **consumidores comuns**, que faziam isso por conta própria.\n• **Tabela na mão:** eles comparavam a etiqueta com a lista oficial de preços.\n• **No peito:** muitos usavam um broche com a frase 'Eu sou fiscal do Sarney'.\n• **Denúncia:** loja que aumentava o preço podia ser multada e até fechada.",
+  "s": "FGV CPDOC, Plano Cruzado; Unimontes, revista Economia e Políticas Públicas",
+  "h": "Podia ser a sua avó, com a lista de compras na mão.",
+  "era": 7,
+  "st": "e7s1",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s2_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No fim dos anos 1980, os preços subiam quase todo dia. O que muitas famílias faziam assim que recebiam o salário?",
+  "o": [
+   "A compra do mês inteiro",
+   "Uma viagem ao exterior",
+   "Um passeio no parque",
+   "Uma doação ao banco"
+  ],
+  "a": 0,
+  "e": "Corriam para fazer **a compra do mês inteiro**.\n• **A pressa:** dias depois, o mesmo dinheiro já comprava menos.\n• **Dois carrinhos:** arroz, óleo e sabão iam para o estoque de casa.\n• **Sonho da época:** um freezer, para guardar bastante carne.",
+  "s": "IstoÉ Dinheiro, Como era a vida antes do Plano Real; Jornal do Comércio (julho de 2024)",
+  "h": "Era uma corrida até o supermercado.",
+  "era": 7,
+  "st": "e7s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s2_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A nota de 50 cruzados novos, de 1989, homenageava o poeta mineiro que escreveu 'No meio do caminho tinha uma pedra'. Quem é ele?",
+  "o": [
+   "Carlos Drummond de Andrade",
+   "João Cabral de Melo Neto",
+   "Vinicius de Moraes",
+   "Monteiro Lobato"
+  ],
+  "a": 0,
+  "e": "É **Carlos Drummond de Andrade**.\n• **Mineiro de Itabira:** ele nasceu em 1902 e morreu em 1987, dois anos antes da nota.\n• **Poeta no bolso:** o dinheiro da época também homenageou Cecília Meireles e Machado de Assis.\n• **Durou pouco:** em março de 1990, a moeda do país mudou de novo.",
+  "s": "Banco Central do Brasil, Resolução nº 1.565/1989; Numista, 50 Cruzados Novos",
+  "h": "Ele tem uma estátua sentada num banco em Copacabana.",
+  "era": 7,
+  "st": "e7s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s2_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1988, entre os planos Bresser e Verão, o Brasil parou para descobrir quem matou a vilã da novela 'Vale Tudo'. Quem era ela?",
+  "o": [
+   "Odete Roitman",
+   "Dona Florinda",
+   "Emília",
+   "Cuca"
+  ],
+  "a": 0,
+  "e": "Era **Odete Roitman**, vivida por Beatriz Segall.\n• **O mistério:** o país inteiro fez apostas sobre quem era o assassino.\n• **A resposta:** o último capítulo, em janeiro de 1989, mostrou que foi Leila.\n• **No mesmo mês:** em janeiro de 1989, o governo lançou o Plano Verão.",
+  "s": "Memória Globo, Vale Tudo (1988)",
+  "h": "Rica, chique e muito malvada.",
+  "era": 7,
+  "st": "e7s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s2_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: foi a Constituição de 1988 que permitiu aos jovens de 16 e 17 anos votar, se quiserem.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Aos 16 e 17 anos, o voto é um **direito, sem obrigação**.\n• **Estreia para presidente:** esses jovens puderam votar na eleição de 1989.\n• **Quem é obrigado:** em geral, quem tem de 18 a 70 anos.\n• **Também livre:** o voto é opcional para quem tem mais de 70 anos e para quem não sabe ler.",
+  "s": "Constituição Federal de 1988, art. 14; Tribunal Superior Eleitoral",
+  "h": "Para eles, ir às urnas é uma escolha.",
+  "era": 7,
+  "st": "e7s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s2_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o cruzado novo, criado em janeiro de 1989, foi o dinheiro dos brasileiros por mais de 20 anos.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Ele durou só **pouco mais de um ano**.\n• **O fim:** em março de 1990, a moeda voltou a se chamar cruzeiro.\n• **Troca-troca:** de 1986 a 1994, o Brasil teve cinco moedas: cruzado, cruzado novo, cruzeiro, cruzeiro real e real.\n• **O campeão recente:** o real, que circula desde 1994.",
+  "s": "Banco Central do Brasil, Síntese dos padrões monetários brasileiros",
+  "h": "Naquela época, o dinheiro mudava de nome a toda hora.",
+  "era": 7,
+  "st": "e7s2",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s3_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O Plano Collor mexeu com a caderneta de poupança. Para que as famílias usavam a poupança?",
+  "o": [
+   "Guardar dinheiro no banco",
+   "Anotar receitas de bolo",
+   "Pagar multa de trânsito",
+   "Marcar consulta médica"
+  ],
+  "a": 0,
+  "e": "Para **guardar dinheiro no banco**, rendendo um pouquinho todo mês.\n• **O nome:** antigamente, os depósitos eram anotados numa caderneta de papel.\n• **Sonhos guardados:** casa própria, casamento e estudo dos filhos.\n• **Por isso o susto:** em 1990, boa parte desse dinheiro ficou presa por 18 meses.",
+  "s": "Caixa Econômica Federal, história da poupança; Lei nº 8.024/1990",
+  "h": "É como um cofrinho, só que fora de casa.",
+  "era": 7,
+  "st": "e7s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s3_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1992, estudantes foram às ruas pedir o impeachment do presidente Collor e ficaram conhecidos como 'caras-pintadas'. Que cores mais usavam no rosto?",
+  "o": [
+   "Verde e amarelo",
+   "Rosa e roxo",
+   "Laranja e cinza",
+   "Azul e marrom"
+  ],
+  "a": 0,
+  "e": "Usavam **verde e amarelo**, as cores da bandeira.\n• **O movimento:** teve passeatas em várias cidades em agosto e setembro de 1992.\n• **O preto também:** alguns pintavam o rosto de preto, em sinal de protesto.\n• **O desfecho:** a Câmara autorizou o processo em 29/09/1992, e Collor renunciou em 29/12/1992.",
+  "s": "Memória Globo, Impeachment de Collor; Agência Senado",
+  "h": "Pense na camisa da seleção.",
+  "era": 7,
+  "st": "e7s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s3_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Em 1990, de um dia para o outro, muita gente ficou sem poder usar o dinheiro do banco. O que aconteceu com as vendas das lojas?",
+  "o": [
+   "Caíram",
+   "Dobraram",
+   "Triplicaram",
+   "Nem mudaram"
+  ],
+  "a": 0,
+  "e": "As vendas **caíram**.\n• **É simples:** sem dinheiro na mão, o cliente não compra.\n• **Efeito dominó:** a loja vende menos, a fábrica produz menos e o emprego diminui.\n• **No ano:** em 1990, a economia brasileira encolheu cerca de 4%.",
+  "s": "IBGE, Contas Nacionais; FGV CPDOC, Plano Collor",
+  "h": "Cliente sem dinheiro entra na loja só para olhar.",
+  "era": 7,
+  "st": "e7s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s3_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: no Plano Collor, quem tinha notas de dinheiro na carteira ou em casa pôde continuar usando.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O bloqueio pegou o dinheiro **que estava no banco**.\n• **Uma por uma:** a nota de cruzado novo valia o mesmo que a de cruzeiro.\n• **As duas juntas:** por um tempo, as notas antigas e as novas circularam lado a lado.\n• **Ironia:** em 1990, o dinheiro do colchão ficou mais à mão que o da poupança.",
+  "s": "Lei nº 8.024/1990, arts. 1º a 6º",
+  "h": "O bloqueio foi feito nas contas e aplicações.",
+  "era": 7,
+  "st": "e7s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s3_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: em março de 1990, os brasileiros viram a poupança bloqueada pelo aplicativo do banco no celular.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** O telefone celular **nem tinha estreado** no Brasil.\n• **A estreia:** foi no Rio de Janeiro, em dezembro de 1990.\n• **Tijolão:** os primeiros aparelhos eram enormes, caros e só faziam ligação.\n• **Como era então:** o jeito era ver as notícias na TV e enfrentar fila na agência.",
+  "s": "Band, 35 anos da chegada do 1º celular ao Brasil (10/12/2025); Mobile Time, Museu Móvel",
+  "h": "Pense em como era um telefone naquele tempo.",
+  "era": 7,
+  "st": "e7s3",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s4_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Para passear na Argentina ou no Uruguai, países do Mercosul, o brasileiro pode deixar o passaporte em casa. Que documento ele pode levar no lugar?",
+  "o": [
+   "Carteira de identidade",
+   "Conta de luz",
+   "Cartão do ônibus",
+   "Certidão de casamento"
+  ],
+  "a": 0,
+  "e": "Pode levar a **carteira de identidade**.\n• **Facilidade:** é um acordo entre os países do bloco e alguns vizinhos.\n• **Atenção:** o documento precisa estar em bom estado e com foto parecida com você.\n• **Não serve:** a carteira de motorista não substitui a identidade nessa viagem.",
+  "s": "Mercosul, documentos de viagem; Ministério das Relações Exteriores, Portal Consular",
+  "h": "É aquela que tem foto, impressão digital e número.",
+  "era": 7,
+  "st": "e7s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s4_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O nome Mercosul, bloco criado em 1991, é um apelido curto. O que ele quer dizer?",
+  "o": [
+   "Mercado Comum do Sul",
+   "Mercearia do Sul",
+   "Mercúrio do Sul",
+   "Mercado do Sultão"
+  ],
+  "a": 0,
+  "e": "Quer dizer **Mercado Comum do Sul**.\n• **A ideia:** facilitar o comércio entre países vizinhos.\n• **Em espanhol:** nos vizinhos, o nome é Mercosur.\n• **Símbolo:** a bandeira traz as estrelas do Cruzeiro do Sul.",
+  "s": "Mercosul, Tratado de Assunção (26/03/1991)",
+  "h": "Junte o começo de 'mercado' com um ponto cardeal.",
+  "era": 7,
+  "st": "e7s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s4_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "As placas de carro do padrão Mercosul são brancas e têm uma faixa colorida no alto, com o nome do país. De que cor é a faixa?",
+  "o": [
+   "Azul",
+   "Rosa",
+   "Amarela",
+   "Laranja"
+  ],
+  "a": 0,
+  "e": "A faixa é **azul**.\n• **No Brasil:** as novas placas começaram a aparecer em 2018, no Rio de Janeiro.\n• **Letras e números misturados:** a placa brasileira tem 4 letras e 3 números.\n• **Vizinhos também:** Argentina, Uruguai e Paraguai usam placas no mesmo estilo.",
+  "s": "Ministério dos Transportes, Placa Mercosul; Contran, Resolução nº 969/2022",
+  "h": "É a cor do céu em dia de sol.",
+  "era": 7,
+  "st": "e7s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s4_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: o guarani, uma língua indígena, é reconhecido como um dos idiomas do Mercosul.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** O bloco reconheceu o guarani em **2006**, ao lado do português e do espanhol.\n• **No Paraguai:** ele é língua oficial, e a maioria da população fala.\n• **No dinheiro também:** a moeda paraguaia se chama guarani.\n• **Você fala um pouco:** 'mingau' e 'capim' vêm do tupi, língua da mesma família.",
+  "s": "Mercosul, Conselho do Mercado Comum, decisão de 2006 sobre o guarani; Parlamento do Mercosul, Recomendação 01/2009",
+  "h": "No Paraguai, muita gente fala essa língua em casa.",
+  "era": 7,
+  "st": "e7s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s4_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: a abertura comercial de 1990 proibiu os brasileiros de comprar produtos feitos em outros países.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Foi o contrário: ficou **mais fácil importar**.\n• **Antes:** muitos produtos estrangeiros eram proibidos ou caríssimos.\n• **Depois:** carros, brinquedos e eletrônicos de fora encheram as lojas.\n• **O outro lado:** as fábricas brasileiras tiveram de disputar clientes com o mundo.",
+  "s": "Ipea, a abertura comercial brasileira nos anos 1990; FGV CPDOC",
+  "h": "Abrir a porta é deixar entrar.",
+  "era": 7,
+  "st": "e7s4",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s5_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quando o real nasceu, em 1994, existia uma notinha verde de R$ 1. Que bicho aparecia nela?",
+  "o": [
+   "Beija-flor",
+   "Cachorro",
+   "Galinha",
+   "Jacaré"
+  ],
+  "a": 0,
+  "e": "Era o **beija-flor**.\n• **Na cena:** ele aparece alimentando os filhotes no ninho.\n• **Adeus, notinha:** ela deixou de ser fabricada em 2005, e a moeda de R$ 1 tomou o lugar.\n• **Homenagem:** em 2019, uma moeda comemorativa trouxe o beija-flor de volta.",
+  "s": "Banco Central do Brasil, Cédulas do real; Folha de Pernambuco, Plano Real",
+  "h": "É pequenino, voa parado no ar e adora flores.",
+  "era": 7,
+  "st": "e7s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s5_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "No começo do Plano Real, dava para comprar um quilo de uma carne por cerca de R$ 1, e ela virou símbolo do plano. Qual?",
+  "o": [
+   "Frango",
+   "Camarão",
+   "Picanha",
+   "Bacalhau"
+  ],
+  "a": 0,
+  "e": "Foi o **frango**.\n• **Prato cheio:** com os preços mais calmos, muitas famílias passaram a comer mais carne.\n• **Outro símbolo:** o iogurte também entrou no carrinho de mais gente.\n• **O segredo:** sem a inflação corroendo o salário, o dinheiro durava até o fim do mês.",
+  "s": "B3 Bora Investir, Dólar a R$ 1; Canal Rural, Consumo de carne de frango dobra no país",
+  "h": "Essa carne tem asa, coxa e sobrecoxa.",
+  "era": 7,
+  "st": "e7s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s5_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "O real começou a circular em 01/07/1994. Dezesseis dias depois, o Brasil comemorou outra coisa: o tetra na Copa do Mundo. Em que país foi essa Copa?",
+  "o": [
+   "Estados Unidos",
+   "Japão",
+   "Alemanha",
+   "África do Sul"
+  ],
+  "a": 0,
+  "e": "Foi nos **Estados Unidos**.\n• **Nos pênaltis:** a final contra a Itália terminou 0 a 0, e o Brasil venceu nos pênaltis.\n• **Os craques:** Romário e Bebeto comandaram o ataque.\n• **Mês inesquecível:** moeda nova no bolso e taça na mão, tudo em julho de 1994.",
+  "s": "FIFA, Copa do Mundo de 1994; Banco Central do Brasil, Plano Real",
+  "h": "É o país do dólar.",
+  "era": 7,
+  "st": "e7s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s5_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: a moedinha de 1 centavo do real não é mais fabricada, mas continua valendo.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** Ela sumiu do troco, mas **ainda é dinheiro**.\n• **Parou por quê:** fabricar cada uma custava mais do que 1 centavo.\n• **Quando:** a produção foi suspensa em meados dos anos 2000.\n• **Onde estão:** mais de 3 bilhões delas ficaram em gavetas, cofrinhos e bolsos.",
+  "s": "Banco Central do Brasil; A Tarde, Brasileiros têm quase R$ 32 milhões em moedas de 1 centavo",
+  "h": "Pense naquela moedinha esquecida na gaveta.",
+  "era": 7,
+  "st": "e7s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s5_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: quando o real foi lançado, em 1994, já existia a nota de R$ 200.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** A nota de R$ 200 só chegou **em 2020**.\n• **No começo:** as notas eram de R$ 1, R$ 5, R$ 10, R$ 50 e R$ 100.\n• **Depois:** as de R$ 2 e de R$ 20 vieram nos anos 2000.\n• **O bicho:** a de R$ 200 traz o lobo-guará, um animal do Cerrado.",
+  "s": "Banco Central do Brasil, Cédulas do real",
+  "h": "Lembre quando você viu a nota do lobo-guará pela primeira vez.",
+  "era": 7,
+  "st": "e7s5",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s6_01",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Quando alguém finalmente entende uma coisa, a gente diz que 'caiu a ficha'. De que aparelho veio essa expressão?",
+  "o": [
+   "Do telefone público",
+   "Da geladeira",
+   "Da máquina de lavar",
+   "Do rádio de pilha"
+  ],
+  "a": 0,
+  "e": "Veio **do telefone público**, o famoso orelhão.\n• **Como era:** a ficha de metal caía dentro do aparelho quando a ligação era atendida.\n• **Quem cuidava:** as companhias de telefone do governo, vendidas em 1998.\n• **Depois:** o cartão telefônico foi aposentando a ficha nos anos 1990.",
+  "s": "Diário do Nordeste, Como o orelhão marcou gerações no Ceará; Diário do Rio, Quando a ficha caía",
+  "h": "Ficava na calçada e servia para ligar para alguém.",
+  "era": 7,
+  "st": "e7s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s6_02",
+  "cat": "historia",
+  "dif": 1,
+  "q": "A Vale, privatizada em 1997, tira da terra muito minério de ferro. Que material usado em carros, pontes e geladeiras é feito com ele?",
+  "o": [
+   "Aço",
+   "Vidro",
+   "Borracha",
+   "Papelão"
+  ],
+  "a": 0,
+  "e": "É o **aço**.\n• **A receita:** o minério de ferro vai ao forno com carvão e vira aço nas siderúrgicas.\n• **Está em casa:** fogão, panela, talher e portão costumam ter aço.\n• **Vai longe:** a China é a maior compradora do minério de ferro brasileiro.",
+  "s": "Instituto Aço Brasil, processo siderúrgico; Vale, minério de ferro",
+  "h": "É um metal forte, usado até em faca de cozinha.",
+  "era": 7,
+  "st": "e7s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s6_03",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Nos anos 1990, muita gente começou a ouvir a palavra 'estatal' no jornal. O que é uma empresa estatal?",
+  "o": [
+   "Uma empresa do governo",
+   "Uma empresa de estátuas",
+   "Uma loja de bairro",
+   "Um time de futebol"
+  ],
+  "a": 0,
+  "e": "É **uma empresa do governo**.\n• **O nome:** vem de Estado, no sentido de poder público.\n• **Exemplo:** a Caixa Econômica Federal é uma estatal.\n• **Privatizar:** é quando o governo vende uma empresa dessas para o setor privado.",
+  "s": "Lei nº 13.303/2016 (Lei das Estatais); Ministério da Gestão, empresas estatais federais",
+  "h": "A palavra vem de 'Estado'.",
+  "era": 7,
+  "st": "e7s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s6_04",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: a Caixa Econômica Federal passou pela onda de privatizações dos anos 1990 sem ser vendida.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 0,
+  "e": "**Verdadeiro.** A Caixa **continuou do governo federal**.\n• **Bem antiga:** ela foi criada em 1861, no tempo de Dom Pedro II.\n• **O que faz:** paga o FGTS e o Bolsa Família e cuida das loterias.\n• **Quem foi vendido:** vários bancos dos estados, como o Banespa, de São Paulo, em 2000.",
+  "s": "Caixa Econômica Federal, estatuto social (24/04/2026); Banco Central do Brasil, Proes",
+  "h": "É o banco onde se paga aposta da Mega-Sena.",
+  "era": 7,
+  "st": "e7s6",
+  "lv": 1
+ },
+ {
+  "id": "lv_e7s6_05",
+  "cat": "historia",
+  "dif": 1,
+  "q": "Verdadeiro ou falso: nos leilões de venda das estatais, nos anos 1990, ganhava quem oferecia o menor preço.",
+  "o": [
+   "Verdadeiro",
+   "Falso"
+  ],
+  "a": 1,
+  "e": "**Falso.** Ganhava quem oferecia **o maior preço**.\n• **Preço mínimo:** o governo marcava um valor, e as ofertas partiam dali.\n• **Ágio:** é o nome do que foi pago acima do mínimo.\n• **O martelo:** a batida dele avisava que a empresa estava vendida.",
+  "s": "BNDES, Privatização no Brasil: 1990-1994 e 1995-2002",
+  "h": "Quem vende alguma coisa quer receber mais ou menos?",
+  "era": 7,
+  "st": "e7s6",
+  "lv": 1
+ }
+]
